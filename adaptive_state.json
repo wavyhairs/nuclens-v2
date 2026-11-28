@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 0,
+    "count": 2,
     "date": "2026-11-29"
   },
   "retired": {
@@ -1350,10 +1350,42 @@
     }
   },
   "spent": {
-    "count": 2,
+    "count": 4,
     "date": "2026-11-29"
   },
   "terms": {
+    "결과탈": {
+      "articles": 1,
+      "created_at": "2026-11-28T18:41:10.704792+00:00",
+      "domains": [
+        "fnnews.com"
+      ],
+      "evidence": [
+        {
+          "domain": "fnnews.com",
+          "hash": "37c06da2c2094867",
+          "importance": "must_read",
+          "title": "대만, 국민투표 통해 탈원전 정책 폐기 및 원전 재가동 결정"
+        }
+      ],
+      "expires_at": "2026-11-29T18:41:10.704792+00:00",
+      "importance": "must_read",
+      "last_result_count": 0,
+      "last_run": "2026-11-28T18:41:12.865039+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-11-28T18:41:10.704792+00:00",
+      "queries_run": 1,
+      "query": "결과 탈 원전",
+      "score": 3.6,
+      "status": "tracking",
+      "term": "결과 탈",
+      "ttl_hours": 24,
+      "type": "plant",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
+    },
     "이는표준형": {
       "articles": 1,
       "created_at": "2026-11-28T06:41:36.020145+00:00",
@@ -1437,6 +1469,38 @@
       ],
       "yields": 3,
       "zero_streak": 0
+    },
+    "폐기및": {
+      "articles": 1,
+      "created_at": "2026-11-28T18:41:10.704792+00:00",
+      "domains": [
+        "fnnews.com"
+      ],
+      "evidence": [
+        {
+          "domain": "fnnews.com",
+          "hash": "37c06da2c2094867",
+          "importance": "must_read",
+          "title": "대만, 국민투표 통해 탈원전 정책 폐기 및 원전 재가동 결정"
+        }
+      ],
+      "expires_at": "2026-11-29T18:41:10.704792+00:00",
+      "importance": "must_read",
+      "last_result_count": 0,
+      "last_run": "2026-11-28T18:41:12.865039+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-11-28T18:41:10.704792+00:00",
+      "queries_run": 1,
+      "query": "폐기 및 원전",
+      "score": 3.6,
+      "status": "tracking",
+      "term": "폐기 및",
+      "ttl_hours": 24,
+      "type": "plant",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
     }
   },
   "version": 1
