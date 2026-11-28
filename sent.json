@@ -5683,7 +5683,7 @@
   },
   "operational_alerts": {
     "version": 1,
-    "updated_at": "2026-11-28T21:58:38+00:00",
+    "updated_at": "2026-11-28T22:14:22+00:00",
     "items": {
       "source:DOE:stale": {
         "consecutive": 0,
@@ -5787,7 +5787,7 @@
         "title": "AI 요약이 안 된 기사를 브리핑 후보에서 잠시 뺐습니다",
         "detail": "AI 요약을 받지 못해 원문 첫 문장만 있는 기사 1건을 브리핑 후보에 넣지 않았습니다. 1건은 다음 수집(약 3시간 뒤)에서 다시 요약합니다. 예: 「판 깨진 기후총회...기름값·AI가 에너지 판도 바꾼다」.",
         "severity": "warning",
-        "last_seen_at": "2026-11-28T21:58:38+00:00",
+        "last_seen_at": "2026-11-28T22:14:22+00:00",
         "last_observation_id": "2026-11-29T03:43:07.531034+09:00",
         "min_occurrences": 2,
         "first_seen_at": "2026-11-28T18:43:59+00:00",
@@ -5848,14 +5848,14 @@
         "resolved_at": "2026-11-28T21:44:53+00:00"
       },
       "quality:archive-integrity": {
-        "consecutive": 133,
+        "consecutive": 134,
         "scope": "data_gate",
         "active": true,
         "title": "신뢰하기 어려운 아카이브 기사를 자동 제외했습니다",
         "detail": "원문과 내용이 다른 기사를 사이트 출력에서 뺐습니다 — 새로 제외 0건 · 기존 제외 유지 4건. 사건일 73건은 사이트에 표시하지 않았습니다 — 원문 근거를 다시 확인할 수 없음 73건 · 날짜 이상 0건.",
         "severity": "critical",
-        "last_seen_at": "2026-11-28T18:43:59+00:00",
-        "last_observation_id": "github-run:46069672840",
+        "last_seen_at": "2026-11-28T22:14:22+00:00",
+        "last_observation_id": "github-run:46193745987",
         "min_occurrences": 1,
         "first_seen_at": "2026-08-17T19:52:52+00:00",
         "pending_notification": false,
@@ -5865,7 +5865,7 @@
         "level": "attention",
         "impact": "없음 — 제외된 기사만 사이트에서 빠지고, 나머지 뉴스와 서비스는 정상입니다.",
         "action": "필요 없음 — 자동으로 처리됐습니다. 매 빌드에서 다시 검사합니다.",
-        "technical": "checked=39011 quarantined=4 sanitized=73 sanitize_codes=source_unavailable:73 samples=0faaec9db87a, 2107047860d5, 2b7d62b5b3f7, 38edd8cffbc1, 5c87f37d62e3",
+        "technical": "checked=39146 quarantined=4 sanitized=73 sanitize_codes=source_unavailable:73 samples=0faaec9db87a, 2107047860d5, 2b7d62b5b3f7, 38edd8cffbc1, 5c87f37d62e3",
         "fingerprint": "q=4:ca2b08fddaf1eafc",
         "last_notified_fingerprint": "q=35:37a796ac13006af0",
         "delivery": "digest"
@@ -6698,7 +6698,7 @@
         "action": "해당 사이트에 새 글이 있는지 확인해 주세요.",
         "technical": "consecutive_empty=38 last_count=0",
         "fingerprint": "",
-        "last_seen_at": "2026-11-28T21:58:38+00:00",
+        "last_seen_at": "2026-11-28T22:14:22+00:00",
         "last_observation_id": "2026-11-28T21:57:24+00:00",
         "min_occurrences": 1,
         "delivery": "digest",
@@ -6736,7 +6736,7 @@
         "action": "필요 없음 — 원자력 기사가 여기 들어 있으면 topic_gate 의 어휘를 봐 주세요.",
         "technical": "demoted=1 businesspost.co.kr:not_required:0.0",
         "fingerprint": "off-topic~1",
-        "last_seen_at": "2026-11-28T21:58:38+00:00",
+        "last_seen_at": "2026-11-28T22:14:22+00:00",
         "last_observation_id": "2026-11-29T06:42:59.835863+09:00",
         "min_occurrences": 1,
         "delivery": "digest",
@@ -6775,7 +6775,7 @@
         "action": "해당 사이트에 실제로 새 글이 있는지 한 번만 확인해 주세요.",
         "technical": "newest_pub=2026-11-09T17:34:04+00:00 quiet_days=19 threshold=14 observed_normal_gap_max=5",
         "fingerprint": "newest=2026-11-09T17:34:04+00:00",
-        "last_seen_at": "2026-11-28T21:58:38+00:00",
+        "last_seen_at": "2026-11-28T22:14:22+00:00",
         "last_observation_id": "2026-11-28T21:57:24+00:00",
         "min_occurrences": 1,
         "delivery": "digest",
@@ -6950,8 +6950,8 @@
     }
   },
   "operational_digest": {
-    "last_sent_date": "2026-11-28",
-    "last_sent_at": "2026-11-27T21:55:27+00:00"
+    "last_sent_date": "2026-11-29",
+    "last_sent_at": "2026-11-28T22:14:22+00:00"
   },
   "integrity_holds": {
     "a1fd4176394d13a4": {
