@@ -316,14 +316,6 @@
       "type": "company",
       "until": "2026-12-04T18:41:35.009340+00:00"
     },
-    "vver1200": {
-      "new_articles": 0,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-01T15:41:09.510662+00:00",
-      "term": "VVER-1200",
-      "type": "tech",
-      "until": "2026-10-15T15:41:09.510662+00:00"
-    },
     "wano": {
       "new_articles": 2,
       "reason": "관리자 삭제",
@@ -347,6 +339,14 @@
       "term": "갖고 시노프",
       "type": "plant",
       "until": "2026-11-19T21:41:03.253928+00:00"
+    },
+    "결과탈": {
+      "new_articles": 1,
+      "reason": "기간 만료",
+      "retired_at": "2026-11-30T18:41:03.875838+00:00",
+      "term": "결과 탈",
+      "type": "plant",
+      "until": "2026-12-14T18:41:03.875838+00:00"
     },
     "경력을인정하도록": {
       "new_articles": 1,
@@ -795,14 +795,6 @@
       "term": "열고 영덕",
       "type": "plant",
       "until": "2026-12-11T18:40:55.602908+00:00"
-    },
-    "영덕군이": {
-      "new_articles": 5,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-01T15:41:09.510662+00:00",
-      "term": "영덕군이",
-      "type": "plant",
-      "until": "2026-10-15T15:41:09.510662+00:00"
     },
     "오하이오주비스트라": {
       "new_articles": 0,
@@ -1350,7 +1342,7 @@
     }
   },
   "spent": {
-    "count": 3,
+    "count": 6,
     "date": "2026-12-01"
   },
   "terms": {
@@ -1418,40 +1410,6 @@
       "yields": 0,
       "zero_streak": 1
     },
-    "결과탈": {
-      "articles": 1,
-      "created_at": "2026-11-28T18:41:10.704792+00:00",
-      "domains": [
-        "fnnews.com"
-      ],
-      "evidence": [
-        {
-          "domain": "fnnews.com",
-          "hash": "37c06da2c2094867",
-          "importance": "must_read",
-          "title": "대만, 국민투표 통해 탈원전 정책 폐기 및 원전 재가동 결정"
-        }
-      ],
-      "expires_at": "2026-11-30T15:41:11.682017+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-11-30T06:40:56.568008+00:00",
-      "new_articles": 1,
-      "origin": "auto",
-      "planned_at": "2026-11-30T06:40:54.047552+00:00",
-      "queries_run": 5,
-      "query": "결과 탈 원전",
-      "score": 3.6,
-      "status": "extended",
-      "term": "결과 탈",
-      "ttl_hours": 24,
-      "type": "plant",
-      "yield_days": [
-        "2026-11-30"
-      ],
-      "yields": 1,
-      "zero_streak": 2
-    },
     "국립방사선방호연구소": {
       "articles": 2,
       "created_at": "2026-11-30T15:40:56.686207+00:00",
@@ -1507,12 +1465,12 @@
       ],
       "expires_at": "2026-12-01T09:40:58.945153+00:00",
       "importance": "must_read",
-      "last_result_count": 3,
-      "last_run": "2026-11-30T09:40:58.945153+00:00",
+      "last_result_count": 0,
+      "last_run": "2026-11-30T18:41:07.345661+00:00",
       "new_articles": 3,
       "origin": "auto",
-      "planned_at": "2026-11-30T09:40:57.581276+00:00",
-      "queries_run": 1,
+      "planned_at": "2026-11-30T18:41:03.875838+00:00",
+      "queries_run": 2,
       "query": "국립방사선방호연구소 간 원전",
       "score": 3.6,
       "status": "extended",
@@ -1523,7 +1481,7 @@
         "2026-11-30"
       ],
       "yields": 1,
-      "zero_streak": 0
+      "zero_streak": 1
     },
     "문무대왕과학연구소": {
       "articles": 3,
@@ -1555,12 +1513,12 @@
       ],
       "expires_at": "2026-12-01T03:41:04.045888+00:00",
       "importance": "nice_to_know",
-      "last_result_count": 1,
-      "last_run": "2026-11-30T03:41:04.045888+00:00",
+      "last_result_count": 0,
+      "last_run": "2026-11-30T18:41:07.345661+00:00",
       "new_articles": 1,
       "origin": "auto",
-      "planned_at": "2026-11-30T03:41:02.680186+00:00",
-      "queries_run": 2,
+      "planned_at": "2026-11-30T18:41:03.875838+00:00",
+      "queries_run": 3,
       "query": "문무대왕과학연구소 원자력",
       "score": 3.7,
       "status": "extended",
@@ -1571,7 +1529,7 @@
         "2026-11-30"
       ],
       "yields": 1,
-      "zero_streak": 0
+      "zero_streak": 1
     },
     "폐기및": {
       "articles": 1,
@@ -1589,12 +1547,12 @@
       ],
       "expires_at": "2026-12-01T06:40:56.568008+00:00",
       "importance": "must_read",
-      "last_result_count": 7,
-      "last_run": "2026-11-30T06:40:56.568008+00:00",
+      "last_result_count": 0,
+      "last_run": "2026-11-30T18:41:07.345661+00:00",
       "new_articles": 10,
       "origin": "auto",
-      "planned_at": "2026-11-30T06:40:54.047552+00:00",
-      "queries_run": 5,
+      "planned_at": "2026-11-30T18:41:03.875838+00:00",
+      "queries_run": 6,
       "query": "폐기 및 원전",
       "score": 3.6,
       "status": "extended",
@@ -1605,7 +1563,7 @@
         "2026-11-30"
       ],
       "yields": 3,
-      "zero_streak": 0
+      "zero_streak": 1
     }
   },
   "version": 1
