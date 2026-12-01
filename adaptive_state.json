@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 0,
+    "count": 2,
     "date": "2026-12-02"
   },
   "retired": {
@@ -724,14 +724,6 @@
       "type": "org",
       "until": "2026-11-07T03:40:54.867909+00:00"
     },
-    "세계원자력사업자협회": {
-      "new_articles": 2,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-02T15:43:54.067175+00:00",
-      "term": "세계원자력사업자협회",
-      "type": "org",
-      "until": "2026-10-16T15:43:54.067175+00:00"
-    },
     "세일럼": {
       "new_articles": 0,
       "reason": "성과 없음",
@@ -1148,14 +1140,6 @@
       "type": "plant",
       "until": "2026-10-21T18:41:18.128900+00:00"
     },
-    "캘버트클리프": {
-      "new_articles": 0,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-02T15:43:54.067175+00:00",
-      "term": "캘버트 클리프",
-      "type": "plant",
-      "until": "2026-10-16T15:43:54.067175+00:00"
-    },
     "캘버트클리프스": {
       "new_articles": 4,
       "reason": "기간 만료",
@@ -1347,18 +1331,10 @@
       "term": "획득 효성굿스프링스",
       "type": "plant",
       "until": "2026-12-09T12:41:17.901777+00:00"
-    },
-    "후속조치로": {
-      "new_articles": 1,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-02T18:41:22.514180+00:00",
-      "term": "후속 조치로",
-      "type": "plant",
-      "until": "2026-10-16T18:41:22.514180+00:00"
     }
   },
   "spent": {
-    "count": 3,
+    "count": 5,
     "date": "2026-12-02"
   },
   "terms": {
@@ -1393,6 +1369,70 @@
       "yield_days": [],
       "yields": 0,
       "zero_streak": 2
+    },
+    "rapp": {
+      "articles": 1,
+      "created_at": "2026-12-01T18:41:34.474536+00:00",
+      "domains": [
+        "world-nuclear-news.org"
+      ],
+      "evidence": [
+        {
+          "domain": "world-nuclear-news.org",
+          "hash": "375669858c2a8c20",
+          "importance": "must_read",
+          "title": "인도 라자스탄 원전 8호기 최초 임계 도달"
+        }
+      ],
+      "expires_at": "2026-12-02T18:41:34.474536+00:00",
+      "importance": "must_read",
+      "last_result_count": 0,
+      "last_run": "2026-12-01T18:41:36.672103+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-01T18:41:34.474536+00:00",
+      "queries_run": 1,
+      "query": "RAPP 원자력",
+      "score": 3.6,
+      "status": "tracking",
+      "term": "RAPP",
+      "ttl_hours": 24,
+      "type": "company",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
+    },
+    "미시간주팰리세이즈": {
+      "articles": 1,
+      "created_at": "2026-12-01T18:41:34.474536+00:00",
+      "domains": [
+        "nucnet.org"
+      ],
+      "evidence": [
+        {
+          "domain": "nucnet.org",
+          "hash": "2d02716bfef48faf",
+          "importance": "must_read",
+          "title": "홀텍, 팰리세이즈 원전 핵연료 장전 완료…재가동 절차 진전"
+        }
+      ],
+      "expires_at": "2026-12-02T18:41:34.474536+00:00",
+      "importance": "must_read",
+      "last_result_count": 0,
+      "last_run": "2026-12-01T18:41:36.672103+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-01T18:41:34.474536+00:00",
+      "queries_run": 1,
+      "query": "미시간주 팰리세이즈 원전",
+      "score": 3.6,
+      "status": "tracking",
+      "term": "미시간주 팰리세이즈",
+      "ttl_hours": 24,
+      "type": "plant",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
     },
     "브루스c": {
       "articles": 1,
