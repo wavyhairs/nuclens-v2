@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T00:47:27+09:00",
+ "generated_at": "2026-12-02T00:49:15+09:00",
  "events": [
   {
    "id": "of-5ae198baf31b",
@@ -87,11 +87,51 @@
    "post_id": "78557",
    "audience": "회원대표(대리참석의 경우 총회 시작 전까지 위임장 제출)",
    "when_clause": "2026. 11. 27(금) 11:00"
+  },
+  {
+   "id": "of-0cecf99a6af5",
+   "date": "2026-12-04",
+   "end_date": "2026-12-04",
+   "kind": "point",
+   "time": "10:00",
+   "label": "AI 데이터센터 투자 활성화를 위한 제도 개선과 정책지원 실효성 토론회",
+   "host": "김태규 의원실",
+   "organizer": "김태규 의원실",
+   "place": "의원회관 제2소회의실",
+   "url": "https://ampos.nanet.go.kr:7443/seminarList.do",
+   "source_id": "assembly_events",
+   "publisher": "국회",
+   "notice_title": "AI 데이터센터 투자 활성화를 위한 제도 개선과 정책지원 실효성 토론회",
+   "first_seen": "2026-12-02",
+   "topics": [
+    "datacenter_ai"
+   ],
+   "relevance": "데이터센터",
+   "significance": "토론회"
+  },
+  {
+   "id": "of-e07738e73d2a",
+   "date": "2026-12-21",
+   "end_date": "2026-12-21",
+   "kind": "point",
+   "time": "",
+   "label": "lock 2026 원자력 전문인력 양성 워크숍 개최 안내",
+   "host": "한국원자력산업협회",
+   "organizer": "",
+   "place": "",
+   "url": "https://www.kaif.or.kr/ko?c=193&gbn=viewyn&gp=1&ix=30179&s=",
+   "source_id": "kaif_notice",
+   "publisher": "한국원자력산업협회",
+   "notice_title": "lock 2026 원자력 전문인력 양성 워크숍 개최 안내 (12. 21.)",
+   "first_seen": "2026-12-01",
+   "topics": [],
+   "relevance": "원자력",
+   "significance": "워크숍"
   }
  ],
  "last_checked": {
   "kns_notice": {
-   "at": "2026-12-01T00:47:27+09:00",
+   "at": "2026-12-02T00:49:15+09:00",
    "ok": true,
    "parsed": 1,
    "kept": 1,
@@ -99,18 +139,18 @@
    "dropped": {}
   },
   "kaif_notice": {
-   "at": "2026-12-01T00:47:27+09:00",
+   "at": "2026-12-02T00:49:15+09:00",
    "ok": true,
    "parsed": 8,
-   "kept": 1,
-   "new": 1,
+   "kept": 2,
+   "new": 2,
    "dropped": {
     "low_significance": 3,
-    "not_an_event": 4
+    "not_an_event": 3
    }
   },
   "kaif_calendar": {
-   "at": "2026-12-01T00:47:27+09:00",
+   "at": "2026-12-02T00:49:15+09:00",
    "ok": true,
    "parsed": 60,
    "kept": 36,
@@ -123,7 +163,7 @@
    }
   },
   "niftep_notice": {
-   "at": "2026-12-01T00:47:27+09:00",
+   "at": "2026-12-02T00:49:15+09:00",
    "ok": true,
    "parsed": 0,
    "kept": 0,
@@ -131,19 +171,18 @@
    "dropped": {}
   },
   "assembly_events": {
-   "at": "2026-12-01T00:47:27+09:00",
+   "at": "2026-12-02T00:49:15+09:00",
    "ok": true,
-   "parsed": 66,
-   "kept": 0,
-   "new": 0,
+   "parsed": 82,
+   "kept": 1,
+   "new": 1,
    "dropped": {
-    "no_interest_match": 64,
-    "off_topic": 1,
+    "no_interest_match": 80,
     "not_an_event": 1
    }
   },
   "kpx_notice": {
-   "at": "2026-12-01T00:47:27+09:00",
+   "at": "2026-12-02T00:49:15+09:00",
    "ok": true,
    "parsed": 20,
    "kept": 2,
