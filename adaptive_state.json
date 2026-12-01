@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 2,
+    "count": 3,
     "date": "2026-12-02"
   },
   "retired": {
@@ -195,6 +195,14 @@
       "term": "MOC",
       "type": "company",
       "until": "2026-12-07T21:41:43.213790+00:00"
+    },
+    "mode5": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-01T21:41:47.130330+00:00",
+      "term": "Mode 5",
+      "type": "company",
+      "until": "2026-12-15T21:41:47.130330+00:00"
     },
     "msa": {
       "new_articles": 6,
@@ -660,6 +668,14 @@
       "type": "plant",
       "until": "2026-11-01T00:40:59.395409+00:00"
     },
+    "브루스c": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-01T21:41:47.130330+00:00",
+      "term": "브루스 C",
+      "type": "plant",
+      "until": "2026-12-15T21:41:47.130330+00:00"
+    },
     "비스트라에너지": {
       "new_articles": 0,
       "reason": "성과 없음",
@@ -883,14 +899,6 @@
       "term": "원전발전협회",
       "type": "org",
       "until": "2026-12-03T00:41:02.752071+00:00"
-    },
-    "원전소통위원회": {
-      "new_articles": 4,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-02T21:41:26.260047+00:00",
-      "term": "원전소통위원회",
-      "type": "org",
-      "until": "2026-10-16T21:41:26.260047+00:00"
     },
     "원전수출기획위원회": {
       "new_articles": 8,
@@ -1268,14 +1276,6 @@
       "type": "org",
       "until": "2026-12-12T06:41:39.920747+00:00"
     },
-    "한국전기연구원": {
-      "new_articles": 34,
-      "reason": "질의 횟수 소진",
-      "retired_at": "2026-10-02T21:41:26.260047+00:00",
-      "term": "한국전기연구원",
-      "type": "org",
-      "until": "2026-10-16T21:41:26.260047+00:00"
-    },
     "한국콘크리트학회": {
       "new_articles": 0,
       "reason": "기간 만료",
@@ -1334,42 +1334,10 @@
     }
   },
   "spent": {
-    "count": 5,
+    "count": 6,
     "date": "2026-12-02"
   },
   "terms": {
-    "mode5": {
-      "articles": 1,
-      "created_at": "2026-11-30T21:41:10.333940+00:00",
-      "domains": [
-        "world-nuclear-news.org"
-      ],
-      "evidence": [
-        {
-          "domain": "world-nuclear-news.org",
-          "hash": "7a9058388f79248e",
-          "importance": "must_read",
-          "title": "미국 팰리세이즈 원전, 재가동을 위한 냉온정지 상태 진입"
-        }
-      ],
-      "expires_at": "2026-12-01T21:41:10.333940+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-01T15:41:51.016739+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-01T15:41:47.563361+00:00",
-      "queries_run": 2,
-      "query": "Mode 5 원자력",
-      "score": 3.6,
-      "status": "tracking",
-      "term": "Mode 5",
-      "ttl_hours": 24,
-      "type": "company",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
-    },
     "rapp": {
       "articles": 1,
       "created_at": "2026-12-01T18:41:34.474536+00:00",
@@ -1434,37 +1402,37 @@
       "yields": 0,
       "zero_streak": 1
     },
-    "브루스c": {
+    "인터내셔널이팰리세이즈": {
       "articles": 1,
-      "created_at": "2026-11-30T21:41:10.333940+00:00",
+      "created_at": "2026-12-01T21:41:47.130330+00:00",
       "domains": [
-        "world-nuclear-news.org"
+        "holtecinternational.com"
       ],
       "evidence": [
         {
-          "domain": "world-nuclear-news.org",
-          "hash": "8af4df5d56794d8a",
+          "domain": "holtecinternational.com",
+          "hash": "5373a025fdde0ef5",
           "importance": "must_read",
-          "title": "캐나다 브루스 파워, 브루스 C 원전 부지 준비 허가 및 영향평가서 제출"
+          "title": "미국 팰리세이즈 원전, 핵연료 장전 완료 및 재가동 절차 진행"
         }
       ],
-      "expires_at": "2026-12-01T21:41:10.333940+00:00",
+      "expires_at": "2026-12-02T21:41:47.130330+00:00",
       "importance": "must_read",
       "last_result_count": 0,
-      "last_run": "2026-12-01T15:41:51.016739+00:00",
+      "last_run": "2026-12-01T21:41:48.585826+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "planned_at": "2026-12-01T15:41:47.563361+00:00",
-      "queries_run": 2,
-      "query": "브루스 C 원전",
+      "planned_at": "2026-12-01T21:41:47.130330+00:00",
+      "queries_run": 1,
+      "query": "인터내셔널이 팰리세이즈 원전",
       "score": 3.6,
       "status": "tracking",
-      "term": "브루스 C",
+      "term": "인터내셔널이 팰리세이즈",
       "ttl_hours": 24,
       "type": "plant",
       "yield_days": [],
       "yields": 0,
-      "zero_streak": 2
+      "zero_streak": 1
     },
     "코트라와": {
       "articles": 4,
