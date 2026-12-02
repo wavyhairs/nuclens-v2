@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 3,
+    "count": 6,
     "date": "2026-12-02"
   },
   "retired": {
@@ -1156,6 +1156,14 @@
       "type": "plant",
       "until": "2026-10-17T03:40:54.771522+00:00"
     },
+    "코트라와": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-02T00:41:40.434860+00:00",
+      "term": "코트라와",
+      "type": "plant",
+      "until": "2026-12-16T00:41:40.434860+00:00"
+    },
     "콘스텔레이션에너지": {
       "new_articles": 0,
       "reason": "성과 없음",
@@ -1334,10 +1342,120 @@
     }
   },
   "spent": {
-    "count": 6,
+    "count": 9,
     "date": "2026-12-02"
   },
   "terms": {
+    "enrichment": {
+      "articles": 2,
+      "created_at": "2026-12-02T00:41:40.434860+00:00",
+      "domains": [
+        "world-nuclear-news.org",
+        "ans.org"
+      ],
+      "evidence": [
+        {
+          "domain": "world-nuclear-news.org",
+          "hash": "bf9135e1f1e628f8",
+          "importance": "must_read",
+          "title": "미국 NRC, 세계 최초 상업용 레이저 농축 시설 건설·운영 허가"
+        },
+        {
+          "domain": "ans.org",
+          "hash": "15e87f48cf017714",
+          "importance": "must_read",
+          "title": "美 NRC, 세계 최초 상업용 레이저 우라늄 농축 시설(PLEF) 건설·운영 허가"
+        }
+      ],
+      "expires_at": "2026-12-03T00:41:40.434860+00:00",
+      "importance": "must_read",
+      "last_result_count": 0,
+      "last_run": "2026-12-02T00:41:43.906378+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-02T00:41:40.434860+00:00",
+      "queries_run": 1,
+      "query": "Enrichment 원자력",
+      "score": 4.1,
+      "status": "tracking",
+      "term": "Enrichment",
+      "ttl_hours": 24,
+      "type": "company",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
+    },
+    "laser": {
+      "articles": 2,
+      "created_at": "2026-12-02T00:41:40.434860+00:00",
+      "domains": [
+        "world-nuclear-news.org",
+        "ans.org"
+      ],
+      "evidence": [
+        {
+          "domain": "world-nuclear-news.org",
+          "hash": "bf9135e1f1e628f8",
+          "importance": "must_read",
+          "title": "미국 NRC, 세계 최초 상업용 레이저 농축 시설 건설·운영 허가"
+        },
+        {
+          "domain": "ans.org",
+          "hash": "15e87f48cf017714",
+          "importance": "must_read",
+          "title": "美 NRC, 세계 최초 상업용 레이저 우라늄 농축 시설(PLEF) 건설·운영 허가"
+        }
+      ],
+      "expires_at": "2026-12-03T00:41:40.434860+00:00",
+      "importance": "must_read",
+      "last_result_count": 0,
+      "last_run": "2026-12-02T00:41:43.906378+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-02T00:41:40.434860+00:00",
+      "queries_run": 1,
+      "query": "Laser 원자력",
+      "score": 4.1,
+      "status": "tracking",
+      "term": "Laser",
+      "ttl_hours": 24,
+      "type": "company",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
+    },
+    "plef": {
+      "articles": 1,
+      "created_at": "2026-12-02T00:41:40.434860+00:00",
+      "domains": [
+        "ans.org"
+      ],
+      "evidence": [
+        {
+          "domain": "ans.org",
+          "hash": "15e87f48cf017714",
+          "importance": "must_read",
+          "title": "美 NRC, 세계 최초 상업용 레이저 우라늄 농축 시설(PLEF) 건설·운영 허가"
+        }
+      ],
+      "expires_at": "2026-12-03T00:41:40.434860+00:00",
+      "importance": "must_read",
+      "last_result_count": 0,
+      "last_run": "2026-12-02T00:41:43.906378+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-02T00:41:40.434860+00:00",
+      "queries_run": 1,
+      "query": "PLEF 원자력",
+      "score": 3.6,
+      "status": "tracking",
+      "term": "PLEF",
+      "ttl_hours": 24,
+      "type": "company",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
+    },
     "rapp": {
       "articles": 1,
       "created_at": "2026-12-01T18:41:34.474536+00:00",
@@ -1433,53 +1551,6 @@
       "yield_days": [],
       "yields": 0,
       "zero_streak": 1
-    },
-    "코트라와": {
-      "articles": 4,
-      "created_at": "2026-12-01T00:40:41.060476+00:00",
-      "domains": [
-        "megaeconomy.co.kr",
-        "etoday.co.kr",
-        "weeklytrade.co.kr",
-        "cstimes.com"
-      ],
-      "evidence": [
-        {
-          "domain": "megaeconomy.co.kr",
-          "hash": "6c316ed1b2796b0a",
-          "importance": "nice_to_know",
-          "title": "국내 원전 기자재 기업, 인도 전력시장 공략…14건 MOU 체결"
-        },
-        {
-          "domain": "etoday.co.kr",
-          "hash": "33b2839605598108",
-          "importance": "nice_to_know",
-          "title": "코트라, 인도 뭄바이서 '한-인도 원전·전력 협력의 날' 개최"
-        },
-        {
-          "domain": "weeklytrade.co.kr",
-          "hash": "4b67345684d6c259",
-          "importance": "nice_to_know",
-          "title": "한국원전수출산업협회, 인도 뭄바이서 원전 기자재 공략"
-        }
-      ],
-      "expires_at": "2026-12-02T00:40:41.060476+00:00",
-      "importance": "nice_to_know",
-      "last_result_count": 0,
-      "last_run": "2026-12-01T15:41:51.016739+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-01T15:41:47.563361+00:00",
-      "queries_run": 2,
-      "query": "코트라와 원전",
-      "score": 3.9,
-      "status": "tracking",
-      "term": "코트라와",
-      "ttl_hours": 24,
-      "type": "plant",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
     }
   },
   "version": 1
