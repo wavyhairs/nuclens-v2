@@ -108,6 +108,14 @@
       "type": "company",
       "until": "2026-11-21T00:41:05.761688+00:00"
     },
+    "enrichment": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-03T00:42:14.532206+00:00",
+      "term": "Enrichment",
+      "type": "company",
+      "until": "2026-12-17T00:42:14.532206+00:00"
+    },
     "epri": {
       "new_articles": 1,
       "reason": "기간 만료",
@@ -155,6 +163,14 @@
       "term": "KENTECH",
       "type": "company",
       "until": "2026-11-26T06:40:28.152592+00:00"
+    },
+    "laser": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-03T00:42:14.532206+00:00",
+      "term": "Laser",
+      "type": "company",
+      "until": "2026-12-17T00:42:14.532206+00:00"
     },
     "lastenergy": {
       "new_articles": 0,
@@ -267,6 +283,14 @@
       "term": "PCTC",
       "type": "company",
       "until": "2026-10-22T09:44:15.024077+00:00"
+    },
+    "plef": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-03T00:42:14.532206+00:00",
+      "term": "PLEF",
+      "type": "company",
+      "until": "2026-12-17T00:42:14.532206+00:00"
     },
     "posiva": {
       "new_articles": 0,
@@ -1310,88 +1334,10 @@
     }
   },
   "spent": {
-    "count": 9,
+    "count": 12,
     "date": "2026-12-03"
   },
   "terms": {
-    "enrichment": {
-      "articles": 2,
-      "created_at": "2026-12-02T00:41:40.434860+00:00",
-      "domains": [
-        "world-nuclear-news.org",
-        "ans.org"
-      ],
-      "evidence": [
-        {
-          "domain": "world-nuclear-news.org",
-          "hash": "bf9135e1f1e628f8",
-          "importance": "must_read",
-          "title": "미국 NRC, 세계 최초 상업용 레이저 농축 시설 건설·운영 허가"
-        },
-        {
-          "domain": "ans.org",
-          "hash": "15e87f48cf017714",
-          "importance": "must_read",
-          "title": "美 NRC, 세계 최초 상업용 레이저 우라늄 농축 시설(PLEF) 건설·운영 허가"
-        }
-      ],
-      "expires_at": "2026-12-03T00:41:40.434860+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-02T18:41:45.298880+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-02T18:41:41.874087+00:00",
-      "queries_run": 2,
-      "query": "Enrichment 원자력",
-      "score": 4.1,
-      "status": "tracking",
-      "term": "Enrichment",
-      "ttl_hours": 24,
-      "type": "company",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
-    },
-    "laser": {
-      "articles": 2,
-      "created_at": "2026-12-02T00:41:40.434860+00:00",
-      "domains": [
-        "world-nuclear-news.org",
-        "ans.org"
-      ],
-      "evidence": [
-        {
-          "domain": "world-nuclear-news.org",
-          "hash": "bf9135e1f1e628f8",
-          "importance": "must_read",
-          "title": "미국 NRC, 세계 최초 상업용 레이저 농축 시설 건설·운영 허가"
-        },
-        {
-          "domain": "ans.org",
-          "hash": "15e87f48cf017714",
-          "importance": "must_read",
-          "title": "美 NRC, 세계 최초 상업용 레이저 우라늄 농축 시설(PLEF) 건설·운영 허가"
-        }
-      ],
-      "expires_at": "2026-12-03T00:41:40.434860+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-02T18:41:45.298880+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-02T18:41:41.874087+00:00",
-      "queries_run": 2,
-      "query": "Laser 원자력",
-      "score": 4.1,
-      "status": "tracking",
-      "term": "Laser",
-      "ttl_hours": 24,
-      "type": "company",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
-    },
     "phwr": {
       "articles": 1,
       "created_at": "2026-12-02T18:41:41.874087+00:00",
@@ -1409,47 +1355,15 @@
       "expires_at": "2026-12-03T18:41:41.874087+00:00",
       "importance": "must_read",
       "last_result_count": 0,
-      "last_run": "2026-12-02T18:41:45.298880+00:00",
+      "last_run": "2026-12-03T00:42:19.043175+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "planned_at": "2026-12-02T18:41:41.874087+00:00",
-      "queries_run": 1,
+      "planned_at": "2026-12-03T00:42:14.532206+00:00",
+      "queries_run": 2,
       "query": "PHWR 원자력",
       "score": 3.6,
       "status": "tracking",
       "term": "PHWR",
-      "ttl_hours": 24,
-      "type": "company",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 1
-    },
-    "plef": {
-      "articles": 1,
-      "created_at": "2026-12-02T00:41:40.434860+00:00",
-      "domains": [
-        "ans.org"
-      ],
-      "evidence": [
-        {
-          "domain": "ans.org",
-          "hash": "15e87f48cf017714",
-          "importance": "must_read",
-          "title": "美 NRC, 세계 최초 상업용 레이저 우라늄 농축 시설(PLEF) 건설·운영 허가"
-        }
-      ],
-      "expires_at": "2026-12-03T00:41:40.434860+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-02T21:41:44.064113+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-02T21:41:40.848377+00:00",
-      "queries_run": 2,
-      "query": "PLEF 원자력",
-      "score": 3.6,
-      "status": "tracking",
-      "term": "PLEF",
       "ttl_hours": 24,
       "type": "company",
       "yield_days": [],
@@ -1488,11 +1402,11 @@
       "expires_at": "2026-12-03T15:08:23.911615+00:00",
       "importance": "must_read",
       "last_result_count": 0,
-      "last_run": "2026-12-02T15:08:27.917415+00:00",
+      "last_run": "2026-12-03T00:42:19.043175+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "planned_at": "2026-12-02T15:08:23.911615+00:00",
-      "queries_run": 1,
+      "planned_at": "2026-12-03T00:42:14.532206+00:00",
+      "queries_run": 2,
       "query": "금융위원회 원자력",
       "score": 3.39,
       "status": "tracking",
@@ -1501,7 +1415,7 @@
       "type": "org",
       "yield_days": [],
       "yields": 0,
-      "zero_streak": 1
+      "zero_streak": 2
     },
     "선출전국": {
       "articles": 3,
@@ -1579,23 +1493,25 @@
           "title": "세아베스틸, 원전 사용후핵연료 운반 용기 북미 납품 확대"
         }
       ],
-      "expires_at": "2026-12-03T15:08:23.911615+00:00",
+      "expires_at": "2026-12-04T00:42:19.043175+00:00",
       "importance": "nice_to_know",
-      "last_result_count": 0,
-      "last_run": "2026-12-02T15:08:27.917415+00:00",
-      "new_articles": 0,
+      "last_result_count": 1,
+      "last_run": "2026-12-03T00:42:19.043175+00:00",
+      "new_articles": 1,
       "origin": "auto",
-      "planned_at": "2026-12-02T15:08:23.911615+00:00",
-      "queries_run": 1,
+      "planned_at": "2026-12-03T00:42:14.532206+00:00",
+      "queries_run": 2,
       "query": "확대 세아베스틸 원전",
       "score": 3.64,
-      "status": "tracking",
+      "status": "extended",
       "term": "확대 세아베스틸",
       "ttl_hours": 24,
       "type": "plant",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 1
+      "yield_days": [
+        "2026-12-03"
+      ],
+      "yields": 1,
+      "zero_streak": 0
     }
   },
   "version": 1
