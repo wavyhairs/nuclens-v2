@@ -6104,6 +6104,386 @@
         },
         "confirmed_at": "2026-11-27T17:10:05.597617+09:00"
       }
+    },
+    "2026-W49": {
+      "week_id": "2026-W49",
+      "week_start": "2026-11-28",
+      "week_end": "2026-12-04",
+      "generated_at": "2026-12-04T17:09:17.561278+09:00",
+      "timezone": "Asia/Seoul",
+      "schema_version": 1,
+      "source_issue_count": 975,
+      "article_count": 1363,
+      "weekly_intro": "이번 주는 대만 탈원전 폐기 국민투표 가결과 미국 인프라 인허가 간소화 법안 통과 등 글로벌 차원의 원전 및 전력 인프라 전환 압력이 거세진 시기였다. 국내에서는 825조원 규모의 예산안이 통과되며 SMR과 첨단산업 R&D 지원 기조가 확정되었고, 한수원의 체코 원전 시공사 재선정 절차 착수 등 후속 사업 관리가 본격화되었다. AI 데이터센터 확산에 따른 전력 수요 급증과 송전망 병목 현상이 주요 변수로 작용하며 에너지 안보와 실익 중심의 정책 수립이 가속화되고 있다.",
+      "policy_shifts": [
+        {
+          "what": "국회가 SMR 국가전략기술 지정 근거를 포함한 조세특례제한법 개정안을 본회의에서 통과시켰다.",
+          "so_what": "소형모듈원자로(SMR) 분야에 대한 실질적인 세제 지원과 민간 투자가 본격화되는 계기가 마련됐다.",
+          "evidence_hashes": [
+            "ad36648d"
+          ]
+        },
+        {
+          "what": "미국 의회가 발전소, 송전선, 데이터센터 등 핵심 인프라의 인허가 절차를 간소화하는 BAAJA 법안을 가결했다.",
+          "so_what": "글로벌 AI 인프라 확충과 전력망 건설의 주요 병목이었던 행정 지연 리스크가 크게 완화될 전망이다.",
+          "evidence_hashes": [
+            "b61322a8",
+            "375f0acb"
+          ]
+        }
+      ],
+      "theme_moves": [
+        {
+          "theme": "SMR",
+          "direction": "강화",
+          "why": "수출입은행의 두산에너빌리티 SMR 전용공장 금융 지원과 정부의 국가전략기술 지정 등 제작 기반과 예산 지원이 동시에 진전되었다.",
+          "evidence_hashes": [
+            "bf861db6",
+            "ad36648d"
+          ]
+        },
+        {
+          "theme": "원전운영",
+          "direction": "강화",
+          "why": "미국 팰리세이즈 원전의 재가동 절차 진전과 대만의 탈원전 폐기 국민투표 가결로 주요국의 가동 및 재개 움직임이 활발해졌다.",
+          "evidence_hashes": [
+            "37c06da2",
+            "2d02716b"
+          ]
+        },
+        {
+          "theme": "전력수요",
+          "direction": "강화",
+          "why": "강원 동해 GS AI 데이터센터 착공과 제12차 전기본 최대 전력수요 전망 상향 등 AI 산업에 따른 전력 소비 압력이 가중되었다.",
+          "evidence_hashes": [
+            "882e5c45",
+            "2a54b96e"
+          ]
+        },
+        {
+          "theme": "우라늄",
+          "direction": "유지",
+          "why": "미국 랜스 광산의 사이버 사태 후 운영 재개 준비와 안타레스의 전환 계약 체결 등 공급선 다변화 노력이 지속되고 있다.",
+          "evidence_hashes": [
+            "9d4f828e",
+            "06104283"
+          ]
+        },
+        {
+          "theme": "계속운전",
+          "direction": "유지",
+          "why": "미국의 원전 20년 수명 연장 신청과 월성 1호기 해체 일정 연기 등 기존 설비의 활용을 둘러싼 정책 조정이 이어지고 있다.",
+          "evidence_hashes": [
+            "7392981c",
+            "942958c8"
+          ]
+        },
+        {
+          "theme": "방폐",
+          "direction": "유지",
+          "why": "경주의 IAEA 방폐장 안전관리 국제 기술회의 개최와 고창군의회의 관련 법 대응 용역 등 실무적 관리 체계가 점검되고 있다.",
+          "evidence_hashes": [
+            "06e4500c",
+            "bac32c79"
+          ]
+        }
+      ],
+      "khnp_direct": "한수원은 체코 두코바니 원전의 적기 준공을 위해 2027년 7월 새 시공사 선정을 위한 공개경쟁 입찰 절차에 착수했으며 현지 사업관리를 강화하고 있다. 또한 한전원자력연료는 UAE 바라카 원전에 6개 주기 연료 추가 공급 계약을 체결하며 글로벌 신뢰를 입증했다.",
+      "watchpoints": [
+        "체코 두코바니 원전 신규 시공사 선정 입찰 진행 상황 및 발주처 협의 결과",
+        "제12차 전력수급기본계획 공론화 과정에서의 원전 및 재생에너지 비중 권고안 내용",
+        "미국 BAAJA 법안 시행에 따른 국내 전력기기 및 원전 기자재 수출 수혜 가시화 여부",
+        "한빛 및 고리 등 노후 원전 계속운전 심사 및 지역 수용성 갈등 대응 동향"
+      ],
+      "report_candidates": [
+        {
+          "topic": "체코 원전 시공사 재선정 전환에 따른 사업 리스크 분석 및 대응 전략",
+          "basis": "한수원이 시공계약 협상 종료 후 새 시공사 선정 절차에 돌입함에 따라 일정 준수 및 비용 구조 재점검 필요."
+        },
+        {
+          "topic": "미국 인프라 인허가 간소화 법안(BAAJA) 통과가 국내 원전·전력기기 수출에 미치는 영향",
+          "basis": "미국의 대규모 인프라 개혁 법안 통과로 현지 전력망 및 원전 건설 가속화가 예상되어 국내 기업의 수주 기회 확대."
+        }
+      ],
+      "key_events": [
+        {
+          "hash": "67356821",
+          "headline": "한수원, 체코 원전 새 시공사 2027년 7월 선정…2036년 가동 목표 유지",
+          "implication": "시공사 협상 결렬에 따른 신속한 공개경쟁 입찰 전환으로 2036년 가동 목표의 차질 없는 이행을 도모한다."
+        },
+        {
+          "hash": "de3cff09",
+          "headline": "한전원자력연료, UAE 바라카 원전 연료 6개 주기 추가 공급 확정",
+          "implication": "바라카 원전의 안정적인 장기 운영을 위한 핵연료 공급을 확정하며 K-원전의 후속 신뢰를 공고히 했다."
+        },
+        {
+          "hash": "37c06da2",
+          "headline": "대만, 국민투표 통해 탈원전 정책 폐기 및 원전 재가동 결정",
+          "implication": "전력난과 반도체 산업 수요 급증으로 대만이 탈원전 기조를 공식 철회하고 원전 활용으로 선회했다."
+        },
+        {
+          "hash": "ad36648d",
+          "headline": "국회, SMR 국가전략기술 지정 조세특례제한법 개정안 통과",
+          "implication": "SMR이 국가전략기술로 공식 지정됨에 따라 파격적인 세제 혜택과 민간 투자 유치 기반이 마련되었다."
+        },
+        {
+          "hash": "b61322a8",
+          "headline": "미국 하원, AI 인프라 인허가 간소화 법안(BAAJA) 가결",
+          "implication": "원전과 데이터센터 인허가 절차가 대폭 단축되면서 미국의 AI 전력 인프라 투자가 급물살을 탈 전망이다."
+        }
+      ],
+      "top_stories": [
+        {
+          "key": "346f0b6f",
+          "hash": "346f0b6f03f10411",
+          "title": "한수원, 체코 두코바니 원전 시공사 재선정 절차 착수",
+          "summary": "한수원이 대우건설·두산에너빌리티 컨소시엄과의 시공계약 협상을 종료하고, 2027년 7월까지 새 시공사를 선정하기 위한 경쟁입찰을 추진한다.",
+          "link": "https://www.economytalk.kr/news/articleView.html?idxno=425592",
+          "articles": 5,
+          "outlets": 5,
+          "published_at": "2026-11-30T01:56:00+00:00",
+          "score": 12.9
+        },
+        {
+          "key": "375f0acb",
+          "hash": "375f0acbdabf98e1",
+          "title": "미 의회, 에너지 인프라 인허가 간소화 법안 통과…트럼프 서명 예정",
+          "summary": "미 의회가 에너지 및 인프라 프로젝트의 인허가 절차를 간소화하고 송전망 확충 권한을 강화하는 법안을 통과시켰으며, 12월 3일 트럼프 대통령의 서명이 예상된다.",
+          "link": "https://www.powermag.com/congress-approves-bipartisan-energy-permitting-bill-sends-measure-to-trump",
+          "articles": 6,
+          "outlets": 5,
+          "published_at": "2026-12-02T20:14:06+00:00",
+          "score": 12.9
+        },
+        {
+          "key": "ad36648d",
+          "hash": "ad36648dcddaa9b9",
+          "title": "국회, SMR 국가전략기술 지정 조세특례제한법 개정안 통과",
+          "summary": "소형모듈원전(SMR)을 국가전략기술로 지정하여 세제 지원을 가능하게 하는 조세특례제한법 개정안이 국회 본회의를 통과했다.",
+          "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1556662",
+          "articles": 4,
+          "outlets": 4,
+          "published_at": "2026-12-03T22:34:00+00:00",
+          "score": 12.7
+        }
+      ],
+      "country_briefs": [
+        {
+          "key": "2a54b96e",
+          "hash": "2a54b96ea9dbeeea",
+          "title": "강원 동해시, 15조원 규모 AI 데이터센터 착공…원전 1기급 전력 소비",
+          "summary": "강원도 동해시에 15조원 규모의 아시아 최대 AI 데이터센터가 착공되었으며, 이는 표준형 원전 1기 발전 용량을 상회하는 전력을 소비할 전망이다.",
+          "link": "https://view.asiae.co.kr/article/2026112809463727415",
+          "articles": 12,
+          "outlets": 10,
+          "published_at": "2026-11-28T02:38:00+00:00",
+          "country": "KR",
+          "country_kr": "한국",
+          "score": 12.4
+        },
+        {
+          "key": "b61322a8",
+          "hash": "b61322a8e72f7366",
+          "title": "미국 하원, AI 인프라 인허가 간소화 법안(BAAJA) 가결",
+          "summary": "미국 하원이 발전소, 송전선, 데이터센터 등 AI 핵심 인프라의 인허가 절차를 간소화하는 '미국 생활비 부담 완화 및 일자리 법(BAAJA)'을 통과시켰다.",
+          "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728108",
+          "articles": 5,
+          "outlets": 5,
+          "published_at": "2026-12-02T02:49:00+00:00",
+          "country": "US",
+          "country_kr": "미국",
+          "score": 12.4
+        },
+        {
+          "key": "70e33287",
+          "hash": "70e33287d09a50f1",
+          "title": "한수원, 체코 두코바니 원전 건설 현장 점검 및 사업 일정 협의",
+          "summary": "한수원이 체코 두코바니 원전사업의 2027년 건설허가 신청 및 2029년 착공을 위해 현지 발주사 및 정부와 협력 체계를 강화했다.",
+          "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=92819",
+          "articles": 3,
+          "outlets": 3,
+          "published_at": "2026-11-27T15:28:00+00:00",
+          "country": "CZ",
+          "country_kr": "체코",
+          "score": 11.1
+        },
+        {
+          "key": "73656c5c",
+          "hash": "73656c5ced4ba697",
+          "title": "영국 정부, 센트리카·X-에너지의 하틀풀 12기 SMR 프로젝트 원칙적 지지",
+          "summary": "영국 정부가 센트리카와 X-에너지가 하틀풀에 제안한 12기 Xe-100 SMR 프로젝트를 Advanced Nuclear Pipeline에 처음으로 등재했다.",
+          "link": "https://www.world-nuclear-news.org/articles/uk-endorses-x-energy-centrica-12-unit-htgr-project",
+          "articles": 2,
+          "outlets": 2,
+          "published_at": "2026-12-03T14:44:06+00:00",
+          "country": "GB",
+          "country_kr": "영국",
+          "score": 10.5
+        },
+        {
+          "key": "528e5702",
+          "hash": "528e5702dc1f2c38",
+          "title": "프랑스 마크롱 대통령, 신규 원전 8기 건설 계획 공식화",
+          "summary": "에마뉘엘 마크롱 프랑스 대통령이 신규 원전 8기 건설을 위한 구체적인 계획을 추진 중이라고 밝혔다.",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaEJZV2lsV1N1U3BQOXdWN0Z5Y3NIWVhDa0lCdnpGcmVsRWdvR2JweEZJUXJ2WDlGNEl3LTBKajY0NTJxeTBDTmxNRXl3MUdtbFVLVnMyd3NBSVBlNGxKYTlhVnhwTEtqSEE2NnBjUUFYWG4xMjVxTm95SEZ3ckc1U2ZMR1prQnpnU1lEMzlvVlNpbjZaYlkzY3M3QjE2dVZHVXh2RmJ6SW9FZENYeDZF?oc=5",
+          "articles": 2,
+          "outlets": 2,
+          "published_at": "2026-12-03T21:16:47+00:00",
+          "country": "FR",
+          "country_kr": "프랑스",
+          "score": 10.0
+        },
+        {
+          "key": "ca9885b3",
+          "hash": "ca9885b37977a654",
+          "title": "인도 라자스탄 RAPP-8호기, 최초 임계 도달",
+          "summary": "인도 라자스탄 원자력 발전소의 700MW급 가압중수로(PHWR)인 RAPP-8호기가 최초 임계에 도달했다.",
+          "link": "https://timesofindia.indiatimes.com/city/jaipur/rawatbhata-nuclear-reactor-achieves-first-criticality-pm-congratulates-scientists/articleshow/136336590.cms",
+          "articles": 4,
+          "outlets": 4,
+          "published_at": "2026-12-02T14:00:31+00:00",
+          "country": "IN",
+          "country_kr": "인도",
+          "score": 9.7
+        }
+      ],
+      "publications": [
+        {
+          "org": "에너지경제연구원(KEEI)",
+          "title": "[격주간] 세계 원전시장 인사이트(2026.11.27.)",
+          "url": "https://www.keei.re.kr/board.es?act=view&bid=0002&list_no=128637&mid=a10102050000",
+          "date": "2026-11-27",
+          "gist": "",
+          "relevance": ""
+        },
+        {
+          "org": "국제원자력기구(IAEA)",
+          "title": "원자력 발전소의 장기 운전 및 수명 관리",
+          "url": "http://www.iaea.org/publications/16152/long-term-operation-and-plant-life-management-of-nuclear-power-plants",
+          "date": "2026-11-17",
+          "gist": "원전 계속운전 및 노후화 관리를 위한 국제적 기술 지침과 정책적 고려사항 정리",
+          "relevance": "policy"
+        },
+        {
+          "org": "국제원자력기구(IAEA)",
+          "title": "소형모듈원자로(SMR) 프로젝트의 경제성 평가: 방법론 및 적용",
+          "url": "http://www.iaea.org/publications/16103/economic-appraisal-of-small-modular-reactor-projects-methodologies-and-applications",
+          "date": "2026-09-08",
+          "gist": "SMR 도입 시 경제성 분석을 위한 평가 방법론과 실제 사례 적용 방안 제시",
+          "relevance": "market"
+        },
+        {
+          "org": "국제원자력기구(IAEA)",
+          "title": "세계 우라늄 매장량 분포(UDEPO)",
+          "url": "http://www.iaea.org/publications/16095/world-distribution-of-uranium-deposits-udepo",
+          "date": "2026-08-10",
+          "gist": "전 세계 우라늄 광상 위치, 지질학적 특성 및 자원량 데이터베이스 현황",
+          "relevance": "market"
+        }
+      ],
+      "upcoming": [
+        {
+          "key": "67356821",
+          "hash": "67356821492f5a39",
+          "title": "한수원, 체코 원전 새 시공사 2027년 7월 선정…2036년 가동 목표 유지",
+          "summary": "한수원이 체코 두코바니 신규 원전 시공사 협상 결렬에 따라 내년 7월까지 공개경쟁 입찰로 새 한국 시공사를 선정하고 2036년 상업운전 일정을 그대로 추진한다.",
+          "link": "https://www.g-enews.com/view.php?ud=2026112807341767682bd56fbc3c_1",
+          "articles": 2,
+          "outlets": 2,
+          "published_at": "2026-11-27T23:14:00+00:00",
+          "date": "2026-12-10",
+          "precision": "day"
+        },
+        {
+          "key": "bf6bf88b",
+          "hash": "bf6bf88b2be50fea",
+          "title": "국회 재경위, SMR 국가전략기술 근거 신설 등 2026년 세법개정안 의결",
+          "summary": "국회 재경위가 SMR을 포함한 미래형 에너지 분야를 국가전략기술로 지정할 수 있는 법적 근거를 담은 세법개정안을 의결했다.",
+          "link": "https://www.electimes.com/news/articleView.html?idxno=375530",
+          "articles": 2,
+          "outlets": 2,
+          "published_at": "2026-12-01T05:26:00+00:00",
+          "date": "2027-01-01",
+          "precision": "day"
+        },
+        {
+          "key": "e700984d",
+          "hash": "e700984df7c87335",
+          "title": "정부, 내년 1월 미국 수주지원단 파견…원전·플랜트 공략",
+          "summary": "정부가 홍지선 국토부 장관을 단장으로 하는 수주지원단을 내년 1월 미국에 파견하여 원전, 플랜트, 데이터센터 분야 수주를 지원한다.",
+          "link": "https://www.sedaily.com/article/20121479",
+          "articles": 1,
+          "outlets": 1,
+          "published_at": "2026-12-01T09:42:00+00:00",
+          "date": "2027-01-01",
+          "precision": "month"
+        },
+        {
+          "key": "800fa86f",
+          "hash": "800fa86fa6fc73a8",
+          "title": "안진회계법인, SK에코플랜트 가치평가서 본체 외부수주 제외",
+          "summary": "안진회계법인이 SK에코플랜트 가치평가에서 본체 외부 신규수주를 제외하고 관계사 반도체 공사 중심 매출만 반영했다.",
+          "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195580",
+          "articles": 1,
+          "outlets": 1,
+          "published_at": "2026-12-01T08:22:00+00:00",
+          "date": "2027-02-05",
+          "precision": "day"
+        },
+        {
+          "key": "98a08cdc",
+          "hash": "98a08cdc891cb53f",
+          "title": "군산시, 새만금 AI 데이터센터 착공 및 첨단산업 생태계 구축 추진",
+          "summary": "김재준 군산시장이 내년 3월 새만금 AI 데이터센터 착공을 앞두고 기반시설 공급과 첨단산업 생태계 구축에 속도를 내겠다고 밝혔다.",
+          "link": "https://www.kmib.co.kr/article/20261129501373",
+          "articles": 1,
+          "outlets": 1,
+          "published_at": "2026-11-29T17:37:00+00:00",
+          "date": "2027-03-01",
+          "precision": "month"
+        }
+      ],
+      "repeat_filter": {
+        "previous_week": "2026-W48",
+        "excluded": [
+          {
+            "hash": "2f48af8f8f9b66ad",
+            "title": "원전 공론화위, 확대 측 전문위원 참여 중단에도 일정 강행",
+            "prior_hash": "c00c36980044c881",
+            "progression": "minor"
+          }
+        ],
+        "material_progress": [
+          {
+            "hash": "67356821492f5a39",
+            "title": "한수원, 체코 원전 새 시공사 2027년 7월 선정…2036년 가동 목표 유지",
+            "prior_hash": "1c099e39bd8f3c0f",
+            "progression_kind": "scale_advance",
+            "progression_detail": "deal:탐색→준공"
+          },
+          {
+            "hash": "346f0b6f03f10411",
+            "title": "한수원, 체코 두코바니 원전 시공사 재선정 절차 착수",
+            "prior_hash": "1c099e39bd8f3c0f",
+            "progression_kind": "scale_advance",
+            "progression_detail": "deal:탐색→입찰"
+          },
+          {
+            "hash": "b00215a8b4c76978",
+            "title": "미국, 데이터센터 전력망 확충 위해 인프라 인허가 절차 간소화",
+            "prior_hash": "8c98a508a4b86b35",
+            "progression_kind": "scale_advance",
+            "progression_detail": "permit:심사→승인"
+          }
+        ]
+      },
+      "_automation": {
+        "created_at": "2026-12-04T17:09:17.561278+09:00",
+        "message_html": "📅 <b>11/28-12/4 원자력 주간 판세</b>\n<i>총 1363건 검토 · must_read 98건</i>\n\n<b>이번 주 핵심</b>\n이번 주는 대만 탈원전 폐기 국민투표 가결과 미국 인프라 인허가 간소화 법안 통과 등 글로벌 차원의 원전 및 전력 인프라 전환 압력이 거세진 시기였다. 국내에서는 825조원 규모의 예산안이 통과되며 SMR과 첨단산업 R&amp;D 지원 기조가 확정되었고, 한수원의 체코 원전 시공사 재선정 절차 착수 등 후속 사업 관리가 본격화되었다. AI 데이터센터 확산에 따른 전력 수요 급증과 송전망 병목 현상이 주요 변수로 작용하며 에너지 안보와 실익 중심의 정책 수립이 가속화되고 있다.\n\n━━ <b>📌 이번 주</b> (11월 28일–12월 4일 · 주요 사건) ━━\n• <b>한수원, 체코 두코바니 원전 시공사 재선정 절차 착수</b>\n  한수원이 대우건설·두산에너빌리티 컨소시엄과의 시공계약 협상을 종료하고, 2027년 7월까지 새 시공사를 선정하기 위한 경쟁입찰을 추진한다.\n  이어지는 이슈 · 5건 · 매체 5곳\n  🔗 https://www.economytalk.kr/news/articleView.html?idxno=425592\n• <b>미 의회, 에너지 인프라 인허가 간소화 법안 통과…트럼프 서명 예정</b>\n  미 의회가 에너지 및 인프라 프로젝트의 인허가 절차를 간소화하고 송전망 확충 권한을 강화하는 법안을 통과시켰으며, 12월 3일 트럼프 대통령의 서명이 예상된다.\n  이어지는 이슈 · 6건 · 매체 5곳\n  🔗 https://www.powermag.com/congress-approves-bipartisan-energy-permitting-bill-sends-measure-to-trump\n• <b>국회, SMR 국가전략기술 지정 조세특례제한법 개정안 통과</b>\n  소형모듈원전(SMR)을 국가전략기술로 지정하여 세제 지원을 가능하게 하는 조세특례제한법 개정안이 국회 본회의를 통과했다.\n  이어지는 이슈 · 4건 · 매체 4곳\n  🔗 https://www.knnews.co.kr/news/articleView.php?idxno=1556662\n\n━━ <b>🌍 국가별 단신</b> ━━\n• <b>한국</b> — 강원 동해시, 15조원 규모 AI 데이터센터 착공…원전 1기급 전력 소비\n• <b>미국</b> — 미국 하원, AI 인프라 인허가 간소화 법안(BAAJA) 가결\n• <b>체코</b> — 한수원, 체코 두코바니 원전 건설 현장 점검 및 사업 일정 협의\n• <b>영국</b> — 영국 정부, 센트리카·X-에너지의 하틀풀 12기 SMR 프로젝트 원칙적 지지\n• <b>프랑스</b> — 프랑스 마크롱 대통령, 신규 원전 8기 건설 계획 공식화\n• <b>인도</b> — 인도 라자스탄 RAPP-8호기, 최초 임계 도달\n\n━━ <b>📚 이번 주 발간물</b> ━━\n• 에너지경제연구원(KEEI) · <b>[격주간] 세계 원전시장 인사이트(2026.11.27.)</b>\n  🔗 https://www.keei.re.kr/board.es?act=view&bid=0002&list_no=128637&mid=a10102050000\n• 국제원자력기구(IAEA) · <b>원자력 발전소의 장기 운전 및 수명 관리</b>\n  🔗 http://www.iaea.org/publications/16152/long-term-operation-and-plant-life-management-of-nuclear-power-plants\n• 국제원자력기구(IAEA) · <b>소형모듈원자로(SMR) 프로젝트의 경제성 평가: 방법론 및 적용</b>\n  🔗 http://www.iaea.org/publications/16103/economic-appraisal-of-small-modular-reactor-projects-methodologies-and-applications\n• 국제원자력기구(IAEA) · <b>세계 우라늄 매장량 분포(UDEPO)</b>\n  🔗 http://www.iaea.org/publications/16095/world-distribution-of-uranium-deposits-udepo\n\n━━ <b>🤖 해외 원전 AI·DX</b> (이번 주 사건 22건) ━━\n• <b>로사톰, 비상 상황 대응을 위한 AI 신뢰성 기준 발표</b>\n  러시아 · 운영·정비 · 발표 · 벤더 발표\n• <b>도쿄전력, 후쿠시마 제1원전 방사선량 측정에 4족 보행 로봇 투입</b>\n  일본 · 검사·진단 · 실적용 · DX\n• <b>일본 JAEA, 후쿠시마 제1원전 해체 현장에 원격 로봇 투입</b>\n  일본 · 해체 · 실적용 · DX\n\n━━ <b>🏛 정책 변화</b> ━━\n• <b>국회가 SMR 국가전략기술 지정 근거를 포함한 조세특례제한법 개정안을 본회의에서 통과시켰다.</b>\n  → 소형모듈원자로(SMR) 분야에 대한 실질적인 세제 지원과 민간 투자가 본격화되는 계기가 마련됐다.\n• <b>미국 의회가 발전소, 송전선, 데이터센터 등 핵심 인프라의 인허가 절차를 간소화하는 BAAJA 법안을 가결했다.</b>\n  → 글로벌 AI 인프라 확충과 전력망 건설의 주요 병목이었던 행정 지연 리스크가 크게 완화될 전망이다.\n\n━━ <b>주제별 강약</b> ━━\n▲ <b>SMR</b> — 수출입은행의 두산에너빌리티 SMR 전용공장 금융 지원과 정부의 국가전략기술 지정 등 제작 기반과 예산 지원이 동시에 진전되었다.\n▲ <b>원전운영</b> — 미국 팰리세이즈 원전의 재가동 절차 진전과 대만의 탈원전 폐기 국민투표 가결로 주요국의 가동 및 재개 움직임이 활발해졌다.\n▲ <b>전력수요</b> — 강원 동해 GS AI 데이터센터 착공과 제12차 전기본 최대 전력수요 전망 상향 등 AI 산업에 따른 전력 소비 압력이 가중되었다.\n― <b>우라늄</b> — 미국 랜스 광산의 사이버 사태 후 운영 재개 준비와 안타레스의 전환 계약 체결 등 공급선 다변화 노력이 지속되고 있다.\n\n━━ <b>🇰🇷 한국·한수원 직접 영향</b> ━━\n한수원은 체코 두코바니 원전의 적기 준공을 위해 2027년 7월 새 시공사 선정을 위한 공개경쟁 입찰 절차에 착수했으며 현지 사업관리를 강화하고 있다. 또한 한전원자력연료는 UAE 바라카 원전에 6개 주기 연료 추가 공급 계약을 체결하며 글로벌 신뢰를 입증했다.\n\n━━ <b>📌 그 밖에 짚어 둘 사건</b> ━━\n• <b>한전원자력연료, UAE 바라카 원전 연료 6개 주기 추가 공급 확정</b>\n  → 바라카 원전의 안정적인 장기 운영을 위한 핵연료 공급을 확정하며 K-원전의 후속 신뢰를 공고히 했다.\n  🔗 https://www.energy-news.co.kr/news/articleView.html?idxno=230204\n• <b>대만, 국민투표 통해 탈원전 정책 폐기 및 원전 재가동 결정</b>\n  → 전력난과 반도체 산업 수요 급증으로 대만이 탈원전 기조를 공식 철회하고 원전 활용으로 선회했다.\n  🔗 https://www.fnnews.com/news/202611282317118449\n\n━━ <b>📝 보고서 검토 후보</b> ━━\n• <b>체코 원전 시공사 재선정 전환에 따른 사업 리스크 분석 및 대응 전략</b> — 한수원이 시공계약 협상 종료 후 새 시공사 선정 절차에 돌입함에 따라 일정 준수 및 비용 구조 재점검 필요.\n• <b>미국 인프라 인허가 간소화 법안(BAAJA) 통과가 국내 원전·전력기기 수출에 미치는 영향</b> — 미국의 대규모 인프라 개혁 법안 통과로 현지 전력망 및 원전 건설 가속화가 예상되어 국내 기업의 수주 기회 확대.\n\n📋 <b>다음 주 모니터링 포인트</b>\n• 체코 두코바니 원전 신규 시공사 선정 입찰 진행 상황 및 발주처 협의 결과\n• 제12차 전력수급기본계획 공론화 과정에서의 원전 및 재생에너지 비중 권고안 내용\n• 미국 BAAJA 법안 시행에 따른 국내 전력기기 및 원전 기자재 수출 수혜 가시화 여부\n• 한빛 및 고리 등 노후 원전 계속운전 심사 및 지역 수용성 갈등 대응 동향\n\n🔁 <b>반복 등장</b>: #데이터센터 (328회), #SMR (193회), #AI (99회), #전력망 (89회), #한수원 (85회)\n🕳 <b>이번 주 소스 공백</b>: OECD NEA, US NRC, 산업통상자원부, 한국원자력안전기술원, World Nuclear Association, IEA",
+        "telegram": {
+          "status": "pending"
+        }
+      }
     }
   }
 }
