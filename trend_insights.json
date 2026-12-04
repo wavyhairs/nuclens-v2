@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-05T05:52:55.393643+09:00",
+ "generated_at": "2026-12-05T06:52:29.882173+09:00",
  "window": "7d",
  "items": [
   {
    "keyword": "데이터센터",
    "count_now": 332,
    "count_prev": 312,
-   "direction": "AI 데이터센터의 전력 수요 증가에 대응하기 위한 투자 유치와 전력원 확보 논의가 이어지는 한편, 데이터센터 구축 기간 단축과 운영 효율화를 위한 기술 도입 사례가 복합적으로 나타나고 있다.",
+   "direction": "미국의 해상 AI 데이터센터 투자 유치와 AWS의 구축 기간 단축 사례가 나타났으며, 국내에서는 AI 데이터센터 전력 수요 대응을 위한 신규 원전 입지 구체화 필요성이 제기되었다.",
    "evidence": [
     {
      "hash": "9919e67ef5ced984",
@@ -30,9 +30,9 @@
   },
   {
    "keyword": "SMR",
-   "count_now": 209,
+   "count_now": 210,
    "count_prev": 169,
-   "direction": "정부와 지자체의 대규모 예산 확정을 통해 SMR 기술 개발 및 제작지원센터 구축이 본격화되고 있으며, 국회의 국가전략기술 지정 법안 통과와 기업의 투자 확대가 동시에 진행되고 있다.",
+   "direction": "정부의 2027년 예산 확정과 경북도의 국비 확보를 통해 SMR 기술 개발 및 제작지원센터 구축 예산이 본격적으로 반영되었다. 또한 한수원과 두산그룹 등이 SMR을 포함한 미래 에너지 핵심기술 확보와 대규모 투자를 선포하였다.",
    "evidence": [
     {
      "hash": "1baa53d4c7667ad3",
@@ -53,9 +53,9 @@
      "date": "2026-12-04"
     },
     {
-     "hash": "ad36648dcddaa9b9",
-     "title_kr": "국회, SMR 국가전략기술 지정 조세특례제한법 개정안 통과",
-     "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1556662",
+     "hash": "6a5d79ba4649a0c8",
+     "title_kr": "두산그룹, 반도체 및 SMR 등 AI 인프라 분야 4조원대 투자 단행",
+     "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031409177570862",
      "date": "2026-12-04"
     }
    ]
@@ -64,7 +64,7 @@
    "keyword": "AI",
    "count_now": 99,
    "count_prev": 108,
-   "direction": "AI 데이터센터 및 인프라 구축을 위한 대규모 투자가 이어지는 동시에, 전력망 운영 효율화와 국가 중요시설 방호를 위한 AI 기술 도입 움직임이 확산되고 있다.",
+   "direction": "해상 AI 데이터센터 투자 유치 및 AI 추론 클라우드 기업의 CEO 선임 등 운영 효율화 움직임이 이어졌다. 국내에서는 SNT다이내믹스의 AI 기반 다중방어체계가 공개되며 원전 등 국가 중요시설 방호 활용 기대감이 제기되었다.",
    "evidence": [
     {
      "hash": "9919e67ef5ced984",
@@ -73,15 +73,15 @@
      "date": "2026-12-05"
     },
     {
-     "hash": "c02338c42fdf5881",
-     "title_kr": "ERCOT, 전력망 상호연결 병목 해소 위해 MIT와 AI 연구 협력",
-     "url": "https://www.powermag.com/machine-learning-curves-grid-interconnections-embrace-ai-to-solve-ai",
+     "hash": "2a403a69ec9f8a9b",
+     "title_kr": "AI 추론 클라우드 기업 그록, 구글 출신 사친 굽타 CEO 선임",
+     "url": "https://www.wikitree.co.kr/articles/1180265",
      "date": "2026-12-04"
     },
     {
-     "hash": "ba95d09250e053e5",
-     "title_kr": "스위스 에너지 전문가들, AI 활용한 전력망 운영 효율화 강조",
-     "url": "https://www.etnews.com/20261204000153",
+     "hash": "30678af51e96ba98",
+     "title_kr": "SNT다이내믹스, AI 기반 다중방어체계 K-MDS 공개…원전 방호 활용 기대",
+     "url": "https://www.munhwa.com/article/11636194",
      "date": "2026-12-04"
     }
    ]
@@ -90,8 +90,20 @@
    "keyword": "전력망",
    "count_now": 90,
    "count_prev": 98,
-   "direction": "미국의 인프라 인허가 간소화 법안 통과로 관련 기기 수출 확대가 기대되는 반면, 국내에서는 송변전 사업 지연으로 인해 첨단산업 단지의 전력 공급 차질 우려가 제기되고 있다.",
+   "direction": "미국의 에너지인프라개혁법 통과와 인허가 간소화 법안 서명으로 송배전망 투자 병목 완화 기대감이 커졌다. 반면 국내에서는 송변전 사업 준공 지연으로 반도체 및 AI 데이터센터의 전력 공급 차질 우려가 제기되었다.",
    "evidence": [
+    {
+     "hash": "115126cb1efee574",
+     "title_kr": "미국 에너지인프라개혁법 통과…LS일렉트릭 등 국내 전력기기 수혜 기대",
+     "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031657335750925",
+     "date": "2026-12-04"
+    },
+    {
+     "hash": "de7861c8b8ccce8a",
+     "title_kr": "트럼프 미국 대통령, 인프라 인허가 단축법(BAAJA) 서명",
+     "url": "https://biz.sbs.co.kr/article_hub/20000350799?division=NAVER",
+     "date": "2026-12-04"
+    },
     {
      "hash": "488c657c21413e1a",
      "title_kr": "미국, 인허가 개혁법안(BAAJA) 통과…전력망 투자 병목 완화 기대",
@@ -110,7 +122,7 @@
    "keyword": "한수원",
    "count_now": 88,
    "count_prev": 74,
-   "direction": "한국수력원자력은 원전 안전성 확보와 SMR, AI, 수소 등 미래 신사업을 아우르는 20대 핵심기술 개발을 공식 선포했다.",
+   "direction": "한수원은 원전 안전성, SMR, 에너지 융복합, AI 등을 포함한 20대 핵심기술 개발을 선포하며 미래 성장동력 확보에 나섰다. 이와 동시에 산림청과 협력하여 고리원자력본부에서 산불지연제 항공살포 훈련을 실시하며 발전소 보호 대응체계를 점검했다.",
    "evidence": [
     {
      "hash": "d7d3848a59035553",
@@ -125,9 +137,9 @@
      "date": "2026-12-04"
     },
     {
-     "hash": "0ce464f1cf176712",
-     "title_kr": "한수원, SMR·AI·수소 등 20대 핵심기술 개발 선포",
-     "url": "https://www.koreaittimes.com/news/articleView.html?idxno=159783",
+     "hash": "c8cfa408cba80063",
+     "title_kr": "한수원, 산림청과 고리본부 산불지연제 항공살포 훈련 실시",
+     "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306547",
      "date": "2026-12-04"
     }
    ]
@@ -136,8 +148,14 @@
    "keyword": "반도체",
    "count_now": 50,
    "count_prev": 38,
-   "direction": "용인 반도체 클러스터 등 첨단산업 단지 조성을 위한 기반시설 확충이 추진되고 있으나, 전력망 건설 지연에 따른 전력 공급 차질 문제가 함께 대두되고 있다.",
+   "direction": "두산그룹의 AI 및 반도체 소재 분야 대규모 투자와 용인시의 반도체 클러스터 기반시설 확충 추진이 나타났다. 그러나 송변전 사업 준공 지연으로 인해 반도체 클러스터 등 주요 산업단지의 전력 공급 차질 우려가 함께 제기되었다.",
    "evidence": [
+    {
+     "hash": "98220abad8ae0239",
+     "title_kr": "㈜두산, AI·반도체 소재 분야 4.3조원 투자 단행",
+     "url": "https://www.newstopkorea.com/ko-kr/articles/49367",
+     "date": "2026-12-04"
+    },
     {
      "hash": "402f8a5a1c78f6fb",
      "title_kr": "전력망 건설 지연으로 반도체·AI 데이터센터 전력 공급 차질 우려",
@@ -148,12 +166,6 @@
      "hash": "2fce01260ac27a63",
      "title_kr": "용인시, 반도체 클러스터 기반시설 확충 및 철도망 구축 추진",
      "url": "https://www.cfnews.kr/news/article.html?no=113978",
-     "date": "2026-12-04"
-    },
-    {
-     "hash": "e5c89dc50de36258",
-     "title_kr": "전력수급기본계획 송변전 사업 87건 중 78% 지연 … 충청권은 송전 경유지 반발",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVjZDSFhVenhaYXl0d1pnUldMVGlaVDg5Z3N2bm5PMDRVUWdIdDdYd3Z0SVJ6anpGcGVfdGI3VGljN2NnaXhCUGE3UFBzdUc4SkI5RFpLOTYxaUdUSkVndk1vb3ljeTdSdEltM05sN0ozMkZYM1hhNHdDcnhBUThSWtIBgAFBVV95cUxQVjZDSFhVenhaYXl0d1pnUldMVGlaVDg5Z3N2bm5PMDRVUWdIdDdYd3Z0SVJ6anpGcGVfdGI3VGljN2NnaXhCUGE3UFBzdUc4SkI5RFpLOTYxaUdUSkVndk1vb3ljeTdSdEltM05sN0ozMkZYM1hhNHdDcnhBUThSWg?oc=5",
      "date": "2026-12-04"
     }
    ]
