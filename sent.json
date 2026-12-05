@@ -5643,7 +5643,7 @@
   },
   "operational_alerts": {
     "version": 1,
-    "updated_at": "2026-12-05T20:31:00+00:00",
+    "updated_at": "2026-12-05T20:45:20+00:00",
     "items": {
       "source:DOE:stale": {
         "consecutive": 0,
@@ -5723,7 +5723,7 @@
         "title": "AI 요약이 원문과 맞지 않는 기사를 이번 수집에서 뺐습니다",
         "detail": "AI가 만든 제목·요약이 원문과 다른 내용을 가리키는 기사 1건을 두 번 만들어 봐도 맞지 않아 이번 수집에서 뺐습니다. 다음 수집에서 다시 만들어 보고, 6번 연속이면 보류합니다. 예: 「땅 대신 바다에 원전 띄운다…투자 7500만달러 몰린 美 스타트업」.",
         "severity": "critical",
-        "last_seen_at": "2026-12-05T20:31:00+00:00",
+        "last_seen_at": "2026-12-05T20:45:20+00:00",
         "last_observation_id": "2026-12-05T21:42:55.813211+09:00",
         "min_occurrences": 1,
         "first_seen_at": "2026-11-29T03:45:29+00:00",
@@ -5794,7 +5794,7 @@
         "title": "근거가 없는 해석 문장을 카드에서 지웠습니다",
         "detail": "기사 근거로 확인되지 않는 항목 1개를 카드 1개에서 빼고 발송했습니다.",
         "severity": "warning",
-        "last_seen_at": "2026-12-05T20:31:00+00:00",
+        "last_seen_at": "2026-12-05T20:45:20+00:00",
         "last_observation_id": "2026-12-04T20:51:39.260921+00:00",
         "min_occurrences": 2,
         "first_seen_at": "2026-12-04T20:52:51+00:00",
@@ -5807,14 +5807,14 @@
         "pending_notification": false
       },
       "quality:archive-integrity": {
-        "consecutive": 145,
+        "consecutive": 146,
         "scope": "data_gate",
         "active": true,
         "title": "신뢰하기 어려운 아카이브 기사를 자동 제외했습니다",
         "detail": "원문과 내용이 다른 기사를 사이트 출력에서 뺐습니다 — 새로 제외 0건 · 기존 제외 유지 4건. 사건일 73건은 사이트에 표시하지 않았습니다 — 원문 근거를 다시 확인할 수 없음 73건 · 날짜 이상 0건.",
         "severity": "critical",
-        "last_seen_at": "2026-12-05T20:31:00+00:00",
-        "last_observation_id": "github-run:47470130596",
+        "last_seen_at": "2026-12-05T20:45:20+00:00",
+        "last_observation_id": "github-run:47565165316",
         "min_occurrences": 1,
         "first_seen_at": "2026-08-17T19:52:52+00:00",
         "pending_notification": false,
@@ -5824,7 +5824,7 @@
         "level": "attention",
         "impact": "없음 — 제외된 기사만 사이트에서 빠지고, 나머지 뉴스와 서비스는 정상입니다.",
         "action": "필요 없음 — 자동으로 처리됐습니다. 매 빌드에서 다시 검사합니다.",
-        "technical": "checked=41374 quarantined=4 sanitized=73 sanitize_codes=source_unavailable:73 samples=0faaec9db87a, 2107047860d5, 2b7d62b5b3f7, 38edd8cffbc1, 5c87f37d62e3",
+        "technical": "checked=41429 quarantined=4 sanitized=73 sanitize_codes=source_unavailable:73 samples=0faaec9db87a, 2107047860d5, 2b7d62b5b3f7, 38edd8cffbc1, 5c87f37d62e3",
         "fingerprint": "q=4:ca2b08fddaf1eafc",
         "last_notified_fingerprint": "q=35:37a796ac13006af0",
         "delivery": "digest"
@@ -5878,14 +5878,14 @@
         "resolved_at": "2026-09-13T06:43:34+00:00"
       },
       "quality-event:audio-script-claim-removed": {
-        "consecutive": 4,
+        "consecutive": 5,
         "scope": "quality_event",
         "active": true,
         "title": "전문가 브리핑 대본에서 근거 없는 문단을 뺐습니다",
-        "detail": "2026-12-05 전문가 브리핑 대본에서 기사 근거로 확인되지 않는 문단 3건을 빼고 내보냈습니다.",
+        "detail": "2026-12-06 전문가 브리핑 대본에서 기사 근거로 확인되지 않는 문단 2건을 빼고 내보냈습니다.",
         "severity": "warning",
-        "last_seen_at": "2026-12-05T20:31:00+00:00",
-        "last_observation_id": "2026-12-05T12:10:48.818020+09:00",
+        "last_seen_at": "2026-12-05T20:45:20+00:00",
+        "last_observation_id": "2026-12-06T05:41:17.097824+09:00",
         "min_occurrences": 2,
         "first_seen_at": "2026-12-04T21:13:58+00:00",
         "pending_notification": false,
@@ -5895,8 +5895,8 @@
         "level": "attention",
         "impact": "없음 — 음원은 정상 발송됐고, 뺀 문단 외의 내용은 그대로입니다.",
         "action": "필요 없음 — 자동으로 정리됐습니다.",
-        "technical": "variant=expert date=2026-12-05 removed=3 action=sanitize",
-        "fingerprint": "removed:2026-12-05:expert:3:sanitize",
+        "technical": "variant=expert date=2026-12-06 removed=2 action=sanitize",
+        "fingerprint": "removed:2026-12-06:expert:2:sanitize",
         "resolution_notified_at": "2026-09-26T15:42:21+00:00",
         "delivery": "digest"
       },
@@ -6105,7 +6105,7 @@
         "action": "해당 사이트에 실제로 새 글이 있는지 한 번만 확인해 주세요.",
         "technical": "newest_pub=2026-11-18T05:00:00+00:00 quiet_days=17 threshold=14 observed_normal_gap_max=5",
         "fingerprint": "newest=2026-11-18T05:00:00+00:00",
-        "last_seen_at": "2026-12-05T20:31:00+00:00",
+        "last_seen_at": "2026-12-05T20:45:20+00:00",
         "last_observation_id": "2026-12-05T20:29:55+00:00",
         "min_occurrences": 1,
         "first_seen_at": "2026-12-02T06:49:50+00:00",
@@ -6573,9 +6573,9 @@
         "resolved_at": "2026-11-29T21:46:01+00:00"
       },
       "quality:audio-brief-missing": {
-        "consecutive": 4,
+        "consecutive": 0,
         "scope": "audio_pipeline",
-        "active": true,
+        "active": false,
         "title": "전문가 오디오 브리핑이 생성되지 않았습니다",
         "detail": "오늘 전문가 브리핑 음성이 만들어지지 않아 구독 채널에 나가지 않았습니다.",
         "severity": "warning",
@@ -6593,7 +6593,8 @@
         "last_notified_severity": "warning",
         "notifications": 3,
         "resolution_notified_at": "2026-09-25T00:25:09+00:00",
-        "delivery": "digest"
+        "delivery": "digest",
+        "resolved_at": "2026-12-05T20:45:20+00:00"
       },
       "source:FT 원자력:empty": {
         "consecutive": 0,
@@ -6654,7 +6655,7 @@
         "action": "해당 사이트에 새 글이 있는지 확인해 주세요.",
         "technical": "consecutive_empty=54 last_count=0",
         "fingerprint": "",
-        "last_seen_at": "2026-12-05T20:31:00+00:00",
+        "last_seen_at": "2026-12-05T20:45:20+00:00",
         "last_observation_id": "2026-12-05T20:29:55+00:00",
         "min_occurrences": 1,
         "delivery": "digest",
@@ -6692,7 +6693,7 @@
         "action": "필요 없음 — 원자력 기사가 여기 들어 있으면 topic_gate 의 어휘를 봐 주세요.",
         "technical": "demoted=1 newsis.com:not_required:0.0",
         "fingerprint": "off-topic~1",
-        "last_seen_at": "2026-12-05T20:31:00+00:00",
+        "last_seen_at": "2026-12-05T20:45:20+00:00",
         "last_observation_id": "2026-12-06T00:43:07.183780+09:00",
         "min_occurrences": 1,
         "delivery": "digest",
@@ -6711,7 +6712,7 @@
         "action": "필요 없음 — 새 소식이 여기 섞여 있으면 알려 주세요.",
         "technical": "newdaily.co.kr←ejanews.co.kr@2026-12-04 sim=0.875",
         "fingerprint": "story-echo~1",
-        "last_seen_at": "2026-12-05T20:31:00+00:00",
+        "last_seen_at": "2026-12-05T20:45:20+00:00",
         "last_observation_id": "2026-12-05T20:30:16.214190+00:00",
         "min_occurrences": 1,
         "delivery": "digest",
@@ -6730,7 +6731,7 @@
         "action": "해당 사이트에 실제로 새 글이 있는지 한 번만 확인해 주세요.",
         "technical": "newest_pub=2026-11-09T17:34:04+00:00 quiet_days=26 threshold=14 observed_normal_gap_max=5",
         "fingerprint": "newest=2026-11-09T17:34:04+00:00",
-        "last_seen_at": "2026-12-05T20:31:00+00:00",
+        "last_seen_at": "2026-12-05T20:45:20+00:00",
         "last_observation_id": "2026-12-05T20:29:55+00:00",
         "min_occurrences": 1,
         "delivery": "digest",
@@ -6769,7 +6770,7 @@
         "action": "틀린 기사가 보이면 알려 주세요. 자주 틀리면 저장소 변수 INTEGRITY_RELEASE 를 off 로 두면 예전처럼 보류합니다.",
         "technical": "released=1a118bc9:curation-regen:body:summary_source_mismatch,event_date_sourc",
         "fingerprint": "released~1",
-        "last_seen_at": "2026-12-05T20:31:00+00:00",
+        "last_seen_at": "2026-12-05T20:45:20+00:00",
         "last_observation_id": "2026-12-05T21:42:58.430036+09:00",
         "min_occurrences": 1,
         "delivery": "digest",
@@ -6904,8 +6905,8 @@
     }
   },
   "operational_digest": {
-    "last_sent_date": "2026-12-05",
-    "last_sent_at": "2026-12-04T21:13:58+00:00"
+    "last_sent_date": "2026-12-06",
+    "last_sent_at": "2026-12-05T20:45:20+00:00"
   },
   "integrity_holds": {
     "1109ad7084362cba": {
