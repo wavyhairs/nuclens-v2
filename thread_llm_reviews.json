@@ -7628,6 +7628,23 @@
       "right_title": "전력당국, 지역별 전력도매가격(LMP) 도입 추진…발전업계 반발",
       "verdict": "different_thread"
     },
+    "issue-074e1d56020a919b--story-e6f44558c2bf149b": {
+      "gate": {
+        "at": "2026-12-05T01:13:40+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "기후장관, 신규 원전 건설 여부 공론화 통해 결정 방침",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "공론화 방침 발표에서 실제 진행으로 연결",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "제12차 전기본 원전 비중 공론화 과정의 갈등과 과제",
+      "verdict": "same_thread"
+    },
     "issue-074e1d56020a919b--story-eab1acc56964ea11": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "기후장관, 신규 원전 건설 여부 공론화 통해 결정 방침",
@@ -13432,6 +13449,17 @@
       "reviewed_at": "2026-09-13T02:57:19.147638+00:00",
       "right_title": "미국 원자력 인허가 체계, 규제 속도 경쟁력 강화 방향으로 전환",
       "verdict": "same_thread"
+    },
+    "issue-139400d3cfa3db9f--issue-5acc5e77897a84d4": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "정부, 원전 공론화위원회 출범…12월 시민참여단 숙의 토론 착수",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "공론화위 출범과 전력수급기본계획 수요 전망 조정은 별개",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "AI 데이터센터 전력 수요 급증에 따른 전력수급기본계획 재조정",
+      "verdict": "different_thread"
     },
     "issue-139400d3cfa3db9f--issue-6260c0799db78ac9": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
@@ -28238,6 +28266,23 @@
       "right_title": "이 대통령, 광주 군공항 임시이전 2028년은 늦다…일정 단축 지시",
       "verdict": "same_thread"
     },
+    "issue-33b53bc5a243a876--story-e6f44558c2bf149b": {
+      "gate": {
+        "at": "2026-12-05T01:13:40+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제12차 전기본 원전 비중 공론화 과정의 갈등과 과제",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "동일한 사안에 대한 내용임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "제12차 전기본 원전 비중 공론화 과정의 갈등과 과제",
+      "verdict": "same_thread"
+    },
     "issue-33b53bc5a243a876--story-ea3cd0e3c5ec410e": {
       "gate": {
         "at": "2026-11-29T22:26:27+00:00",
@@ -32636,6 +32681,17 @@
       "reviewed_at": "2026-09-12T18:00:40.727296+00:00",
       "right_title": "제12차 전력수급기본계획(전기본) 수립 방향에 대한 기고문",
       "verdict": "same_thread"
+    },
+    "issue-3c3357d444dad489--issue-9a5b1e174d0f721a": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "김성환 장관, 산업용 지역요금제 초안 다음 주 공개",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "요금제 초안 공개와 공론화위 중단은 다른 사안임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "제12차 전기본 원전 공론화위, 원전 확대 측 전문위원 3명 활동 중단",
+      "verdict": "different_thread"
     },
     "issue-3c3357d444dad489--issue-aa165fa0824b87d8": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
@@ -53037,6 +53093,17 @@
       "right_title": "미 하원, 신규 원전 건설 및 인허가 개혁 법안 논의",
       "verdict": "different_thread"
     },
+    "issue-6260c0799db78ac9--story-23d0d57484d5aae2": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "AI 데이터센터 전력 수요 급증에 따른 전력수급기본계획 재조정",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "전기본 재조정과 데이터센터 인허가 간소화는 별개임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "정부, AI 데이터센터 전력 심사 및 인허가 절차 간소화",
+      "verdict": "different_thread"
+    },
     "issue-6260c0799db78ac9--story-242ac2ad82f1fa62": {
       "gate": {
         "at": "2026-10-20T19:51:51+00:00",
@@ -65355,6 +65422,17 @@
       "right_title": "국회입법조사처, 전기요금 정상화 계획 및 한전 부채 해결 방안 촉구",
       "verdict": "different_thread"
     },
+    "issue-76ffb07f2b6ccb8d--issue-9a5b1e174d0f721a": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제12차 전력수급기본계획(전기본) 수립 방향에 대한 기고문",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "일반 기고와 공론화위 위원 중단은 별개",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "제12차 전기본 원전 공론화위, 원전 확대 측 전문위원 3명 활동 중단",
+      "verdict": "different_thread"
+    },
     "issue-76ffb07f2b6ccb8d--issue-aa165fa0824b87d8": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "제12차 전력수급기본계획(전기본) 수립 방향에 대한 기고문",
@@ -65702,6 +65780,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-10-05T22:33:46.799041+00:00",
       "right_title": "합천군, 900MW급 오도산 양수발전소 11차 전기본 반영 추진",
+      "verdict": "different_thread"
+    },
+    "issue-76ffb07f2b6ccb8d--story-e6f44558c2bf149b": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제12차 전력수급기본계획(전기본) 수립 방향에 대한 기고문",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "기고문과 공론화 과정은 별개 사안",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "제12차 전기본 원전 비중 공론화 과정의 갈등과 과제",
       "verdict": "different_thread"
     },
     "issue-76ffb07f2b6ccb8d--story-ea3cd0e3c5ec410e": {
@@ -78709,6 +78798,23 @@
       "right_title": "11차 전기본 신규 양수발전 1.25GW 입찰, 발전사 수주 경쟁 심화",
       "verdict": "different_thread"
     },
+    "issue-9a5b1e174d0f721a--issue-ad1dfc1516ce97b7": {
+      "gate": {
+        "at": "2026-12-05T01:13:40+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제12차 전기본 원전 공론화위, 원전 확대 측 전문위원 3명 활동 중단",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "원전 확대 검토에서 공론화위 활동 중단으로 진행",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "제12차 전력수급기본계획, 원전 비중 확대 시험대",
+      "verdict": "same_thread"
+    },
     "issue-9a5b1e174d0f721a--issue-bd1c124b246d63a9": {
       "gate": {
         "at": "2026-11-27T21:56:55+00:00",
@@ -78747,6 +78853,23 @@
       "reviewed_at": "2026-11-27T21:55:42.755737+00:00",
       "right_title": "EU, 재생에너지·전력망 인허가 기간 단축 법안 잠정 합의",
       "verdict": "different_thread"
+    },
+    "issue-9a5b1e174d0f721a--story-012dd6118008d06b": {
+      "gate": {
+        "at": "2026-12-05T01:13:40+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제12차 전기본 원전 공론화위, 원전 확대 측 전문위원 3명 활동 중단",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "제12차 전기본 원전 공론화 관련 사안임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "제12차 전기본 원전 비중 공론화 과정의 갈등과 과제",
+      "verdict": "same_thread"
     },
     "issue-9a5b1e174d0f721a--story-1109b1b61645fa83": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
@@ -78787,6 +78910,34 @@
       "right_title": "제12차 전기본, 석탄발전 27기 LNG 전환 방안 제시",
       "verdict": "same_thread"
     },
+    "issue-9a5b1e174d0f721a--story-39a2e5de12c38fe1": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제12차 전기본 원전 공론화위, 원전 확대 측 전문위원 3명 활동 중단",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "공론화위 중단과 재생에너지 확대 전략은 별개임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "기후부, '전기국가' 전환 가속화 및 제12차 전력수급기본계획 반영 논의",
+      "verdict": "different_thread"
+    },
+    "issue-9a5b1e174d0f721a--story-546ff1104f5728a1": {
+      "gate": {
+        "at": "2026-12-05T01:13:40+00:00",
+        "basis": "ledger_link",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제12차 전기본 원전 공론화위, 원전 확대 측 전문위원 3명 활동 중단",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "원전 공론화 과정이 정부안 일정 연기로 이어짐",
+      "relationship": "cause_effect",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "김정호 국회 기노위원장 \"12차 전력계획 정부안, 내년 상반기로 연기\"",
+      "verdict": "same_thread"
+    },
     "issue-9a5b1e174d0f721a--story-54926bf5f41a0ad5": {
       "gate": {
         "at": "2026-12-03T20:56:27+00:00",
@@ -78815,6 +78966,23 @@
       "right_title": "브라질 대선 후보, 재생에너지 및 데이터센터 유치 전략 경쟁",
       "verdict": "different_thread"
     },
+    "issue-9a5b1e174d0f721a--story-722ebbf9d8676b8c": {
+      "gate": {
+        "at": "2026-12-05T01:13:40+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제12차 전기본 원전 공론화위, 원전 확대 측 전문위원 3명 활동 중단",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "동일한 사건에 대한 기사임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "제12차 전기본 원전 공론화위, 원전 확대 측 전문위원 3명 활동 중단",
+      "verdict": "same_thread"
+    },
     "issue-9a5b1e174d0f721a--story-74e5378ee7284fb8": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "기후부, 12차 전기본서 신규 원전 적정 설비 규모 결정 방침",
@@ -78826,6 +78994,23 @@
       "right_title": "GMI클라우드 CEO, AI 데이터센터 전력난 해소를 위해 아시아 사업 확대",
       "verdict": "different_thread"
     },
+    "issue-9a5b1e174d0f721a--story-7cc335e1d323e24c": {
+      "gate": {
+        "at": "2026-12-05T01:13:40+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제12차 전기본 원전 공론화위, 원전 확대 측 전문위원 3명 활동 중단",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "제12차 전기본 원전 공론화위원회의 진행 과정임",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "원전 공론화위원회, 25일 신규 원전 건설 관련 공개토론회 개최",
+      "verdict": "same_thread"
+    },
     "issue-9a5b1e174d0f721a--story-89fad957c99c4b5a": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "기후부, 12차 전기본서 신규 원전 적정 설비 규모 결정 방침",
@@ -78836,6 +79021,23 @@
       "reviewed_at": "2026-11-27T21:55:42.755737+00:00",
       "right_title": "튀르키예, 2035년까지 1080억 달러 투입해 재생에너지 120GW 구축",
       "verdict": "different_thread"
+    },
+    "issue-9a5b1e174d0f721a--story-9a5b1e174d0f721a": {
+      "gate": {
+        "at": "2026-12-05T01:13:40+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제12차 전기본 원전 공론화위, 원전 확대 측 전문위원 3명 활동 중단",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "제12차 전기본 원전 공론화위원회의 진행 과정임",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "원전 공론화위원회, 25일 신규 원전 건설 관련 공개토론회 개최",
+      "verdict": "same_thread"
     },
     "issue-9a5b1e174d0f721a--story-9b1fae628f12cba4": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
@@ -78857,6 +79059,28 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-11-27T21:55:42.755737+00:00",
       "right_title": "정부, 2030년 재생에너지 100GW 달성 위한 범정부 TF 운영",
+      "verdict": "different_thread"
+    },
+    "issue-9a5b1e174d0f721a--story-a72135a6a5be6dd5": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제12차 전기본 원전 공론화위, 원전 확대 측 전문위원 3명 활동 중단",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "공론화 갈등과 석탄 LNG 전환은 다른 쟁점",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "제12차 전기본, 석탄발전 27기 LNG 전환 방안 제시",
+      "verdict": "different_thread"
+    },
+    "issue-9a5b1e174d0f721a--story-bd2518971f310bc9": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제12차 전기본 원전 공론화위, 원전 확대 측 전문위원 3명 활동 중단",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "공론화위 중단과 양수발전소 추진은 전혀 다른 사안임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "합천군, 900MW급 오도산 양수발전소 11차 전기본 반영 추진",
       "verdict": "different_thread"
     },
     "issue-9a5b1e174d0f721a--story-d06a07a2db95689c": {
@@ -78901,6 +79125,34 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-11-27T21:55:42.755737+00:00",
       "right_title": "국회 국감서 산업용 지역별 차등요금제 시행에 따른 발전업계 손실 우려 제기",
+      "verdict": "different_thread"
+    },
+    "issue-9a5b1e174d0f721a--story-e6f44558c2bf149b": {
+      "gate": {
+        "at": "2026-12-05T01:13:40+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제12차 전기본 원전 공론화위, 원전 확대 측 전문위원 3명 활동 중단",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "제12차 전기본 원전 공론화 관련 사안임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "제12차 전기본 원전 비중 공론화 과정의 갈등과 과제",
+      "verdict": "same_thread"
+    },
+    "issue-9a5b1e174d0f721a--story-ea3cd0e3c5ec410e": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제12차 전기본 원전 공론화위, 원전 확대 측 전문위원 3명 활동 중단",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "공론화 갈등과 LNG 기준 검토는 별개 사안임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "정부, 제12차 전기본 내 LNG 발전 탄소 배출 기준 검토",
       "verdict": "different_thread"
     },
     "issue-9a5b1e174d0f721a--story-eab1acc56964ea11": {
@@ -78952,6 +79204,23 @@
       "relationship": "stage_progress",
       "reviewed_at": "2026-11-27T21:55:42.755737+00:00",
       "right_title": "김성환 기후장관, 12차 전기본에 ‘2040 탈석탄’ 계획 담을 것",
+      "verdict": "same_thread"
+    },
+    "issue-9a5b1e174d0f721a--story-fc306daa74c101ed": {
+      "gate": {
+        "at": "2026-12-05T01:13:40+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제12차 전기본 원전 공론화위, 원전 확대 측 전문위원 3명 활동 중단",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "제12차 전기본 원전 공론화위원회의 진행 과정임",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "원전 공론화위원회, 25일 신규 원전 건설 관련 공개토론회 개최",
       "verdict": "same_thread"
     },
     "issue-9a7b23e4ae5be6f3--issue-9e62e9f99422beca": {
@@ -86787,6 +87056,23 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-09-12T18:00:40.727296+00:00",
       "right_title": "정부, 2040년 재생에너지 220GW 확대 목표 제시",
+      "verdict": "same_thread"
+    },
+    "issue-ad1dfc1516ce97b7--story-e6f44558c2bf149b": {
+      "gate": {
+        "at": "2026-12-05T01:13:40+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제12차 전력수급기본계획, 원전 비중 확대 시험대",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "제12차 전기본 원전 비중 검토에서 공론화로 진행됨",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "제12차 전기본 원전 비중 공론화 과정의 갈등과 과제",
       "verdict": "same_thread"
     },
     "issue-ad1dfc1516ce97b7--story-ea3cd0e3c5ec410e": {
@@ -121220,6 +121506,23 @@
       "right_title": "전력당국, 지역별 전력도매가격(LMP) 도입 추진…발전업계 반발",
       "verdict": "different_thread"
     },
+    "story-012dd6118008d06b--story-e6f44558c2bf149b": {
+      "gate": {
+        "at": "2026-12-05T01:13:40+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제12차 전기본 원전 비중 공론화 과정의 갈등과 과제",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "제12차 전기본 공론화 갈등이라는 동일 사안",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "제12차 전기본 원전 비중 공론화 과정의 갈등과 과제",
+      "verdict": "same_thread"
+    },
     "story-012dd6118008d06b--story-ea3cd0e3c5ec410e": {
       "gate": {
         "at": "2026-10-10T22:18:58+00:00",
@@ -133486,6 +133789,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-11-06T22:20:01.884487+00:00",
       "right_title": "전력당국, 지역별 전력도매가격(LMP) 도입 추진…발전업계 반발",
+      "verdict": "different_thread"
+    },
+    "story-139400d3cfa3db9f--story-eab1acc56964ea11": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "정부, 원전 공론화 의제 확정…개별 사업 및 입지 논의 배제",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "원전 공론화 의제 확정과 AI 전력수요 하향 조정은 별개",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "정부, AI 데이터센터 전력 수요 전망치 3~4GW 하향 조정 검토",
       "verdict": "different_thread"
     },
     "story-139400d3cfa3db9f--story-efdcac882ff9f36b": {
@@ -146959,6 +147273,23 @@
       "reviewed_at": "2026-11-06T22:20:01.884487+00:00",
       "right_title": "전력당국, 지역별 전력도매가격(LMP) 도입 추진…발전업계 반발",
       "verdict": "different_thread"
+    },
+    "story-249bbc59c86e42a7--story-e6f44558c2bf149b": {
+      "gate": {
+        "at": "2026-12-05T01:13:40+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "원전 공론화위원회, 25일 신규 원전 건설 관련 공개토론회 개최",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "토론회 개최와 공론화 진행 과정",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "제12차 전기본 원전 비중 공론화 과정의 갈등과 과제",
+      "verdict": "same_thread"
     },
     "story-249bbc59c86e42a7--story-ea3cd0e3c5ec410e": {
       "gate": {
@@ -179822,6 +180153,23 @@
       "right_title": "합천군, 900MW급 오도산 양수발전소 11차 전기본 반영 추진",
       "verdict": "different_thread"
     },
+    "story-546ff1104f5728a1--story-e6f44558c2bf149b": {
+      "gate": {
+        "at": "2026-12-05T01:13:40+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "김정호 국회 기노위원장 \"12차 전력계획 정부안, 내년 상반기로 연기\"",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "12차 전기본 공론화 관련 동일 사안",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "제12차 전기본 원전 비중 공론화 과정의 갈등과 과제",
+      "verdict": "same_thread"
+    },
     "story-546ff1104f5728a1--story-ea3cd0e3c5ec410e": {
       "gate": {
         "at": "2026-10-28T19:31:07+00:00",
@@ -180018,6 +180366,23 @@
       "reviewed_at": "2026-12-03T20:54:55.291230+00:00",
       "right_title": "국회 국감서 산업용 지역별 차등요금제 시행에 따른 발전업계 손실 우려 제기",
       "verdict": "different_thread"
+    },
+    "story-54926bf5f41a0ad5--story-e6f44558c2bf149b": {
+      "gate": {
+        "at": "2026-12-05T01:13:40+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제12차 전기본 원전 공론화위, 원전 확대 측 전문위원 3명 활동 중단",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "제12차 전기본 원전 공론화 관련 사안임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "제12차 전기본 원전 비중 공론화 과정의 갈등과 과제",
+      "verdict": "same_thread"
     },
     "story-54926bf5f41a0ad5--story-ea3cd0e3c5ec410e": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
@@ -195512,6 +195877,23 @@
       "right_title": "국회 국감서 산업용 지역별 차등요금제 시행에 따른 발전업계 손실 우려 제기",
       "verdict": "different_thread"
     },
+    "story-722ebbf9d8676b8c--story-e6f44558c2bf149b": {
+      "gate": {
+        "at": "2026-12-05T01:13:40+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제12차 전기본 원전 공론화위, 원전 확대 측 전문위원 3명 활동 중단",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "제12차 전기본 원전 공론화 관련 사안임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "제12차 전기본 원전 비중 공론화 과정의 갈등과 과제",
+      "verdict": "same_thread"
+    },
     "story-722ebbf9d8676b8c--story-ea3cd0e3c5ec410e": {
       "gate": {
         "at": "2026-11-26T23:28:52+00:00",
@@ -202150,6 +202532,23 @@
       "reviewed_at": "2026-11-06T22:20:01.884487+00:00",
       "right_title": "전력당국, 지역별 전력도매가격(LMP) 도입 추진…발전업계 반발",
       "verdict": "different_thread"
+    },
+    "story-7cc335e1d323e24c--story-e6f44558c2bf149b": {
+      "gate": {
+        "at": "2026-12-05T01:13:40+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "원전 공론화위원회, 25일 신규 원전 건설 관련 공개토론회 개최",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "공론화 토론회와 이후 논란 과정",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "제12차 전기본 원전 비중 공론화 과정의 갈등과 과제",
+      "verdict": "same_thread"
     },
     "story-7cc335e1d323e24c--story-ea3cd0e3c5ec410e": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
@@ -212498,6 +212897,23 @@
       "right_title": "전력당국, 지역별 전력도매가격(LMP) 도입 추진…발전업계 반발",
       "verdict": "different_thread"
     },
+    "story-9a5b1e174d0f721a--story-e6f44558c2bf149b": {
+      "gate": {
+        "at": "2026-12-05T01:13:40+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "원전 공론화위원회, 25일 신규 원전 건설 관련 공개토론회 개최",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "공론화 일정과 후속 진행 과정",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "제12차 전기본 원전 비중 공론화 과정의 갈등과 과제",
+      "verdict": "same_thread"
+    },
     "story-9a5b1e174d0f721a--story-eab1acc56964ea11": {
       "gate": {
         "at": "2026-11-06T22:22:22+00:00",
@@ -217629,6 +218045,17 @@
       "right_title": "합천군, 900MW급 오도산 양수발전소 11차 전기본 반영 추진",
       "verdict": "different_thread"
     },
+    "story-a72135a6a5be6dd5--story-e6f44558c2bf149b": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제12차 전기본, 석탄발전 27기 LNG 전환 방안 제시",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "석탄 전환 방안과 원전 공론화는 다른 주제",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "제12차 전기본 원전 비중 공론화 과정의 갈등과 과제",
+      "verdict": "different_thread"
+    },
     "story-a72135a6a5be6dd5--story-ea3cd0e3c5ec410e": {
       "gate": {
         "at": "2026-11-29T22:26:27+00:00",
@@ -222124,6 +222551,17 @@
       "reviewed_at": "2026-11-01T20:01:37.113419+00:00",
       "right_title": "한미 핵잠수함 협력 1주년, 특별법 제정 및 농축·재처리 권한 확보 시급",
       "verdict": "same_thread"
+    },
+    "story-bd2518971f310bc9--story-e6f44558c2bf149b": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "합천군, 900MW급 오도산 양수발전소 11차 전기본 반영 추진",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "대상 전기본 차수가 다르고 별개의 지역 사업임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "제12차 전기본 원전 비중 공론화 과정의 갈등과 과제",
+      "verdict": "different_thread"
     },
     "story-bd2518971f310bc9--story-ea3cd0e3c5ec410e": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
@@ -228232,6 +228670,34 @@
       "reviewed_at": "2026-10-13T19:36:11.671952+00:00",
       "right_title": "웨스팅하우스, eVinci 마이크로원자로 임계 시험 성공",
       "verdict": "different_thread"
+    },
+    "story-e6f44558c2bf149b--story-ea3cd0e3c5ec410e": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제12차 전기본 원전 비중 공론화 과정의 갈등과 과제",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "원전 공론화와 LNG 배출 기준은 다른 측면",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "정부, 제12차 전기본 내 LNG 발전 탄소 배출 기준 검토",
+      "verdict": "different_thread"
+    },
+    "story-e6f44558c2bf149b--story-fc306daa74c101ed": {
+      "gate": {
+        "at": "2026-12-05T01:13:40+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제12차 전기본 원전 비중 공론화 과정의 갈등과 과제",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "토론회 개최와 공론화 과정의 논란",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-05T01:13:28.434222+00:00",
+      "right_title": "원전 공론화위원회, 25일 신규 원전 건설 관련 공개토론회 개최",
+      "verdict": "same_thread"
     },
     "story-e7194df18af9a0fe--story-f029b67e03227c12": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
