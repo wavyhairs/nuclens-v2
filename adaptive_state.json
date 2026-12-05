@@ -68,6 +68,14 @@
       "type": "plant",
       "until": "2026-11-04T15:40:59.155449+00:00"
     },
+    "ccus": {
+      "new_articles": 1,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-05T18:41:23.276293+00:00",
+      "term": "CCUS",
+      "type": "company",
+      "until": "2026-12-19T18:41:23.276293+00:00"
+    },
     "cfd": {
       "new_articles": 0,
       "reason": "성과 없음",
@@ -860,6 +868,14 @@
       "type": "plant",
       "until": "2026-12-07T21:41:43.213790+00:00"
     },
+    "에너지가브런즈윅": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-05T18:41:23.276293+00:00",
+      "term": "에너지가 브런즈윅",
+      "type": "plant",
+      "until": "2026-12-19T18:41:23.276293+00:00"
+    },
     "에너지의8개": {
       "new_articles": 0,
       "reason": "기간 만료",
@@ -1394,55 +1410,6 @@
     "date": "2026-12-06"
   },
   "terms": {
-    "ccus": {
-      "articles": 4,
-      "created_at": "2026-12-03T15:41:58.790761+00:00",
-      "domains": [
-        "asiae.co.kr",
-        "edaily.co.kr",
-        "vop.co.kr",
-        "lcnews.co.kr"
-      ],
-      "evidence": [
-        {
-          "domain": "asiae.co.kr",
-          "hash": "df7fe160630bc4fb",
-          "importance": "nice_to_know",
-          "title": "현대제철, 한수원과 탄소 포집 및 청정수소 사업 협력"
-        },
-        {
-          "domain": "edaily.co.kr",
-          "hash": "84183f05724a0bb1",
-          "importance": "nice_to_know",
-          "title": "한수원-현대제철, CCUS 및 청정수소 기술 개발 협력 MOU 체결"
-        },
-        {
-          "domain": "vop.co.kr",
-          "hash": "c7a67bc3fb83e97c",
-          "importance": "nice_to_know",
-          "title": "현대제철, 한수원과 탄소중립 위한 CCUS 기술 개발 협력"
-        }
-      ],
-      "expires_at": "2026-12-05T15:41:58.790761+00:00",
-      "importance": "nice_to_know",
-      "last_result_count": 0,
-      "last_run": "2026-12-05T15:41:28.280793+00:00",
-      "new_articles": 1,
-      "origin": "auto",
-      "planned_at": "2026-12-05T15:41:25.012068+00:00",
-      "queries_run": 4,
-      "query": "CCUS 원자력",
-      "score": 4.74,
-      "status": "extended",
-      "term": "CCUS",
-      "ttl_hours": 48,
-      "type": "company",
-      "yield_days": [
-        "2026-12-04"
-      ],
-      "yields": 1,
-      "zero_streak": 2
-    },
     "미래와도전": {
       "articles": 4,
       "created_at": "2026-12-03T15:41:58.790761+00:00",
@@ -1492,38 +1459,6 @@
       ],
       "yields": 2,
       "zero_streak": 0
-    },
-    "에너지가브런즈윅": {
-      "articles": 1,
-      "created_at": "2026-12-04T18:41:19.743799+00:00",
-      "domains": [
-        "ans.org"
-      ],
-      "evidence": [
-        {
-          "domain": "ans.org",
-          "hash": "14f6b8700abbd764",
-          "importance": "must_read",
-          "title": "듀크 에너지, 브런즈윅 원전 20년 계속운전 신청서 제출"
-        }
-      ],
-      "expires_at": "2026-12-05T18:41:19.743799+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-05T00:41:23.096908+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-05T00:41:19.873499+00:00",
-      "queries_run": 2,
-      "query": "에너지가 브런즈윅 원전",
-      "score": 3.6,
-      "status": "tracking",
-      "term": "에너지가 브런즈윅",
-      "ttl_hours": 24,
-      "type": "plant",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
     }
   },
   "version": 1
