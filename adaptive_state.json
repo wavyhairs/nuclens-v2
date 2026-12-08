@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 0,
+    "count": 3,
     "date": "2026-12-09"
   },
   "retired": {
@@ -132,14 +132,6 @@
       "type": "company",
       "until": "2026-11-19T18:41:04.366222+00:00"
     },
-    "erock": {
-      "new_articles": 0,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-09T21:41:16.872212+00:00",
-      "term": "ERock",
-      "type": "company",
-      "until": "2026-10-23T21:41:16.872212+00:00"
-    },
     "feed1": {
       "new_articles": 33,
       "reason": "질의 횟수 소진",
@@ -187,14 +179,6 @@
       "term": "Laser",
       "type": "company",
       "until": "2026-12-17T00:42:14.532206+00:00"
-    },
-    "lastenergy": {
-      "new_articles": 0,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-09T21:41:16.872212+00:00",
-      "term": "Last Energy",
-      "type": "company",
-      "until": "2026-10-23T21:41:16.872212+00:00"
     },
     "macst": {
       "new_articles": 11,
@@ -483,14 +467,6 @@
       "term": "국방위원회",
       "type": "org",
       "until": "2026-12-03T15:41:53.159143+00:00"
-    },
-    "국세청": {
-      "new_articles": 0,
-      "reason": "성과 없음",
-      "retired_at": "2026-10-09T21:41:19.248010+00:00",
-      "term": "국세청",
-      "type": "org",
-      "until": "2026-10-23T21:41:19.248010+00:00"
     },
     "국제자문위원회": {
       "new_articles": 0,
@@ -859,14 +835,6 @@
       "term": "에너지의 8개",
       "type": "plant",
       "until": "2026-11-12T18:29:33.388188+00:00"
-    },
-    "엘다바": {
-      "new_articles": 0,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-09T18:23:03.513677+00:00",
-      "term": "엘다바",
-      "type": "plant",
-      "until": "2026-10-23T18:23:03.513677+00:00"
     },
     "열고영덕": {
       "new_articles": 0,
@@ -1358,10 +1326,122 @@
     }
   },
   "spent": {
-    "count": 0,
+    "count": 3,
     "date": "2026-12-09"
   },
   "terms": {
+    "cpn": {
+      "articles": 1,
+      "created_at": "2026-12-08T21:42:08.419121+00:00",
+      "domains": [
+        "world-nuclear-news.org"
+      ],
+      "evidence": [
+        {
+          "domain": "world-nuclear-news.org",
+          "hash": "978774938e34a7b2",
+          "importance": "must_read",
+          "title": "프랑스, EPR2 원전 8기 추가 건설 결정 및 2030년 최종 투자 결정"
+        }
+      ],
+      "expires_at": "2026-12-09T21:42:08.419121+00:00",
+      "importance": "must_read",
+      "last_result_count": 0,
+      "last_run": "2026-12-08T21:42:12.228650+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-08T21:42:08.419121+00:00",
+      "queries_run": 1,
+      "query": "CPN 원자력",
+      "score": 3.6,
+      "status": "tracking",
+      "term": "CPN",
+      "ttl_hours": 24,
+      "type": "company",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
+    },
+    "외에epr2": {
+      "articles": 1,
+      "created_at": "2026-12-08T21:42:08.419121+00:00",
+      "domains": [
+        "world-nuclear-news.org"
+      ],
+      "evidence": [
+        {
+          "domain": "world-nuclear-news.org",
+          "hash": "978774938e34a7b2",
+          "importance": "must_read",
+          "title": "프랑스, EPR2 원전 8기 추가 건설 결정 및 2030년 최종 투자 결정"
+        }
+      ],
+      "expires_at": "2026-12-09T21:42:08.419121+00:00",
+      "importance": "must_read",
+      "last_result_count": 0,
+      "last_run": "2026-12-08T21:42:12.228650+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-08T21:42:08.419121+00:00",
+      "queries_run": 1,
+      "query": "외에 EPR2 원전",
+      "score": 3.6,
+      "status": "tracking",
+      "term": "외에 EPR2",
+      "ttl_hours": 24,
+      "type": "plant",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
+    },
+    "전국15개": {
+      "articles": 3,
+      "created_at": "2026-12-08T21:42:08.419121+00:00",
+      "domains": [
+        "energydaily.co.kr",
+        "popcornnews.net",
+        "gukjenews.com"
+      ],
+      "evidence": [
+        {
+          "domain": "energydaily.co.kr",
+          "hash": "baf773466d96c2d6",
+          "importance": "nice_to_know",
+          "title": "한수원, 겨울철 전력수급 대책기간 맞아 전국 원전 안전운영 점검"
+        },
+        {
+          "domain": "popcornnews.net",
+          "hash": "ddf16274ac2492ef",
+          "importance": "noise",
+          "title": "한수원, 겨울철 전력수급 대책기간 맞아 전국 원전 안전운영 점검"
+        },
+        {
+          "domain": "gukjenews.com",
+          "hash": "422d74c12c9c50dd",
+          "importance": "nice_to_know",
+          "title": "김회천 한수원 사장, 겨울철 전력수급 대비 원전 안전운영 점검"
+        }
+      ],
+      "expires_at": "2026-12-09T21:42:12.228650+00:00",
+      "importance": "nice_to_know",
+      "last_result_count": 1,
+      "last_run": "2026-12-08T21:42:12.228650+00:00",
+      "new_articles": 1,
+      "origin": "auto",
+      "planned_at": "2026-12-08T21:42:08.419121+00:00",
+      "queries_run": 1,
+      "query": "전국 15개 원전",
+      "score": 3.64,
+      "status": "extended",
+      "term": "전국 15개",
+      "ttl_hours": 24,
+      "type": "plant",
+      "yield_days": [
+        "2026-12-09"
+      ],
+      "yields": 1,
+      "zero_streak": 0
+    },
     "포항테크노파크가영덕": {
       "articles": 3,
       "created_at": "2026-12-08T12:41:44.517686+00:00",
