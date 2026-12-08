@@ -1,20 +1,23 @@
 {
  "attempts": {
-  "1ac9a6eb43fb5a16": 1,
+  "17aedfad8a4f5f69": 1,
+  "1ac9a6eb43fb5a16": 2,
   "2bcb5749b2acb78f": 1,
-  "37b1905e03da3576": 1,
   "3d9fcb4661dd1353": 1,
   "45625e3b8bfe9b38": 1,
-  "4fa9ce7e7cc8bf4f": 1,
+  "47fc4969b5f01085": 1,
+  "4fa9ce7e7cc8bf4f": 2,
   "527a839dd30e32c8": 1,
   "5fb7486f961db9e1": 1,
-  "6b1eb27333c66c5f": 1,
   "6f0261a78bec3be4": 1,
   "87934e0c31059a05": 2,
-  "a1a8fa60d4ca8cbe": 1,
+  "943aee46b48509df": 1,
+  "a1a8fa60d4ca8cbe": 2,
   "a285ced56cfcd662": 2,
+  "ae3ccacdd2c2aee9": 1,
   "b54d15ccd03cb002": 1,
   "c57e07f8fe82d0a2": 1,
+  "d933cb0e37fda61f": 1,
   "ee009d099546e44c": 1,
   "fa992022f585155f": 1,
   "ffe0675a9229f0d4": 1,
@@ -2403,6 +2406,13 @@
    "feed": "AI·Google 원전 AI(RU)",
    "in": false,
    "reason": "not_ai_use",
+   "v": 7
+  },
+  "0bbd214b19b8d123": {
+   "at": "2026-12-08T18:23:44.215419+00:00",
+   "feed": "AI·Google 원전 AI(JA)",
+   "in": false,
+   "reason": "datacenter_power",
    "v": 7
   },
   "0bc1af039b392f86": {
@@ -10489,6 +10499,13 @@
    "reason": "defense_weapons",
    "v": 7
   },
+  "37b1905e03da3576": {
+   "at": "2026-12-08T18:23:44.215419+00:00",
+   "feed": "AI·Google 원전 AI(RU)",
+   "in": false,
+   "reason": "defense_weapons",
+   "v": 7
+  },
   "37b2d79f0c770449": {
    "at": "2026-10-15T15:00:02.718376+00:00",
    "backfill": "research",
@@ -18233,6 +18250,13 @@
    "reason": "not_ai_use",
    "v": 7
   },
+  "63502ea22ba13514": {
+   "at": "2026-12-08T18:23:44.215419+00:00",
+   "feed": "AI·Google 원전 AI(RU)",
+   "in": false,
+   "reason": "ai_industry_general",
+   "v": 7
+  },
   "6365f629148e9d6f": {
    "at": "2026-11-12T09:53:17.454489+00:00",
    "feed": "",
@@ -19565,6 +19589,13 @@
    "in": false,
    "reason": "datacenter_power",
    "v": 6
+  },
+  "6b1eb27333c66c5f": {
+   "at": "2026-12-08T18:23:44.215419+00:00",
+   "feed": "AI·Google 원전 AI(JA)",
+   "in": false,
+   "reason": "datacenter_power",
+   "v": 7
   },
   "6b201c3a0ef8ea72": {
    "at": "2026-10-15T14:31:47.852905+00:00",
@@ -21016,6 +21047,13 @@
   "746b1df35a1321f1": {
    "at": "2026-10-20T09:51:07.443005+00:00",
    "feed": "AI·Google 제작사 AI(EN)",
+   "in": false,
+   "reason": "datacenter_power",
+   "v": 7
+  },
+  "747105003488c98c": {
+   "at": "2026-12-08T18:23:44.215419+00:00",
+   "feed": "AI·Google 원전 AI(JA)",
    "in": false,
    "reason": "datacenter_power",
    "v": 7
@@ -31244,6 +31282,13 @@
    "reason": "domestic",
    "v": 6
   },
+  "add93c2982be1f32": {
+   "at": "2026-12-08T18:23:44.215419+00:00",
+   "feed": "AI·Google 원전 AI(RU)",
+   "in": false,
+   "reason": "ai_industry_general",
+   "v": 7
+  },
   "add95dbe6abf08c3": {
    "at": "2026-11-18T03:46:11.839630+00:00",
    "feed": "",
@@ -34434,6 +34479,13 @@
    "in": false,
    "reason": "domestic",
    "v": 6
+  },
+  "bff22189e21c8fc7": {
+   "at": "2026-12-08T18:23:44.215419+00:00",
+   "feed": "AI·Google 원전 AI(RU)",
+   "in": false,
+   "reason": "defense_weapons",
+   "v": 7
   },
   "bffa0dbc72ff7df6": {
    "at": "2026-10-15T00:48:10.223284+00:00",
@@ -45553,180 +45605,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-04T15:49:10.357330+00:00",
-   "body": {
-    "attempted": 1,
-    "ok": 0
-   },
-   "candidates": 1,
-   "conflict_drop": 1,
-   "deferred": 0,
-   "duplicate": 0,
-   "excluded": 1,
-   "failed": 0,
-   "feeds": {
-    "AI·Google NEI AI": {
-     "candidates": 0,
-     "failed": 0,
-     "fetched": 1,
-     "fresh": 1,
-     "included": 0,
-     "judged": 0,
-     "stale_url": 0
-    },
-    "AI·Google NRC AI": {
-     "candidates": 0,
-     "failed": 0,
-     "fetched": 2,
-     "fresh": 0,
-     "included": 0,
-     "judged": 0,
-     "stale_url": 0
-    },
-    "AI·Google Атомная энергия 2.0": {
-     "candidates": 0,
-     "failed": 0,
-     "fetched": 65,
-     "fresh": 63,
-     "included": 0,
-     "judged": 0,
-     "stale_url": 0
-    },
-    "AI·Google 규제·연구소 AI(EN)": {
-     "candidates": 0,
-     "failed": 0,
-     "fetched": 28,
-     "fresh": 28,
-     "included": 0,
-     "judged": 0,
-     "stale_url": 0
-    },
-    "AI·Google 사업자 AI(EN)": {
-     "candidates": 0,
-     "failed": 0,
-     "fetched": 17,
-     "fresh": 17,
-     "included": 0,
-     "judged": 0,
-     "stale_url": 0
-    },
-    "AI·Google 원전 AI 벤더·제품(EN)": {
-     "candidates": 0,
-     "failed": 0,
-     "fetched": 7,
-     "fresh": 7,
-     "included": 0,
-     "judged": 0,
-     "stale_url": 0
-    },
-    "AI·Google 원전 AI(EN)": {
-     "candidates": 1,
-     "failed": 0,
-     "fetched": 28,
-     "fresh": 28,
-     "included": 0,
-     "judged": 1,
-     "stale_url": 0
-    },
-    "AI·Google 원전 AI(FR)": {
-     "candidates": 0,
-     "failed": 0,
-     "fetched": 28,
-     "fresh": 28,
-     "included": 0,
-     "judged": 0,
-     "stale_url": 0
-    },
-    "AI·Google 원전 AI(JA)": {
-     "candidates": 0,
-     "failed": 0,
-     "fetched": 37,
-     "fresh": 37,
-     "included": 0,
-     "judged": 0,
-     "stale_url": 0
-    },
-    "AI·Google 원전 AI(RU)": {
-     "candidates": 0,
-     "failed": 0,
-     "fetched": 27,
-     "fresh": 27,
-     "included": 0,
-     "judged": 0,
-     "stale_url": 0
-    },
-    "AI·Google 원전 AI(ZH)": {
-     "candidates": 0,
-     "failed": 0,
-     "fetched": 51,
-     "fresh": 51,
-     "included": 0,
-     "judged": 0,
-     "stale_url": 0
-    },
-    "AI·Google 원전 디지털(EN)": {
-     "candidates": 0,
-     "failed": 0,
-     "fetched": 25,
-     "fresh": 25,
-     "included": 0,
-     "judged": 0,
-     "stale_url": 0
-    },
-    "AI·Google 제작사 AI(EN)": {
-     "candidates": 0,
-     "failed": 0,
-     "fetched": 11,
-     "fresh": 11,
-     "included": 0,
-     "judged": 0,
-     "stale_url": 0
-    },
-    "AI·Google 해외 규제기관 AI(EN) 1": {
-     "candidates": 0,
-     "failed": 0,
-     "fetched": 7,
-     "fresh": 7,
-     "included": 0,
-     "judged": 0,
-     "stale_url": 0
-    },
-    "AI·Google 해외 규제기관 AI(EN) 2": {
-     "candidates": 0,
-     "failed": 0,
-     "fetched": 20,
-     "fresh": 20,
-     "included": 0,
-     "judged": 0,
-     "stale_url": 0
-    },
-    "AI·IAEA 보도자료": {
-     "candidates": 0,
-     "failed": 0,
-     "fetched": 15,
-     "fresh": 1,
-     "included": 0,
-     "judged": 0,
-     "stale_url": 0
-    },
-    "공유 풀": {
-     "candidates": 0,
-     "failed": 0,
-     "fetched": 1192,
-     "fresh": 1192,
-     "included": 0,
-     "judged": 0,
-     "stale_url": 0
-    }
-   },
-   "guarded": 0,
-   "included": 0,
-   "judged": 1,
-   "pool": 1543,
-   "prefilter_out": 1394,
-   "seen": 147
-  },
-  {
    "at": "2026-12-04T18:46:02.166147+00:00",
    "body": {
     "attempted": 2,
@@ -52511,6 +52389,180 @@
    "pool": 1260,
    "prefilter_out": 1140,
    "seen": 107
+  },
+  {
+   "at": "2026-12-08T18:23:44.215419+00:00",
+   "body": {
+    "attempted": 11,
+    "ok": 9
+   },
+   "candidates": 15,
+   "conflict_drop": 3,
+   "deferred": 0,
+   "duplicate": 2,
+   "excluded": 7,
+   "failed": 8,
+   "feeds": {
+    "AI·Google NEI AI": {
+     "candidates": 0,
+     "failed": 0,
+     "fetched": 5,
+     "fresh": 5,
+     "included": 0,
+     "judged": 0,
+     "stale_url": 0
+    },
+    "AI·Google NRC AI": {
+     "candidates": 0,
+     "failed": 0,
+     "fetched": 2,
+     "fresh": 0,
+     "included": 0,
+     "judged": 0,
+     "stale_url": 0
+    },
+    "AI·Google Атомная энергия 2.0": {
+     "candidates": 0,
+     "failed": 0,
+     "fetched": 29,
+     "fresh": 26,
+     "included": 0,
+     "judged": 0,
+     "stale_url": 0
+    },
+    "AI·Google 규제·연구소 AI(EN)": {
+     "candidates": 0,
+     "failed": 0,
+     "fetched": 40,
+     "fresh": 40,
+     "included": 0,
+     "judged": 0,
+     "stale_url": 0
+    },
+    "AI·Google 사업자 AI(EN)": {
+     "candidates": 0,
+     "failed": 0,
+     "fetched": 36,
+     "fresh": 36,
+     "included": 0,
+     "judged": 0,
+     "stale_url": 0
+    },
+    "AI·Google 원전 AI 벤더·제품(EN)": {
+     "candidates": 0,
+     "failed": 0,
+     "fetched": 5,
+     "fresh": 5,
+     "included": 0,
+     "judged": 0,
+     "stale_url": 0
+    },
+    "AI·Google 원전 AI(EN)": {
+     "candidates": 3,
+     "failed": 0,
+     "fetched": 43,
+     "fresh": 43,
+     "included": 0,
+     "judged": 0,
+     "stale_url": 0
+    },
+    "AI·Google 원전 AI(FR)": {
+     "candidates": 0,
+     "failed": 0,
+     "fetched": 61,
+     "fresh": 61,
+     "included": 0,
+     "judged": 0,
+     "stale_url": 0
+    },
+    "AI·Google 원전 AI(JA)": {
+     "candidates": 3,
+     "failed": 0,
+     "fetched": 35,
+     "fresh": 35,
+     "included": 0,
+     "judged": 3,
+     "stale_url": 0
+    },
+    "AI·Google 원전 AI(RU)": {
+     "candidates": 4,
+     "failed": 0,
+     "fetched": 59,
+     "fresh": 59,
+     "included": 0,
+     "judged": 4,
+     "stale_url": 0
+    },
+    "AI·Google 원전 AI(ZH)": {
+     "candidates": 0,
+     "failed": 0,
+     "fetched": 50,
+     "fresh": 50,
+     "included": 0,
+     "judged": 0,
+     "stale_url": 0
+    },
+    "AI·Google 원전 디지털(EN)": {
+     "candidates": 1,
+     "failed": 0,
+     "fetched": 27,
+     "fresh": 27,
+     "included": 0,
+     "judged": 0,
+     "stale_url": 0
+    },
+    "AI·Google 제작사 AI(EN)": {
+     "candidates": 0,
+     "failed": 0,
+     "fetched": 22,
+     "fresh": 22,
+     "included": 0,
+     "judged": 0,
+     "stale_url": 0
+    },
+    "AI·Google 해외 규제기관 AI(EN) 1": {
+     "candidates": 0,
+     "failed": 0,
+     "fetched": 7,
+     "fresh": 7,
+     "included": 0,
+     "judged": 0,
+     "stale_url": 0
+    },
+    "AI·Google 해외 규제기관 AI(EN) 2": {
+     "candidates": 0,
+     "failed": 0,
+     "fetched": 16,
+     "fresh": 16,
+     "included": 0,
+     "judged": 0,
+     "stale_url": 0
+    },
+    "AI·IAEA 보도자료": {
+     "candidates": 0,
+     "failed": 0,
+     "fetched": 15,
+     "fresh": 0,
+     "included": 0,
+     "judged": 0,
+     "stale_url": 0
+    },
+    "공유 풀": {
+     "candidates": 4,
+     "failed": 0,
+     "fetched": 875,
+     "fresh": 875,
+     "included": 0,
+     "judged": 0,
+     "stale_url": 0
+    }
+   },
+   "guarded": 0,
+   "included": 0,
+   "judged": 7,
+   "pool": 1307,
+   "prefilter_out": 1184,
+   "seen": 103
   }
  ]
 }
