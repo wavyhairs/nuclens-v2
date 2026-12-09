@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 0,
+    "count": 3,
     "date": "2026-12-10"
   },
   "retired": {
@@ -1302,7 +1302,7 @@
     }
   },
   "spent": {
-    "count": 3,
+    "count": 6,
     "date": "2026-12-10"
   },
   "terms": {
@@ -1338,6 +1338,52 @@
         "2026-12-09"
       ],
       "yields": 1,
+      "zero_streak": 1
+    },
+    "sfr": {
+      "articles": 3,
+      "created_at": "2026-12-09T18:41:24.556524+00:00",
+      "domains": [
+        "kaeri.re.kr",
+        "knpnews.com",
+        "todayenergy.kr"
+      ],
+      "evidence": [
+        {
+          "domain": "kaeri.re.kr",
+          "hash": "2e5065c4aa10e71a",
+          "importance": "nice_to_know",
+          "title": "원자력연·현대건설·한전기술, 250MW급 SFR SMR '헬리오스' 설계 협력"
+        },
+        {
+          "domain": "knpnews.com",
+          "hash": "877959857c2bc710",
+          "importance": "nice_to_know",
+          "title": "원자력연구원·현대건설·한전기술, 국산 소듐냉각고속로(SFR) '헬리오스' 개발 착수"
+        },
+        {
+          "domain": "todayenergy.kr",
+          "hash": "dfc440642f9fa478",
+          "importance": "nice_to_know",
+          "title": "원자력연·현대건설·한전기술, 250MW급 SFR '헬리오스' 개발 협력"
+        }
+      ],
+      "expires_at": "2026-12-10T18:41:24.556524+00:00",
+      "importance": "nice_to_know",
+      "last_result_count": 0,
+      "last_run": "2026-12-09T18:41:27.945915+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-09T18:41:24.556524+00:00",
+      "queries_run": 1,
+      "query": "SFR 원자력",
+      "score": 3.04,
+      "status": "tracking",
+      "term": "SFR",
+      "ttl_hours": 24,
+      "type": "company",
+      "yield_days": [],
+      "yields": 0,
       "zero_streak": 1
     },
     "맞아전국": {
@@ -1385,6 +1431,38 @@
       "yield_days": [],
       "yields": 0,
       "zero_streak": 2
+    },
+    "사우디에ap1000": {
+      "articles": 1,
+      "created_at": "2026-12-09T18:41:24.556524+00:00",
+      "domains": [
+        "world-nuclear-news.org"
+      ],
+      "evidence": [
+        {
+          "domain": "world-nuclear-news.org",
+          "hash": "c498a44524f54f11",
+          "importance": "must_read",
+          "title": "미국 웨스팅하우스, 사우디에 AP1000 원전 2기 건설 제안 준비 완료"
+        }
+      ],
+      "expires_at": "2026-12-10T18:41:24.556524+00:00",
+      "importance": "must_read",
+      "last_result_count": 0,
+      "last_run": "2026-12-09T18:41:27.945915+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-09T18:41:24.556524+00:00",
+      "queries_run": 1,
+      "query": "사우디에 AP1000 원전",
+      "score": 3.6,
+      "status": "tracking",
+      "term": "사우디에 AP1000",
+      "ttl_hours": 24,
+      "type": "plant",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
     },
     "외에epr2": {
       "articles": 1,
@@ -1507,6 +1585,38 @@
         "2026-12-09"
       ],
       "yields": 2,
+      "zero_streak": 1
+    },
+    "프로젝트에ap1000": {
+      "articles": 1,
+      "created_at": "2026-12-09T18:41:24.556524+00:00",
+      "domains": [
+        "world-nuclear-news.org"
+      ],
+      "evidence": [
+        {
+          "domain": "world-nuclear-news.org",
+          "hash": "c498a44524f54f11",
+          "importance": "must_read",
+          "title": "미국 웨스팅하우스, 사우디에 AP1000 원전 2기 건설 제안 준비 완료"
+        }
+      ],
+      "expires_at": "2026-12-10T18:41:24.556524+00:00",
+      "importance": "must_read",
+      "last_result_count": 0,
+      "last_run": "2026-12-09T18:41:27.945915+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-09T18:41:24.556524+00:00",
+      "queries_run": 1,
+      "query": "프로젝트에 AP1000 원전",
+      "score": 3.6,
+      "status": "tracking",
+      "term": "프로젝트에 AP1000",
+      "ttl_hours": 24,
+      "type": "plant",
+      "yield_days": [],
+      "yields": 0,
       "zero_streak": 1
     }
   },
