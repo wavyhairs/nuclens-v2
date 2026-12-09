@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 3,
+    "count": 4,
     "date": "2026-12-10"
   },
   "retired": {
@@ -539,6 +539,14 @@
       "term": "만료로 정지된",
       "type": "plant",
       "until": "2026-11-12T21:40:39.124423+00:00"
+    },
+    "맞아전국": {
+      "new_articles": 0,
+      "reason": "성과 없음",
+      "retired_at": "2026-12-09T21:41:35.826430+00:00",
+      "term": "맞아 전국",
+      "type": "plant",
+      "until": "2026-12-23T21:41:35.826430+00:00"
     },
     "문무대왕과학연구소": {
       "new_articles": 1,
@@ -1302,7 +1310,7 @@
     }
   },
   "spent": {
-    "count": 6,
+    "count": 9,
     "date": "2026-12-10"
   },
   "terms": {
@@ -1386,51 +1394,52 @@
       "yields": 0,
       "zero_streak": 1
     },
-    "맞아전국": {
-      "articles": 3,
-      "created_at": "2026-12-09T00:41:41.486489+00:00",
+    "toss": {
+      "articles": 4,
+      "created_at": "2026-12-09T21:41:32.208104+00:00",
       "domains": [
-        "energydaily.co.kr",
-        "popcornnews.net",
-        "e2news.com"
+        "energy-news.co.kr",
+        "knpnews.com",
+        "khnp.co.kr",
+        "newscj.com"
       ],
       "evidence": [
         {
-          "domain": "energydaily.co.kr",
-          "hash": "baf773466d96c2d6",
+          "domain": "energy-news.co.kr",
+          "hash": "b7a0d48e426ceb78",
           "importance": "nice_to_know",
-          "title": "한수원, 겨울철 전력수급 대책기간 맞아 전국 원전 안전운영 점검"
+          "title": "한수원, 신한울 1·2호기 디지털 운전지원시스템(TOSS) 준공"
         },
         {
-          "domain": "popcornnews.net",
-          "hash": "ddf16274ac2492ef",
-          "importance": "noise",
-          "title": "한수원, 겨울철 전력수급 대책기간 맞아 전국 원전 안전운영 점검"
+          "domain": "knpnews.com",
+          "hash": "980484259170d552",
+          "importance": "nice_to_know",
+          "title": "한수원, 신한울 1·2호기 운영기술지침서 운전지원시스템(TOSS) 구축 완료"
         },
         {
-          "domain": "e2news.com",
-          "hash": "657d5cac17e1ec7d",
+          "domain": "khnp.co.kr",
+          "hash": "0f587599088da9bd",
           "importance": "nice_to_know",
-          "title": "한수원, 겨울철 전력수급 대책기간 맞아 전국 원전소장 회의 개최"
+          "title": "한수원, 신한울 1·2호기 운전지원시스템(TOSS) 구축 완료"
         }
       ],
-      "expires_at": "2026-12-10T00:41:41.486489+00:00",
+      "expires_at": "2026-12-10T21:41:32.208104+00:00",
       "importance": "nice_to_know",
       "last_result_count": 0,
-      "last_run": "2026-12-09T09:41:40.676572+00:00",
+      "last_run": "2026-12-09T21:41:35.826354+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "planned_at": "2026-12-09T09:41:38.290485+00:00",
-      "queries_run": 2,
-      "query": "맞아 전국 원전",
-      "score": 3.64,
+      "planned_at": "2026-12-09T21:41:32.208104+00:00",
+      "queries_run": 1,
+      "query": "TOSS 원자력",
+      "score": 3.96,
       "status": "tracking",
-      "term": "맞아 전국",
+      "term": "TOSS",
       "ttl_hours": 24,
-      "type": "plant",
+      "type": "company",
       "yield_days": [],
       "yields": 0,
-      "zero_streak": 2
+      "zero_streak": 1
     },
     "사우디에ap1000": {
       "articles": 1,
@@ -1519,24 +1528,25 @@
           "title": "프랑스, 차세대 EPR2 원자로 8기 추가 건설 발표…최대 20기 확충 전망"
         }
       ],
-      "expires_at": "2026-12-10T12:41:29.086501+00:00",
+      "expires_at": "2026-12-10T21:41:35.826354+00:00",
       "importance": "must_read",
-      "last_result_count": 7,
-      "last_run": "2026-12-09T12:41:29.086501+00:00",
-      "new_articles": 16,
+      "last_result_count": 2,
+      "last_run": "2026-12-09T21:41:35.826354+00:00",
+      "new_articles": 18,
       "origin": "auto",
-      "planned_at": "2026-12-09T12:41:27.560812+00:00",
-      "queries_run": 2,
+      "planned_at": "2026-12-09T21:41:32.208104+00:00",
+      "queries_run": 3,
       "query": "원자력정책위원회",
       "score": 4.1,
-      "status": "extended",
+      "status": "promote_candidate",
       "term": "원자력정책위원회",
       "ttl_hours": 24,
       "type": "org",
       "yield_days": [
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ],
-      "yields": 2,
+      "yields": 3,
       "zero_streak": 0
     },
     "전국15개": {
