@@ -1212,6 +1212,14 @@
       "type": "plant",
       "until": "2026-12-15T06:41:19.823397+00:00"
     },
+    "포항테크노파크가영덕": {
+      "new_articles": 0,
+      "reason": "성과 없음",
+      "retired_at": "2026-12-09T09:41:40.676640+00:00",
+      "term": "포항테크노파크가 영덕",
+      "type": "plant",
+      "until": "2026-12-23T09:41:40.676640+00:00"
+    },
     "한국경제인협회": {
       "new_articles": 0,
       "reason": "성과 없음",
@@ -1310,7 +1318,7 @@
     }
   },
   "spent": {
-    "count": 9,
+    "count": 11,
     "date": "2026-12-09"
   },
   "terms": {
@@ -1379,11 +1387,11 @@
       "expires_at": "2026-12-10T00:41:41.486489+00:00",
       "importance": "nice_to_know",
       "last_result_count": 0,
-      "last_run": "2026-12-09T00:41:43.998047+00:00",
+      "last_run": "2026-12-09T09:41:40.676572+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "planned_at": "2026-12-09T00:41:41.486489+00:00",
-      "queries_run": 1,
+      "planned_at": "2026-12-09T09:41:38.290485+00:00",
+      "queries_run": 2,
       "query": "맞아 전국 원전",
       "score": 3.64,
       "status": "tracking",
@@ -1392,7 +1400,7 @@
       "type": "plant",
       "yield_days": [],
       "yields": 0,
-      "zero_streak": 1
+      "zero_streak": 2
     },
     "외에epr2": {
       "articles": 1,
@@ -1516,52 +1524,6 @@
       ],
       "yields": 2,
       "zero_streak": 0
-    },
-    "포항테크노파크가영덕": {
-      "articles": 3,
-      "created_at": "2026-12-08T12:41:44.517686+00:00",
-      "domains": [
-        "etnews.com",
-        "segye.com",
-        "kyongbuk.co.kr"
-      ],
-      "evidence": [
-        {
-          "domain": "etnews.com",
-          "hash": "0001384b8cb5f9fb",
-          "importance": "nice_to_know",
-          "title": "포항TP, 영덕·포항 연계 '고래불 프로젝트' 첨단산업 거점 제안"
-        },
-        {
-          "domain": "segye.com",
-          "hash": "4e6c4cb6f033a4b7",
-          "importance": "nice_to_know",
-          "title": "포항TP, 영덕·포항 연계 ‘고래불 프로젝트’로 무탄소 에너지 거점 제안"
-        },
-        {
-          "domain": "kyongbuk.co.kr",
-          "hash": "0e7ecae6e2ce4b5c",
-          "importance": "nice_to_know",
-          "title": "포항테크노파크, 영덕 원전-포항 산단 결합 '고래불 프로젝트' 제안"
-        }
-      ],
-      "expires_at": "2026-12-10T12:41:44.517686+00:00",
-      "importance": "nice_to_know",
-      "last_result_count": 0,
-      "last_run": "2026-12-09T00:41:43.998047+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-09T00:41:41.486489+00:00",
-      "queries_run": 2,
-      "query": "포항테크노파크가 영덕 원전",
-      "score": 4.6,
-      "status": "tracking",
-      "term": "포항테크노파크가 영덕",
-      "ttl_hours": 48,
-      "type": "plant",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
     }
   },
   "version": 1
