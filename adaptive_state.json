@@ -1,7 +1,7 @@
 {
   "minted": {
     "count": 4,
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   },
   "retired": {
     "acrs": {
@@ -139,14 +139,6 @@
       "term": "EPRI",
       "type": "company",
       "until": "2026-11-19T18:41:04.366222+00:00"
-    },
-    "feed1": {
-      "new_articles": 33,
-      "reason": "질의 횟수 소진",
-      "retired_at": "2026-10-11T15:41:31.514882+00:00",
-      "term": "FEED 1",
-      "type": "company",
-      "until": "2026-10-25T15:41:31.514882+00:00"
     },
     "fser": {
       "new_articles": 0,
@@ -1326,10 +1318,42 @@
     }
   },
   "spent": {
-    "count": 12,
-    "date": "2026-12-10"
+    "count": 3,
+    "date": "2026-12-11"
   },
   "terms": {
+    "itar": {
+      "articles": 1,
+      "created_at": "2026-12-10T15:41:42.612915+00:00",
+      "domains": [
+        "theguru.co.kr"
+      ],
+      "evidence": [
+        {
+          "domain": "theguru.co.kr",
+          "hash": "a46947d2ea0acda9",
+          "importance": "must_read",
+          "title": "삼성중공업 원자력 추진선, 美 수출통제 대상 제외로 상용화 탄력"
+        }
+      ],
+      "expires_at": "2026-12-11T15:41:42.612915+00:00",
+      "importance": "must_read",
+      "last_result_count": 0,
+      "last_run": "2026-12-10T15:41:46.633530+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-10T15:41:42.612915+00:00",
+      "queries_run": 1,
+      "query": "ITAR 원자력",
+      "score": 3.6,
+      "status": "tracking",
+      "term": "ITAR",
+      "ttl_hours": 24,
+      "type": "company",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
+    },
     "sfr": {
       "articles": 3,
       "created_at": "2026-12-09T18:41:24.556524+00:00",
@@ -1497,6 +1521,81 @@
       "yields": 3,
       "zero_streak": 0
     },
+    "의원이방산": {
+      "articles": 3,
+      "created_at": "2026-12-10T15:41:42.612915+00:00",
+      "domains": [
+        "pinpointnews.co.kr",
+        "newsgn.com",
+        "snmnews.com"
+      ],
+      "evidence": [
+        {
+          "domain": "pinpointnews.co.kr",
+          "hash": "0ee060928732949f",
+          "importance": "nice_to_know",
+          "title": "허성무 의원, ‘강산업 경쟁력 강화법’ 개정안 발의…원전 소재 국산화 지원"
+        },
+        {
+          "domain": "newsgn.com",
+          "hash": "51d7ea74222c28c2",
+          "importance": "nice_to_know",
+          "title": "허성무 의원, 특수강 육성 및 철스크랩 유출 방지 'K-스틸 강화법' 발의"
+        },
+        {
+          "domain": "snmnews.com",
+          "hash": "b18722cb89f91404",
+          "importance": "nice_to_know",
+          "title": "허성무 의원, 방산·원전 소재 육성 위한 '철강산업 경쟁력 강화법' 발의"
+        }
+      ],
+      "expires_at": "2026-12-12T15:41:42.612915+00:00",
+      "importance": "nice_to_know",
+      "last_result_count": 0,
+      "last_run": "2026-12-10T15:41:46.633530+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-10T15:41:42.612915+00:00",
+      "queries_run": 1,
+      "query": "의원이 방산 원전",
+      "score": 4.6,
+      "status": "tracking",
+      "term": "의원이 방산",
+      "ttl_hours": 48,
+      "type": "plant",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
+    },
+    "전략투자협정": {
+      "articles": 1,
+      "created_at": "2026-12-10T15:41:42.612915+00:00",
+      "domains": [
+        "impacton.net"
+      ],
+      "evidence": [
+        {
+          "domain": "impacton.net",
+          "hash": "a1a6d76ab9a6edd1",
+          "importance": "must_read",
+          "title": "미국, 일본에 SMR·핵심광물 투자금 45일 내 납입 요구…일본 반발"
+        }
+      ],
+      "expires_at": "2026-12-11T15:41:42.612915+00:00",
+      "importance": "must_read",
+      "new_articles": 0,
+      "origin": "auto",
+      "queries_run": 0,
+      "query": "전략투자협정 원자력",
+      "score": 3.0,
+      "status": "tracking",
+      "term": "전략투자협정",
+      "ttl_hours": 24,
+      "type": "project",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 0
+    },
     "프로젝트에ap1000": {
       "articles": 1,
       "created_at": "2026-12-09T18:41:24.556524+00:00",
@@ -1524,6 +1623,52 @@
       "status": "tracking",
       "term": "프로젝트에 AP1000",
       "ttl_hours": 24,
+      "type": "plant",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
+    },
+    "호흐티프와북미유럽": {
+      "articles": 3,
+      "created_at": "2026-12-10T15:41:42.612915+00:00",
+      "domains": [
+        "koreaherald.com",
+        "issuenbiz.com",
+        "dailypop.kr"
+      ],
+      "evidence": [
+        {
+          "domain": "koreaherald.com",
+          "hash": "8d808681eb8ec8ad",
+          "importance": "nice_to_know",
+          "title": "현대건설, 터너·호흐티프와 북미·유럽 원전 시장 진출 협력"
+        },
+        {
+          "domain": "issuenbiz.com",
+          "hash": "c2b2952cacbdb23f",
+          "importance": "nice_to_know",
+          "title": "현대건설, 북미·유럽 원전시장 공동 진출 협약 체결"
+        },
+        {
+          "domain": "dailypop.kr",
+          "hash": "c3b526b21ed52e7c",
+          "importance": "nice_to_know",
+          "title": "현대건설, 미국 터너·독일 호흐티프와 원전·인프라 개발 MOU 체결"
+        }
+      ],
+      "expires_at": "2026-12-12T15:41:42.612915+00:00",
+      "importance": "nice_to_know",
+      "last_result_count": 0,
+      "last_run": "2026-12-10T15:41:46.633530+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-10T15:41:42.612915+00:00",
+      "queries_run": 1,
+      "query": "호흐티프와 북미·유럽 원전",
+      "score": 4.6,
+      "status": "tracking",
+      "term": "호흐티프와 북미·유럽",
+      "ttl_hours": 48,
       "type": "plant",
       "yield_days": [],
       "yields": 0,
