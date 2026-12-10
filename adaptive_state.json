@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 4,
+    "count": 5,
     "date": "2026-12-11"
   },
   "retired": {
@@ -347,6 +347,14 @@
       "term": "SSN",
       "type": "company",
       "until": "2026-11-17T15:42:15.926941+00:00"
+    },
+    "toss": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-10T21:41:46.495797+00:00",
+      "term": "TOSS",
+      "type": "company",
+      "until": "2026-12-24T21:41:46.495797+00:00"
     },
     "tunas": {
       "new_articles": 0,
@@ -1342,7 +1350,7 @@
     }
   },
   "spent": {
-    "count": 6,
+    "count": 9,
     "date": "2026-12-11"
   },
   "terms": {
@@ -1378,52 +1386,37 @@
       "yields": 0,
       "zero_streak": 1
     },
-    "toss": {
-      "articles": 4,
-      "created_at": "2026-12-09T21:41:32.208104+00:00",
+    "tandf": {
+      "articles": 1,
+      "created_at": "2026-12-10T21:41:46.495797+00:00",
       "domains": [
-        "energy-news.co.kr",
-        "knpnews.com",
-        "khnp.co.kr",
-        "newscj.com"
+        "texas.gov"
       ],
       "evidence": [
         {
-          "domain": "energy-news.co.kr",
-          "hash": "b7a0d48e426ceb78",
-          "importance": "nice_to_know",
-          "title": "한수원, 신한울 1·2호기 디지털 운전지원시스템(TOSS) 준공"
-        },
-        {
-          "domain": "knpnews.com",
-          "hash": "980484259170d552",
-          "importance": "nice_to_know",
-          "title": "한수원, 신한울 1·2호기 운영기술지침서 운전지원시스템(TOSS) 구축 완료"
-        },
-        {
-          "domain": "khnp.co.kr",
-          "hash": "0f587599088da9bd",
-          "importance": "nice_to_know",
-          "title": "한수원, 신한울 1·2호기 운전지원시스템(TOSS) 구축 완료"
+          "domain": "texas.gov",
+          "hash": "06312685f10f5392",
+          "importance": "must_read",
+          "title": "미국 텍사스주, 첨단 원자력 개발 펀드 통해 14개 프로젝트에 3.45억 달러 지원"
         }
       ],
-      "expires_at": "2026-12-10T21:41:32.208104+00:00",
-      "importance": "nice_to_know",
+      "expires_at": "2026-12-11T21:41:46.495797+00:00",
+      "importance": "must_read",
       "last_result_count": 0,
-      "last_run": "2026-12-10T18:41:28.429372+00:00",
+      "last_run": "2026-12-10T21:41:50.251448+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "planned_at": "2026-12-10T18:41:24.820150+00:00",
-      "queries_run": 2,
-      "query": "TOSS 원자력",
-      "score": 3.96,
+      "planned_at": "2026-12-10T21:41:46.495797+00:00",
+      "queries_run": 1,
+      "query": "TANDF 원자력",
+      "score": 3.6,
       "status": "tracking",
-      "term": "TOSS",
+      "term": "TANDF",
       "ttl_hours": 24,
       "type": "company",
       "yield_days": [],
       "yields": 0,
-      "zero_streak": 2
+      "zero_streak": 1
     },
     "원자력정책위원회": {
       "articles": 2,
@@ -1498,11 +1491,11 @@
       "expires_at": "2026-12-12T15:41:42.612915+00:00",
       "importance": "nice_to_know",
       "last_result_count": 0,
-      "last_run": "2026-12-10T15:41:46.633530+00:00",
+      "last_run": "2026-12-10T21:41:50.251448+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "planned_at": "2026-12-10T15:41:42.612915+00:00",
-      "queries_run": 1,
+      "planned_at": "2026-12-10T21:41:46.495797+00:00",
+      "queries_run": 2,
       "query": "의원이 방산 원전",
       "score": 4.6,
       "status": "tracking",
@@ -1511,7 +1504,7 @@
       "type": "plant",
       "yield_days": [],
       "yields": 0,
-      "zero_streak": 1
+      "zero_streak": 2
     },
     "전략투자협정": {
       "articles": 1,
@@ -1578,11 +1571,11 @@
       "expires_at": "2026-12-12T15:41:42.612915+00:00",
       "importance": "nice_to_know",
       "last_result_count": 0,
-      "last_run": "2026-12-10T15:41:46.633530+00:00",
+      "last_run": "2026-12-10T21:41:50.251448+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "planned_at": "2026-12-10T15:41:42.612915+00:00",
-      "queries_run": 1,
+      "planned_at": "2026-12-10T21:41:46.495797+00:00",
+      "queries_run": 2,
       "query": "호흐티프와 북미·유럽 원전",
       "score": 4.6,
       "status": "tracking",
@@ -1591,7 +1584,7 @@
       "type": "plant",
       "yield_days": [],
       "yields": 0,
-      "zero_streak": 1
+      "zero_streak": 2
     }
   },
   "version": 1
