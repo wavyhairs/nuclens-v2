@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 5,
+    "count": 6,
     "date": "2026-12-11"
   },
   "retired": {
@@ -1350,7 +1350,7 @@
     }
   },
   "spent": {
-    "count": 10,
+    "count": 12,
     "date": "2026-12-11"
   },
   "terms": {
@@ -1441,14 +1441,14 @@
           "title": "프랑스, 차세대 EPR2 원자로 8기 추가 건설 발표…최대 20기 확충 전망"
         }
       ],
-      "expires_at": "2026-12-10T21:41:35.826354+00:00",
+      "expires_at": "2026-12-12T03:41:46.472919+00:00",
       "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-10T18:41:28.429372+00:00",
-      "new_articles": 18,
+      "last_result_count": 1,
+      "last_run": "2026-12-11T03:41:46.472919+00:00",
+      "new_articles": 19,
       "origin": "auto",
-      "planned_at": "2026-12-10T18:41:24.820150+00:00",
-      "queries_run": 4,
+      "planned_at": "2026-12-11T03:41:43.726767+00:00",
+      "queries_run": 5,
       "query": "원자력정책위원회",
       "score": 4.1,
       "status": "promote_candidate",
@@ -1457,10 +1457,11 @@
       "type": "org",
       "yield_days": [
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
-      "yields": 3,
-      "zero_streak": 1
+      "yields": 4,
+      "zero_streak": 0
     },
     "의원이방산": {
       "articles": 3,
@@ -1536,6 +1537,54 @@
       "term": "전략투자협정",
       "ttl_hours": 24,
       "type": "project",
+      "yield_days": [
+        "2026-12-11"
+      ],
+      "yields": 1,
+      "zero_streak": 0
+    },
+    "한국자산관리공사": {
+      "articles": 3,
+      "created_at": "2026-12-11T03:41:43.726767+00:00",
+      "domains": [
+        "khnp.co.kr",
+        "e-platform.net",
+        "energydaily.co.kr"
+      ],
+      "evidence": [
+        {
+          "domain": "khnp.co.kr",
+          "hash": "8c92972066112731",
+          "importance": "nice_to_know",
+          "title": "한수원-한국자산관리공사, 원전 공급망 기업 금융지원 협약 체결"
+        },
+        {
+          "domain": "e-platform.net",
+          "hash": "692a9176dcf5229b",
+          "importance": "nice_to_know",
+          "title": "한수원-한국자산관리공사, 원전 공급망 중소·중견기업 금융지원 협약"
+        },
+        {
+          "domain": "energydaily.co.kr",
+          "hash": "adba375986f379b5",
+          "importance": "nice_to_know",
+          "title": "한수원-캠코, 원전 공급망 중소·중견기업 금융지원 업무협약 체결"
+        }
+      ],
+      "expires_at": "2026-12-12T03:41:46.472919+00:00",
+      "importance": "nice_to_know",
+      "last_result_count": 1,
+      "last_run": "2026-12-11T03:41:46.472919+00:00",
+      "new_articles": 1,
+      "origin": "auto",
+      "planned_at": "2026-12-11T03:41:43.726767+00:00",
+      "queries_run": 1,
+      "query": "한국자산관리공사 원자력",
+      "score": 3.7,
+      "status": "extended",
+      "term": "한국자산관리공사",
+      "ttl_hours": 24,
+      "type": "org",
       "yield_days": [
         "2026-12-11"
       ],
