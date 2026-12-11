@@ -1020,6 +1020,14 @@
       "type": "org",
       "until": "2026-12-03T18:41:48.177997+00:00"
     },
+    "전략투자협정": {
+      "new_articles": 2,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-11T18:41:33.350612+00:00",
+      "term": "전략투자협정",
+      "type": "project",
+      "until": "2026-12-25T18:41:33.350612+00:00"
+    },
     "전력연구소": {
       "new_articles": 9,
       "reason": "질의 횟수 소진",
@@ -1350,7 +1358,7 @@
     }
   },
   "spent": {
-    "count": 3,
+    "count": 6,
     "date": "2026-12-12"
   },
   "terms": {
@@ -1547,40 +1555,6 @@
       "yields": 0,
       "zero_streak": 2
     },
-    "전략투자협정": {
-      "articles": 1,
-      "created_at": "2026-12-10T15:41:42.612915+00:00",
-      "domains": [
-        "impacton.net"
-      ],
-      "evidence": [
-        {
-          "domain": "impacton.net",
-          "hash": "a1a6d76ab9a6edd1",
-          "importance": "must_read",
-          "title": "미국, 일본에 SMR·핵심광물 투자금 45일 내 납입 요구…일본 반발"
-        }
-      ],
-      "expires_at": "2026-12-11T18:41:28.429372+00:00",
-      "importance": "must_read",
-      "last_result_count": 2,
-      "last_run": "2026-12-10T18:41:28.429372+00:00",
-      "new_articles": 2,
-      "origin": "auto",
-      "planned_at": "2026-12-10T18:41:24.820150+00:00",
-      "queries_run": 1,
-      "query": "전략투자협정 원자력",
-      "score": 3.0,
-      "status": "extended",
-      "term": "전략투자협정",
-      "ttl_hours": 24,
-      "type": "project",
-      "yield_days": [
-        "2026-12-11"
-      ],
-      "yields": 1,
-      "zero_streak": 0
-    },
     "한국자산관리공사": {
       "articles": 3,
       "created_at": "2026-12-11T03:41:43.726767+00:00",
@@ -1708,9 +1682,12 @@
       ],
       "expires_at": "2026-12-12T15:41:35.076843+00:00",
       "importance": "",
+      "last_result_count": 0,
+      "last_run": "2026-12-11T18:41:37.061773+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "queries_run": 0,
+      "planned_at": "2026-12-11T18:41:33.350612+00:00",
+      "queries_run": 1,
       "query": "한국행정학회 원자력",
       "score": 3.23,
       "status": "tracking",
@@ -1719,7 +1696,7 @@
       "type": "org",
       "yield_days": [],
       "yields": 0,
-      "zero_streak": 0
+      "zero_streak": 1
     },
     "합동위원회": {
       "articles": 3,
@@ -1751,9 +1728,12 @@
       ],
       "expires_at": "2026-12-12T15:41:35.076843+00:00",
       "importance": "nice_to_know",
+      "last_result_count": 0,
+      "last_run": "2026-12-11T18:41:37.061773+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "queries_run": 0,
+      "planned_at": "2026-12-11T18:41:33.350612+00:00",
+      "queries_run": 1,
       "query": "합동위원회 원자력",
       "score": 3.7,
       "status": "tracking",
@@ -1762,7 +1742,7 @@
       "type": "org",
       "yield_days": [],
       "yields": 0,
-      "zero_streak": 0
+      "zero_streak": 1
     },
     "행정원이탈": {
       "articles": 2,
@@ -1865,9 +1845,12 @@
       ],
       "expires_at": "2026-12-12T15:41:35.076843+00:00",
       "importance": "must_read",
+      "last_result_count": 0,
+      "last_run": "2026-12-11T18:41:37.061773+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "queries_run": 0,
+      "planned_at": "2026-12-11T18:41:33.350612+00:00",
+      "queries_run": 1,
       "query": "확정 텍사스주 원전",
       "score": 3.6,
       "status": "tracking",
@@ -1876,7 +1859,7 @@
       "type": "plant",
       "yield_days": [],
       "yields": 0,
-      "zero_streak": 0
+      "zero_streak": 1
     }
   },
   "version": 1
