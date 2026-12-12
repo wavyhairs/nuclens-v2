@@ -156,6 +156,14 @@
       "type": "company",
       "until": "2026-10-30T03:41:21.846051+00:00"
     },
+    "itar": {
+      "new_articles": 2,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-12T00:41:27.088816+00:00",
+      "term": "ITAR",
+      "type": "company",
+      "until": "2026-12-26T00:41:27.088816+00:00"
+    },
     "jrtr": {
       "new_articles": 0,
       "reason": "성과 없음",
@@ -347,6 +355,14 @@
       "term": "SSN",
       "type": "company",
       "until": "2026-11-17T15:42:15.926941+00:00"
+    },
+    "tandf": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-12T00:41:27.088816+00:00",
+      "term": "TANDF",
+      "type": "company",
+      "until": "2026-12-26T00:41:27.088816+00:00"
     },
     "toss": {
       "new_articles": 0,
@@ -1374,76 +1390,10 @@
     }
   },
   "spent": {
-    "count": 9,
+    "count": 12,
     "date": "2026-12-12"
   },
   "terms": {
-    "itar": {
-      "articles": 1,
-      "created_at": "2026-12-10T15:41:42.612915+00:00",
-      "domains": [
-        "theguru.co.kr"
-      ],
-      "evidence": [
-        {
-          "domain": "theguru.co.kr",
-          "hash": "a46947d2ea0acda9",
-          "importance": "must_read",
-          "title": "삼성중공업 원자력 추진선, 美 수출통제 대상 제외로 상용화 탄력"
-        }
-      ],
-      "expires_at": "2026-12-12T00:41:16.492329+00:00",
-      "importance": "must_read",
-      "last_result_count": 2,
-      "last_run": "2026-12-11T00:41:16.492329+00:00",
-      "new_articles": 2,
-      "origin": "auto",
-      "planned_at": "2026-12-11T00:41:15.143328+00:00",
-      "queries_run": 2,
-      "query": "ITAR 원자력",
-      "score": 3.6,
-      "status": "extended",
-      "term": "ITAR",
-      "ttl_hours": 24,
-      "type": "company",
-      "yield_days": [
-        "2026-12-11"
-      ],
-      "yields": 1,
-      "zero_streak": 0
-    },
-    "tandf": {
-      "articles": 1,
-      "created_at": "2026-12-10T21:41:46.495797+00:00",
-      "domains": [
-        "texas.gov"
-      ],
-      "evidence": [
-        {
-          "domain": "texas.gov",
-          "hash": "06312685f10f5392",
-          "importance": "must_read",
-          "title": "미국 텍사스주, 첨단 원자력 개발 펀드 통해 14개 프로젝트에 3.45억 달러 지원"
-        }
-      ],
-      "expires_at": "2026-12-11T21:41:46.495797+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-11T21:41:36.754247+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-11T21:41:33.231300+00:00",
-      "queries_run": 2,
-      "query": "TANDF 원자력",
-      "score": 3.6,
-      "status": "tracking",
-      "term": "TANDF",
-      "ttl_hours": 24,
-      "type": "company",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
-    },
     "숙의토론회착수": {
       "articles": 2,
       "created_at": "2026-12-11T15:41:35.076843+00:00",
@@ -1505,12 +1455,12 @@
       ],
       "expires_at": "2026-12-12T03:41:46.472919+00:00",
       "importance": "must_read",
-      "last_result_count": 1,
-      "last_run": "2026-12-11T03:41:46.472919+00:00",
+      "last_result_count": 0,
+      "last_run": "2026-12-12T00:41:30.355634+00:00",
       "new_articles": 19,
       "origin": "auto",
-      "planned_at": "2026-12-11T03:41:43.726767+00:00",
-      "queries_run": 5,
+      "planned_at": "2026-12-12T00:41:27.088816+00:00",
+      "queries_run": 6,
       "query": "원자력정책위원회",
       "score": 4.1,
       "status": "promote_candidate",
@@ -1523,7 +1473,7 @@
         "2026-12-11"
       ],
       "yields": 4,
-      "zero_streak": 0
+      "zero_streak": 1
     },
     "한국자산관리공사": {
       "articles": 3,
@@ -1555,12 +1505,12 @@
       ],
       "expires_at": "2026-12-12T03:41:46.472919+00:00",
       "importance": "nice_to_know",
-      "last_result_count": 1,
-      "last_run": "2026-12-11T03:41:46.472919+00:00",
+      "last_result_count": 0,
+      "last_run": "2026-12-12T00:41:30.355634+00:00",
       "new_articles": 1,
       "origin": "auto",
-      "planned_at": "2026-12-11T03:41:43.726767+00:00",
-      "queries_run": 1,
+      "planned_at": "2026-12-12T00:41:27.088816+00:00",
+      "queries_run": 2,
       "query": "한국자산관리공사 원자력",
       "score": 3.7,
       "status": "extended",
@@ -1571,7 +1521,7 @@
         "2026-12-11"
       ],
       "yields": 1,
-      "zero_streak": 0
+      "zero_streak": 1
     },
     "한국자산관리공사와협력해": {
       "articles": 3,
@@ -1738,11 +1688,11 @@
       "expires_at": "2026-12-13T15:41:35.076843+00:00",
       "importance": "must_read",
       "last_result_count": 0,
-      "last_run": "2026-12-11T15:41:38.274742+00:00",
+      "last_run": "2026-12-12T00:41:30.355634+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "planned_at": "2026-12-11T15:41:35.076843+00:00",
-      "queries_run": 1,
+      "planned_at": "2026-12-12T00:41:27.088816+00:00",
+      "queries_run": 2,
       "query": "행정원이 탈 원전",
       "score": 5.3,
       "status": "tracking",
@@ -1751,7 +1701,7 @@
       "type": "plant",
       "yield_days": [],
       "yields": 0,
-      "zero_streak": 1
+      "zero_streak": 2
     },
     "확정텍사스주": {
       "articles": 1,
