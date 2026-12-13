@@ -140,6 +140,14 @@
       "type": "company",
       "until": "2026-11-19T18:41:04.366222+00:00"
     },
+    "fid": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-13T18:44:42.441225+00:00",
+      "term": "FID",
+      "type": "company",
+      "until": "2026-12-27T18:44:42.441225+00:00"
+    },
     "fser": {
       "new_articles": 0,
       "reason": "기간 만료",
@@ -412,14 +420,6 @@
       "type": "company",
       "until": "2026-12-04T18:41:35.009340+00:00"
     },
-    "가동이중단된": {
-      "new_articles": 1,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-14T15:42:12.856704+00:00",
-      "term": "가동이 중단된",
-      "type": "plant",
-      "until": "2026-10-28T15:42:12.856704+00:00"
-    },
     "갖고시노프": {
       "new_articles": 3,
       "reason": "기간 만료",
@@ -523,6 +523,14 @@
       "term": "금융통화위원회",
       "type": "org",
       "until": "2026-12-11T18:40:52.148732+00:00"
+    },
+    "기의epr2": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-13T18:44:42.441225+00:00",
+      "term": "기의 EPR2",
+      "type": "plant",
+      "until": "2026-12-27T18:44:42.441225+00:00"
     },
     "기후변화로": {
       "new_articles": 15,
@@ -1442,70 +1450,6 @@
     "date": "2026-12-14"
   },
   "terms": {
-    "fid": {
-      "articles": 1,
-      "created_at": "2026-12-12T15:41:32.944923+00:00",
-      "domains": [
-        "nuscalepower.com"
-      ],
-      "evidence": [
-        {
-          "domain": "nuscalepower.com",
-          "hash": "7731102587a7a7f9",
-          "importance": "must_read",
-          "title": "뉴스케일 파워, 루마니아 SMR 프로젝트 투자 조건 미충족 입장 표명"
-        }
-      ],
-      "expires_at": "2026-12-13T15:41:32.944923+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-13T00:41:37.238719+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-13T00:41:33.357059+00:00",
-      "queries_run": 2,
-      "query": "FID 원자력",
-      "score": 3.6,
-      "status": "tracking",
-      "term": "FID",
-      "ttl_hours": 24,
-      "type": "company",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
-    },
-    "기의epr2": {
-      "articles": 1,
-      "created_at": "2026-12-12T15:41:32.944923+00:00",
-      "domains": [
-        "world-nuclear-news.org"
-      ],
-      "evidence": [
-        {
-          "domain": "world-nuclear-news.org",
-          "hash": "9475acb526a19771",
-          "importance": "must_read",
-          "title": "프랑스 EDF, 펜·블레·부제 신규 EPR2 6기 건설 최종투자결정 승인"
-        }
-      ],
-      "expires_at": "2026-12-13T15:41:32.944923+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-13T00:41:37.238719+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-13T00:41:33.357059+00:00",
-      "queries_run": 2,
-      "query": "기의 EPR2 원전",
-      "score": 3.6,
-      "status": "tracking",
-      "term": "기의 EPR2",
-      "ttl_hours": 24,
-      "type": "plant",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
-    },
     "원자력공사와코즐로두": {
       "articles": 2,
       "created_at": "2026-12-13T15:41:18.803561+00:00",
