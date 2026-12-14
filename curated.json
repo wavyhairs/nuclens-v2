@@ -1,1089 +1,4 @@
 {
-  "a6144aeebe087cc2": {
-    "features": {
-      "event_type": "incident_safety",
-      "korea_relevance": 0,
-      "market_materiality": 0,
-      "policy_materiality": 1,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 1
-    },
-    "importance": "must_read",
-    "section": "international",
-    "scope": "overseas",
-    "category": "규제",
-    "topics": [
-      "regulation"
-    ],
-    "countries": [
-      "UA"
-    ],
-    "article_type": "news",
-    "title_kr": "자포리자 원전, 외부 전력 공급 차단",
-    "summary": "자포리자 원전이 외부 전력 공급을 상실하여 안전 운영에 대한 우려가 제기되었다.",
-    "detail": "자포리자 원전(ZNPP)의 외부 전력망 연결이 끊어졌다. 원전은 비상 디젤 발전기 등 자체 전력 공급원을 통해 안전 기능을 유지해야 하는 상황이다. 외부 전력 상실은 원자로 냉각 등 핵심 안전 계통의 가동을 위협하는 중대한 안전 이슈에 해당한다.",
-    "implication": "",
-    "why_important": "",
-    "why_short": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "llm_null",
-    "watch_next": "",
-    "tags": [
-      "#자포리자",
-      "#원전안전",
-      "#전력망"
-    ],
-    "related_reports": [],
-    "event_date": null,
-    "event_date_type": "unknown",
-    "event_date_precision": "unknown",
-    "event_date_source": "unknown",
-    "topic_verdict": "on_topic",
-    "integrity_release": {
-      "v": 1,
-      "fp": "812ec73195528c92",
-      "verdict": "ok",
-      "checked_at": "2026-11-30T21:58:29+00:00",
-      "model": "gemini-3.5-flash-lite",
-      "source_kind": "description",
-      "codes": [
-        "title_source_mismatch",
-        "event_date_source_unavailable"
-      ]
-    },
-    "curation_status": "reviewed",
-    "curation_source": "gemini",
-    "cached_at": "2026-11-30T21:54:24.092757+00:00",
-    "title": "ZNPP loses external power",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kZ3h6cXBCRHhlYTVTeVhFNVRGVzcxY25qN1VRNUVOVDRqMURhMUl6NGpDQXlFVzJSSVhfVmJELUhkSkNFamZYa2xmQ182TlRpQ1FveTltZTdneF9PQi1wZGtVQjN2Unh6UUhF?oc=5",
-    "feed": "정책",
-    "domain": "neimagazine.com",
-    "matched": "Nuclear Engineering International",
-    "verified_evidence": {
-      "version": 2,
-      "article_hash": "a6144aeebe087cc2",
-      "source_components": {
-        "article_hash": "a6144aeebe087cc2",
-        "title": "9b13f98d6d84496cbdf61b560de9863ce955c2e67df5104ef9beeb3f5f38a74c",
-        "source_excerpt": "99ba7a9bca02494a310702ce9c093b2c8294bce40fc333b36fe05e0d19ec60cf",
-        "published_at": "d04362e748d081c5a6396bd442d8d8fb10b96b6def7d6ed9b2a01a09c7cc3c5c"
-      },
-      "source_fingerprint": "67d4eab9d9ab9ffbaee52ba5c8ad633821d0173c6e7ea7b1b7c99256819d1427",
-      "entities": [],
-      "countries": [],
-      "topics": [],
-      "stages": [],
-      "claims": [],
-      "quantities": {},
-      "quantity_rules": 3,
-      "manifest_fingerprint": "c0d20be707194e6c3f7b2fc8a8d75b312b0aef93f14157f5170b6c3f5f7dff1f"
-    },
-    "verified_source_components": {
-      "article_hash": "a6144aeebe087cc2",
-      "title": "9b13f98d6d84496cbdf61b560de9863ce955c2e67df5104ef9beeb3f5f38a74c",
-      "source_excerpt": "99ba7a9bca02494a310702ce9c093b2c8294bce40fc333b36fe05e0d19ec60cf",
-      "published_at": "d04362e748d081c5a6396bd442d8d8fb10b96b6def7d6ed9b2a01a09c7cc3c5c"
-    },
-    "hash": "a6144aeebe087cc2",
-    "published_at": "2026-11-30T17:28:52+00:00"
-  },
-  "477042bc1cb4e7f9": {
-    "features": {
-      "event_type": "market_signal",
-      "korea_relevance": 2,
-      "market_materiality": 2,
-      "policy_materiality": 2,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 0
-    },
-    "importance": "noise",
-    "section": "domestic",
-    "scope": "kr",
-    "category": "시장",
-    "topics": [
-      "datacenter_ai",
-      "finance"
-    ],
-    "countries": [
-      "US",
-      "KR"
-    ],
-    "article_type": "analysis",
-    "title_kr": "트럼프 일가 엔비디아 투자 논란과 국내 전력·반도체주 영향",
-    "summary": "트럼프 대통령 일가의 엔비디아 관련 금융 투자로 이해충돌 논란이 확산하며, 미국 정부의 대중국 수출 규제 및 AI 정책 변화가 국내 반도체·전력기기 업계의 변수로 부상했다.",
-    "detail": "뉴욕타임스 보도에 따르면 트럼프 대통령 일가는 엔비디아 주식과 채권을 1천억 원대 규모로 매입했다. 민주당은 이를 의회 차원에서 조사할 방침이며, 향후 미국의 대중국 반도체 수출 허가 및 AI 인프라 지원 정책이 정치적 쟁점이 될 전망이다. 국내 업계는 HBM 공급망과 전력 인프라 투자 지속 여부에 촉각을 곤두세우고 있다.",
-    "implication": "",
-    "why_important": "",
-    "why_short": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#엔비디아",
-      "#트럼프",
-      "#반도체"
-    ],
-    "related_reports": [],
-    "event_date": null,
-    "event_date_type": "unknown",
-    "event_date_precision": "unknown",
-    "event_date_source": "unknown",
-    "topic_verdict": "on_topic",
-    "curation_status": "reviewed",
-    "curation_source": "gemini",
-    "cached_at": "2026-11-30T21:54:24.092757+00:00",
-    "title": "트럼프 가족 AI 데이터센터 투자 확대…LS ELECTRIC·HD현대일렉트릭 주...",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509786",
-    "feed": "정책",
-    "domain": "pinpointnews.co.kr",
-    "matched": "데이터센터 전력",
-    "verified_evidence": {
-      "version": 2,
-      "article_hash": "477042bc1cb4e7f9",
-      "source_components": {
-        "article_hash": "477042bc1cb4e7f9",
-        "title": "babf8522659888ed74de3ce7eb7e8c8e944640acbe2518acfe1912adcf82a694",
-        "source_excerpt": "de88b9056e75fc8fcd1be467a9c5067967a405f325a61d819b99f1ea930c2066",
-        "published_at": "5473d2657212190a3055bbcca29b1418bec70ead0dd4d70019153717266ce70d"
-      },
-      "source_fingerprint": "99773b3ee0e2cf9fb66c7ca96ffc8f6e61cef9ff438f5ed188a95778c333d7b6",
-      "entities": [],
-      "countries": [
-        "CN",
-        "KR",
-        "US"
-      ],
-      "topics": [
-        "fuel_supply",
-        "grid"
-      ],
-      "stages": [
-        "approval",
-        "cancellation",
-        "contract"
-      ],
-      "claims": [
-        "30일",
-        "1월",
-        "8050만달러",
-        "1068억원",
-        "30%",
-        "26일"
-      ],
-      "quantities": {
-        "%": [
-          "30"
-        ],
-        "달러": [
-          "80500000"
-        ],
-        "억원": [
-          "1068"
-        ],
-        "월": [
-          "1"
-        ],
-        "일": [
-          "26",
-          "30"
-        ]
-      },
-      "quantity_rules": 3,
-      "manifest_fingerprint": "24ab494f35a5a4c9b0479396f1fc502d63a92c7626154f80a6c67fe4f14da6a4"
-    },
-    "verified_source_components": {
-      "article_hash": "477042bc1cb4e7f9",
-      "title": "babf8522659888ed74de3ce7eb7e8c8e944640acbe2518acfe1912adcf82a694",
-      "source_excerpt": "de88b9056e75fc8fcd1be467a9c5067967a405f325a61d819b99f1ea930c2066",
-      "published_at": "5473d2657212190a3055bbcca29b1418bec70ead0dd4d70019153717266ce70d"
-    },
-    "hash": "477042bc1cb4e7f9",
-    "published_at": "2026-11-30T20:00:00+00:00"
-  },
-  "3a1908a37d973916": {
-    "features": {
-      "event_type": "other",
-      "korea_relevance": 2,
-      "market_materiality": 1,
-      "policy_materiality": 0,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 0
-    },
-    "importance": "noise",
-    "section": "domestic",
-    "scope": "kr",
-    "category": "기술",
-    "topics": [],
-    "countries": [
-      "KR"
-    ],
-    "article_type": "opinion",
-    "title_kr": "유회준 교수, HBM5 경쟁력은 로직 설계와 패키징 공정에 달려",
-    "summary": "유회준 KAIST 교수는 차세대 HBM5 시장에서 메모리 업체의 경쟁력이 D램 제조 역량을 넘어 시스템 설계와 하이브리드 본딩 등 공정 기술에 의해 결정될 것이라고 분석했다.",
-    "detail": "유 교수는 HBM5의 핵심 제약으로 전력 소모를 지목하며, 향후 메모리 평가 지표가 TB/s에서 pJ/bit로 전환될 것으로 전망했다. 또한 20단 이상 고적층 구현을 위한 하이브리드 본딩의 수율 확보가 필수적이며, 메모리가 단순 부품에서 시스템의 일부로 진화함에 따라 고객사와의 맞춤형 설계 협력이 중요해졌다고 강조했다.",
-    "implication": "",
-    "why_important": "",
-    "why_short": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#HBM5",
-      "#반도체기술",
-      "#패키징"
-    ],
-    "related_reports": [],
-    "event_date": null,
-    "event_date_type": "unknown",
-    "event_date_precision": "unknown",
-    "event_date_source": "unknown",
-    "topic_verdict": "off_topic",
-    "curation_status": "reviewed",
-    "curation_source": "gemini",
-    "cached_at": "2026-11-30T21:54:24.092757+00:00",
-    "title": "“HBM5는 구조의 세대교체…D램 제조 역량만으론 부족”",
-    "link": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01216886645674256",
-    "feed": "정책",
-    "domain": "edaily.co.kr",
-    "matched": "데이터센터 전력",
-    "verified_evidence": {
-      "version": 2,
-      "article_hash": "3a1908a37d973916",
-      "source_components": {
-        "article_hash": "3a1908a37d973916",
-        "title": "235a698dc608d945586bc447c2c7247cec026a86c271546af6ea48fc5b57061d",
-        "source_excerpt": "57e8a8d4c3211c92170f145b5db388ad4a4f3057784ac5df4ce0486027a6e387",
-        "published_at": "859ef3edde42e7c6bf149090eefcf77a47856322e791ade35f2fe26ad223931e"
-      },
-      "source_fingerprint": "20e6ffbeb98fa5050b77efecc71dc2eb73ef20688b2309bf7884754bac5085d4",
-      "entities": [],
-      "countries": [
-        "KR",
-        "US"
-      ],
-      "topics": [
-        "safety"
-      ],
-      "stages": [
-        "approval",
-        "cancellation",
-        "incident"
-      ],
-      "claims": [
-        "14개",
-        "40%",
-        "20%",
-        "64%",
-        "100일",
-        "9.8%",
-        "1.5%",
-        "18년",
-        "25년",
-        "11월",
-        "29일",
-        "27일"
-      ],
-      "quantities": {
-        "%": [
-          "1.5",
-          "20",
-          "40",
-          "5",
-          "64",
-          "9.8"
-        ],
-        "개": [
-          "14"
-        ],
-        "년": [
-          "18",
-          "2026",
-          "25",
-          "3",
-          "4"
-        ],
-        "월": [
-          "11"
-        ],
-        "일": [
-          "100",
-          "27",
-          "29"
-        ]
-      },
-      "quantity_rules": 3,
-      "manifest_fingerprint": "7bedea97d937264560b19d05930b2cbeeec50b07542ff17d1720d2417d86fdec"
-    },
-    "verified_source_components": {
-      "article_hash": "3a1908a37d973916",
-      "title": "235a698dc608d945586bc447c2c7247cec026a86c271546af6ea48fc5b57061d",
-      "source_excerpt": "57e8a8d4c3211c92170f145b5db388ad4a4f3057784ac5df4ce0486027a6e387",
-      "published_at": "859ef3edde42e7c6bf149090eefcf77a47856322e791ade35f2fe26ad223931e"
-    },
-    "hash": "3a1908a37d973916",
-    "published_at": "2026-11-30T20:02:00+00:00"
-  },
-  "3c98b13fc42c1145": {
-    "features": {
-      "event_type": "corporate_move",
-      "korea_relevance": 2,
-      "market_materiality": 1,
-      "policy_materiality": 0,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 0
-    },
-    "importance": "noise",
-    "section": "domestic",
-    "scope": "kr",
-    "category": "시장",
-    "topics": [],
-    "countries": [
-      "KR"
-    ],
-    "article_type": "news",
-    "title_kr": "삼성전자, 휴머노이드 로봇용 메모리 시장 공략 본격화",
-    "summary": "삼성전자가 휴머노이드 로봇 사업을 확대하며 데이터센터용 HBM 외에 저전력 D램과 고용량 낸드플래시 등 로봇 특화 메모리 시장에서 새로운 성장동력을 찾고 있다.",
-    "detail": "휴머노이드 로봇은 배터리 효율과 발열 제약으로 인해 데이터센터용 HBM보다 고성능 저전력 D램(LPDDR)과 고용량 낸드플래시가 핵심 부품으로 사용된다. 삼성전자는 이러한 로봇 전용 메모리 수요에 대응하여 제품군을 다변화하고 있다.",
-    "implication": "",
-    "why_important": "",
-    "why_short": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#삼성전자",
-      "#로봇",
-      "#메모리"
-    ],
-    "related_reports": [],
-    "event_date": null,
-    "event_date_type": "unknown",
-    "event_date_precision": "unknown",
-    "event_date_source": "unknown",
-    "topic_verdict": "adjacent",
-    "curation_status": "reviewed",
-    "curation_source": "gemini",
-    "cached_at": "2026-11-30T21:54:24.092757+00:00",
-    "title": "엔비디아 너머…삼성전자, 로봇으로 승부수",
-    "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002144",
-    "feed": "정책",
-    "domain": "chosun.com",
-    "matched": "데이터센터 전력",
-    "verified_evidence": {
-      "version": 2,
-      "article_hash": "3c98b13fc42c1145",
-      "source_components": {
-        "article_hash": "3c98b13fc42c1145",
-        "title": "fe228a30dfd1607f73ca172ad075f11912c9887517fa0275486613c4764ff6cf",
-        "source_excerpt": "1a60c4c9c77e8f5f985bf5e61e7c25d010ad3a11ef322862c16bc3a828a54961",
-        "published_at": "6cb83a93cedb70059b9c9e4242426868f5e31ce7b1d4064fba59ed245206629e"
-      },
-      "source_fingerprint": "6c1d10571b004920c11591a7a9ab86eaf8aa83a1625c3b0873a19271814912cd",
-      "entities": [],
-      "countries": [],
-      "topics": [],
-      "stages": [
-        "review"
-      ],
-      "claims": [
-        "2026년"
-      ],
-      "quantities": {
-        "년": [
-          "2026"
-        ]
-      },
-      "quantity_rules": 3,
-      "manifest_fingerprint": "2fa83740df2198fda551c417bcbc3052b4167612d6751f037bdbbb23cf2062a2"
-    },
-    "verified_source_components": {
-      "article_hash": "3c98b13fc42c1145",
-      "title": "fe228a30dfd1607f73ca172ad075f11912c9887517fa0275486613c4764ff6cf",
-      "source_excerpt": "1a60c4c9c77e8f5f985bf5e61e7c25d010ad3a11ef322862c16bc3a828a54961",
-      "published_at": "6cb83a93cedb70059b9c9e4242426868f5e31ce7b1d4064fba59ed245206629e"
-    },
-    "hash": "3c98b13fc42c1145",
-    "published_at": "2026-11-30T21:30:00+00:00"
-  },
-  "5d37bc866c021664": {
-    "features": {
-      "event_type": "corporate_move",
-      "korea_relevance": 3,
-      "market_materiality": 2,
-      "policy_materiality": 0,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 0
-    },
-    "importance": "nice_to_know",
-    "section": "domestic",
-    "scope": "kr",
-    "category": "시장",
-    "topics": [
-      "datacenter_ai"
-    ],
-    "countries": [
-      "KR"
-    ],
-    "article_type": "corporate",
-    "title_kr": "황상준 삼성전자 메모리사업부장, 기술 경쟁력 회복 강조",
-    "summary": "황상준 삼성전자 신임 메모리사업부장 사장이 취임 후 첫 메시지로 근원적 기술 경쟁력 확보와 제조 역량 강화를 주문하며 AI 메모리 시장 주도권 탈환을 예고했다.",
-    "detail": "황 사장은 AI 투자 지속 가능성 우려와 경쟁 심화 등 경영 불확실성을 언급하며, 4대 핵심 과제로 기술 경쟁력, 제조 역량, 고객 신뢰, 일하는 방식 혁신을 제시했다. 특히 HBM4 및 HBM4E 양산 경쟁에서 우위를 점하기 위해 생산성과 수율을 극대화하고 고객 맞춤형 공급 체계를 구축할 것을 당부했다.",
-    "implication": "",
-    "why_important": "",
-    "why_short": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#삼성전자",
-      "#메모리",
-      "#HBM"
-    ],
-    "related_reports": [],
-    "event_date": "2026-11-30",
-    "event_date_type": "announcement",
-    "event_date_precision": "day",
-    "event_date_source": "article_text",
-    "topic_verdict": "adjacent",
-    "curation_status": "reviewed",
-    "curation_source": "gemini",
-    "cached_at": "2026-11-30T21:54:24.092757+00:00",
-    "title": "분기 100조 영업익에도 고삐 죄는 삼성 메모리 새 수장…“절대 경쟁력...",
-    "link": "https://www.sedaily.com/article/20120952",
-    "feed": "정책",
-    "domain": "sedaily.com",
-    "matched": "반도체 클러스터 전력",
-    "verified_evidence": {
-      "version": 2,
-      "article_hash": "5d37bc866c021664",
-      "source_components": {
-        "article_hash": "5d37bc866c021664",
-        "title": "0c0caa042b72543bed51258434359f11bb6bd356a7212207b099190e3f01611c",
-        "source_excerpt": "bf3fe20086d6a0980549cebb68ed243b78d8f2cd2a15720b070073d9126a0e8e",
-        "published_at": "efcd85905c3736165f17cb3c63a9446d1ba0bcda776ac050e6c9a372656ff61e"
-      },
-      "source_fingerprint": "1535cf82ba96fcbb7dec7395a1d265f7ea46e62c19da1edbbca869a7ca177787",
-      "entities": [],
-      "countries": [
-        "US"
-      ],
-      "topics": [],
-      "stages": [
-        "cancellation",
-        "contract"
-      ],
-      "claims": [
-        "1일",
-        "5000억원",
-        "38%",
-        "29%",
-        "21%",
-        "369%",
-        "2028년",
-        "10월",
-        "20일"
-      ],
-      "quantities": {
-        "%": [
-          "21",
-          "29",
-          "369",
-          "38"
-        ],
-        "년": [
-          "2026",
-          "2028"
-        ],
-        "억원": [
-          "5000"
-        ],
-        "월": [
-          "10",
-          "11"
-        ],
-        "일": [
-          "1",
-          "20",
-          "29"
-        ]
-      },
-      "quantity_rules": 3,
-      "verified_event_date": {
-        "value": "2026-11-30",
-        "type": "announcement",
-        "precision": "day",
-        "source": "article_text"
-      },
-      "manifest_fingerprint": "73458619f7e994b49ef9a241cf87b5b72fe17273b64c95be5b452c183163a4ae"
-    },
-    "verified_source_components": {
-      "article_hash": "5d37bc866c021664",
-      "title": "0c0caa042b72543bed51258434359f11bb6bd356a7212207b099190e3f01611c",
-      "source_excerpt": "bf3fe20086d6a0980549cebb68ed243b78d8f2cd2a15720b070073d9126a0e8e",
-      "published_at": "efcd85905c3736165f17cb3c63a9446d1ba0bcda776ac050e6c9a372656ff61e"
-    },
-    "hash": "5d37bc866c021664",
-    "published_at": "2026-11-30T21:31:00+00:00"
-  },
-  "8bcd4653de70fe47": {
-    "features": {
-      "event_type": "policy_decision",
-      "korea_relevance": 3,
-      "market_materiality": 2,
-      "policy_materiality": 3,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 0
-    },
-    "importance": "nice_to_know",
-    "section": "international",
-    "scope": "overseas",
-    "category": "정책",
-    "topics": [
-      "regulation",
-      "newbuild"
-    ],
-    "countries": [
-      "US",
-      "KR"
-    ],
-    "article_type": "news",
-    "title_kr": "미국 인허가 개혁법안 하원 통과 난항…에너지 사업 지연 우려",
-    "summary": "미국 상원을 통과한 인허가 개혁법안이 하원 민주당의 수정 요구로 통과가 불투명해지면서, 한국 기업들이 참여하는 원전 및 송전망 사업의 인허가 기간 단축 계획에 차질이 우려된다.",
-    "detail": "해당 법안은 송전망 사업 기간을 10~12년에서 2~4년으로 단축하는 내용을 담고 있어 한국 전력기기 업계의 수혜가 기대되던 사안이다. 그러나 하킴 제프리스 차기 하원의장이 환경영향평가 관련 조항의 수정을 요구하며 반대 입장을 밝혀 이번 회기 내 처리가 불투명해졌다. 법안이 폐기될 경우 새 의회에서 재논의해야 한다.",
-    "implication": "미국 내 대규모 에너지 인프라 사업의 인허가 절차 간소화가 지연될 경우, 한국 기업들의 대미 투자 및 기자재 수출 일정에도 불확실성이 커질 수 있다.",
-    "why_important": "",
-    "why_short": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#미국정책",
-      "#인허가",
-      "#송전망"
-    ],
-    "related_reports": [],
-    "event_date": null,
-    "event_date_type": "unknown",
-    "event_date_precision": "unknown",
-    "event_date_source": "unknown",
-    "topic_verdict": "on_topic",
-    "curation_status": "reviewed",
-    "curation_source": "gemini",
-    "cached_at": "2026-11-30T21:54:24.092757+00:00",
-    "title": "韓 대미투자 속도 달린 美 '인허가법'…하원 문턱서 좌초하나",
-    "link": "https://www.news1.kr/world/usa-canada/6371182",
-    "feed": "정책",
-    "domain": "news1.kr",
-    "matched": "송전망 건설",
-    "verified_evidence": {
-      "version": 2,
-      "article_hash": "8bcd4653de70fe47",
-      "source_components": {
-        "article_hash": "8bcd4653de70fe47",
-        "title": "121556a9ef577eb929235e3679aca59766c5e7f8adb8a76369d800e18097d8b7",
-        "source_excerpt": "0aa2d08ee0fc678255cccd55e17837a822c41612ebc302adb08d97c9343a0614",
-        "published_at": "c9111e33fc91913aa70f79a06fd12ade0be154dcab9060f2c6f9dff7f204ff22"
-      },
-      "source_fingerprint": "7fbb12c59440fd747fc65da6e64ea2425557a75e434881c93da27a8b37ca4294",
-      "entities": [
-        "westinghouse"
-      ],
-      "countries": [
-        "KR",
-        "US"
-      ],
-      "topics": [
-        "grid",
-        "reactor_project"
-      ],
-      "stages": [
-        "approval",
-        "cancellation",
-        "contract"
-      ],
-      "claims": [
-        "10년",
-        "4년",
-        "30일",
-        "19일",
-        "150일",
-        "12년",
-        "50%",
-        "3500억달러",
-        "6gw",
-        "223억달러",
-        "8기",
-        "1200억달러",
-        "2기",
-        "6기",
-        "500억달러",
-        "12월",
-        "9.46%",
-        "1월",
-        "apr1400",
-        "ap1000"
-      ],
-      "quantities": {
-        "%": [
-          "50",
-          "9.46"
-        ],
-        "mw": [
-          "6000"
-        ],
-        "기": [
-          "2",
-          "6",
-          "8"
-        ],
-        "년": [
-          "10",
-          "12",
-          "2026",
-          "4",
-          "6"
-        ],
-        "달러": [
-          "120000000000",
-          "22300000000",
-          "350000000000",
-          "50000000000"
-        ],
-        "월": [
-          "1",
-          "12"
-        ],
-        "일": [
-          "1",
-          "150",
-          "19",
-          "30"
-        ]
-      },
-      "quantity_rules": 3,
-      "manifest_fingerprint": "b6bdff46a460fd4578c7bfc2b41f647a47f4eab465712a5daf7879b199e0501f"
-    },
-    "verified_source_components": {
-      "article_hash": "8bcd4653de70fe47",
-      "title": "121556a9ef577eb929235e3679aca59766c5e7f8adb8a76369d800e18097d8b7",
-      "source_excerpt": "0aa2d08ee0fc678255cccd55e17837a822c41612ebc302adb08d97c9343a0614",
-      "published_at": "c9111e33fc91913aa70f79a06fd12ade0be154dcab9060f2c6f9dff7f204ff22"
-    },
-    "hash": "8bcd4653de70fe47",
-    "published_at": "2026-11-30T21:41:00+00:00"
-  },
-  "55d430e6f54b3825": {
-    "features": {
-      "event_type": "other",
-      "korea_relevance": 1,
-      "market_materiality": 1,
-      "policy_materiality": 0,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 0
-    },
-    "importance": "noise",
-    "section": "international",
-    "scope": "overseas",
-    "category": "시장",
-    "topics": [
-      "finance"
-    ],
-    "countries": [
-      "US"
-    ],
-    "article_type": "news",
-    "title_kr": "타임폴리오 글로벌AI액티브 ETF, AI 밸류체인 투자 성과",
-    "summary": "타임폴리오자산운용의 'TIME 글로벌AI인공지능액티브' ETF가 AI 밸류체인 전반에 걸친 민첩한 리밸런싱 전략으로 우수한 투자 성과를 기록했다.",
-    "detail": "해당 ETF는 생성형 AI, 반도체, 데이터센터, SMR 등 AI 산업의 핵심 분야를 이끄는 기업들에 투자한다. 시장 변화에 따른 신속한 종목 교체와 비중 조절을 통해 지난 2년간 128.8%의 수익률을 기록하며 1조 8천억 원 규모로 성장했다.",
-    "implication": "",
-    "why_important": "",
-    "why_short": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#ETF",
-      "#AI투자",
-      "#SMR"
-    ],
-    "related_reports": [],
-    "event_date": null,
-    "event_date_type": "unknown",
-    "event_date_precision": "unknown",
-    "event_date_source": "unknown",
-    "topic_verdict": "on_topic",
-    "curation_status": "reviewed",
-    "curation_source": "gemini",
-    "cached_at": "2026-11-30T21:54:24.092757+00:00",
-    "title": "급변하는 AI 투자환경, 발 빠른 대응이 성과로 이어졌다",
-    "link": "https://www.mt.co.kr/stock/2026/12/01/2026113015253926306",
-    "feed": "정책",
-    "domain": "mt.co.kr",
-    "matched": "데이터센터 전력",
-    "verified_evidence": {
-      "version": 2,
-      "article_hash": "55d430e6f54b3825",
-      "source_components": {
-        "article_hash": "55d430e6f54b3825",
-        "title": "7c930d3f8ed509fd098f91ece8bef10a7f233ecca82de41eb926eb44aa3057de",
-        "source_excerpt": "5c07636367702fedb69842db8e1cb09c2b4049c28494f5a3b43eefc06af9bcb1",
-        "published_at": "f8c54470b98a7514cfbcc2f984ee30a48c89b6d7d308b3eb5eaa6e945ac0a455"
-      },
-      "source_fingerprint": "5859c8ec0617437755355e2cb0938c18791e0b36c08cf3c97d3b71bd4258b1ec",
-      "entities": [],
-      "countries": [
-        "KR"
-      ],
-      "topics": [
-        "reactor_project"
-      ],
-      "stages": [],
-      "claims": [
-        "1년",
-        "11월",
-        "2일",
-        "35.3%",
-        "2년",
-        "128.8%",
-        "3400억원",
-        "8000억원"
-      ],
-      "quantities": {
-        "%": [
-          "128.8",
-          "35.3"
-        ],
-        "년": [
-          "1",
-          "2",
-          "2026"
-        ],
-        "억원": [
-          "3400",
-          "8000"
-        ],
-        "월": [
-          "11"
-        ],
-        "일": [
-          "2"
-        ]
-      },
-      "quantity_rules": 3,
-      "manifest_fingerprint": "9006cd2c2957071e5a7a668f697811a829d1746bba992a96829751c0390119e4"
-    },
-    "verified_source_components": {
-      "article_hash": "55d430e6f54b3825",
-      "title": "7c930d3f8ed509fd098f91ece8bef10a7f233ecca82de41eb926eb44aa3057de",
-      "source_excerpt": "5c07636367702fedb69842db8e1cb09c2b4049c28494f5a3b43eefc06af9bcb1",
-      "published_at": "f8c54470b98a7514cfbcc2f984ee30a48c89b6d7d308b3eb5eaa6e945ac0a455"
-    },
-    "hash": "55d430e6f54b3825",
-    "published_at": "2026-11-30T21:45:00+00:00"
-  },
-  "62fac3d9a496198a": {
-    "features": {
-      "event_type": "corporate_move",
-      "korea_relevance": 0,
-      "market_materiality": 1,
-      "policy_materiality": 0,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 0
-    },
-    "importance": "noise",
-    "section": "international",
-    "scope": "overseas",
-    "category": "시장",
-    "topics": [],
-    "countries": [
-      "JP",
-      "US"
-    ],
-    "article_type": "news",
-    "title_kr": "일본 후지쓰, 차세대 서버 칩 '모나카' 수주 호조…글로벌 공급망 대안 부상",
-    "summary": "일본 후지쓰가 개발한 144코어 서버용 CPU '모나카'가 미·중 반도체 갈등 속 보안 수요를 흡수하며 초기 주문이 예상을 상회하고 있다.",
-    "detail": "후지쓰의 차세대 서버 프로세서 '모나카'는 2나노 공정과 Arm 아키텍처를 기반으로 한 초저전력 칩으로, 국방·금융 등 보안 민감 분야에서 수요가 집중되고 있다. 샘플을 수령한 45개 기업 중 대다수가 발주를 검토 중이며, 후지쓰는 향후 2년간 50만 개 공급을 전망하고 있다. 수요 급증에 대비해 위탁생산 파트너인 TSMC와 생산능력 확대 협의를 진행 중이다. 후지쓰는 2035년까지 해당 칩 매출 5,000억 엔 달성을 목표로 하고 있다.",
-    "implication": "",
-    "why_important": "",
-    "why_short": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#반도체",
-      "#데이터센터",
-      "#후지쓰"
-    ],
-    "related_reports": [],
-    "event_date": "2026-11-30",
-    "event_date_type": "announcement",
-    "event_date_precision": "day",
-    "event_date_source": "article_text",
-    "topic_verdict": "on_topic",
-    "curation_status": "reviewed",
-    "curation_source": "gemini",
-    "cached_at": "2026-11-30T21:54:24.092757+00:00",
-    "title": "日 후지쓰, 차세대 서버 칩 ‘모나카’ 수주 호조… 美·中 갈등 속 ‘제...",
-    "link": "https://www.g-enews.com/view.php?ud=2026113022223651020c8c1c064d_1",
-    "feed": "정책",
-    "domain": "g-enews.com",
-    "matched": "데이터센터 전력",
-    "verified_evidence": {
-      "version": 2,
-      "article_hash": "62fac3d9a496198a",
-      "source_components": {
-        "article_hash": "62fac3d9a496198a",
-        "title": "5dfcd77479850d7f6bc97779cc8678e3d32d343d1801468deba1dce310ce632d",
-        "source_excerpt": "c7ead5ef510244f048b1e1bef60a0d03414aa115b1348438c9bdbeb249cbb88a",
-        "published_at": "4212b12605a0d7f51184a1cc1f9c7027c99768dea24322929f5d746357e508c5"
-      },
-      "source_fingerprint": "91c48674ccae82097e6846af221e918581c97ec9c6bfd0c61beb20369a1bac12",
-      "entities": [],
-      "countries": [
-        "CN",
-        "ES",
-        "GB",
-        "JP",
-        "PL",
-        "US"
-      ],
-      "topics": [
-        "reactor_operation",
-        "reactor_project"
-      ],
-      "stages": [
-        "contract"
-      ],
-      "claims": [
-        "2035년",
-        "11월",
-        "30일",
-        "8월",
-        "45개",
-        "6%",
-        "20개",
-        "370억원",
-        "94%",
-        "2029년",
-        "10월",
-        "23%",
-        "75%",
-        "2012년",
-        "9일",
-        "fa-50",
-        "cle53"
-      ],
-      "quantities": {
-        "%": [
-          "23",
-          "6",
-          "75",
-          "94"
-        ],
-        "개": [
-          "20",
-          "45"
-        ],
-        "년": [
-          "2",
-          "2012",
-          "2026",
-          "2029",
-          "2035"
-        ],
-        "억원": [
-          "370"
-        ],
-        "월": [
-          "10",
-          "11",
-          "8"
-        ],
-        "일": [
-          "30",
-          "9"
-        ],
-        "호기": [
-          "53"
-        ]
-      },
-      "quantity_rules": 3,
-      "verified_event_date": {
-        "value": "2026-11-30",
-        "type": "announcement",
-        "precision": "day",
-        "source": "article_text"
-      },
-      "manifest_fingerprint": "21f2f9d33cc2b5788f8857f302f1542f4678714ac8fef97d64a68a8141ba9e4f"
-    },
-    "verified_source_components": {
-      "article_hash": "62fac3d9a496198a",
-      "title": "5dfcd77479850d7f6bc97779cc8678e3d32d343d1801468deba1dce310ce632d",
-      "source_excerpt": "c7ead5ef510244f048b1e1bef60a0d03414aa115b1348438c9bdbeb249cbb88a",
-      "published_at": "4212b12605a0d7f51184a1cc1f9c7027c99768dea24322929f5d746357e508c5"
-    },
-    "hash": "62fac3d9a496198a",
-    "published_at": "2026-11-30T21:46:00+00:00"
-  },
-  "01e23d0b1ffc7281": {
-    "features": {
-      "event_type": "policy_decision",
-      "korea_relevance": 3,
-      "market_materiality": 2,
-      "policy_materiality": 2,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 1
-    },
-    "importance": "nice_to_know",
-    "section": "domestic",
-    "scope": "kr",
-    "category": "정책",
-    "topics": [
-      "power_market",
-      "datacenter_ai"
-    ],
-    "countries": [
-      "KR"
-    ],
-    "article_type": "news",
-    "title_kr": "새만금 RE100 산단 전력 수급 및 현대차 데이터센터 투자 과제 토론회 개최",
-    "summary": "12월 2일 전북도의회에서 새만금 RE100 산단의 전력망 연결, 현대차 데이터센터 전력·용수 수급계획, 지역 상생 방안을 논의하는 정책토론회가 열린다.",
-    "detail": "이번 토론회는 새만금위원회 기본계획 변경에 따른 재생에너지 10GW 조성과 현대차그룹의 9조 원 규모 투자 이행을 앞두고 개최된다. 호남권 전력계통 포화와 송전선로 건설 지연 문제를 해결하기 위한 초기 전력 공급 방안, 전력구매계약(PPA)을 통한 지역 재생전력 조달 등이 주요 의제다. 또한 데이터센터 조성에 따른 환경평가 유지와 갯벌 보전 등 지역사회와의 상생 전략도 함께 다뤄질 예정이다.",
-    "implication": "",
-    "why_important": "",
-    "why_short": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#새만금",
-      "#RE100",
-      "#데이터센터"
-    ],
-    "related_reports": [],
-    "event_date": "2026-12-02",
-    "event_date_type": "scheduled",
-    "event_date_precision": "day",
-    "event_date_source": "title",
-    "topic_verdict": "on_topic",
-    "curation_status": "reviewed",
-    "curation_source": "gemini",
-    "cached_at": "2026-11-30T21:54:24.092757+00:00",
-    "title": "현대차 데이터센터 \"전기는 어디서?\"…새만금 RE100 산단 12월 2일 토론회",
-    "link": "https://www.pressian.com/pages/articles/2026113022201622384",
-    "feed": "정책",
-    "domain": "pressian.com",
-    "matched": "전력수급기본계획",
-    "verified_evidence": {
-      "version": 2,
-      "article_hash": "01e23d0b1ffc7281",
-      "source_components": {
-        "article_hash": "01e23d0b1ffc7281",
-        "title": "f31e42cdc3d3b7137bc3af47d6faa5decdef90bfbe303393150fce7cba040ad9",
-        "source_excerpt": "5675d9602abf49a94d60491dd41a5bbcf75d1d1bacdcd5578eefcbffa6fa3eb7",
-        "published_at": "2a0f23d67ed1ecbd9a3c943e05a300dc2798a2de0c174d9af47fb0d1c5d0cd56"
-      },
-      "source_fingerprint": "5d312920b7f264722b2ba3ccc881fe08402732aeea7ffc13bf8fcc84530c871f",
-      "entities": [
-        "kepco"
-      ],
-      "countries": [
-        "KR",
-        "US"
-      ],
-      "topics": [
-        "grid"
-      ],
-      "stages": [
-        "approval"
-      ],
-      "claims": [
-        "12월",
-        "2일",
-        "9조원",
-        "10월",
-        "28일",
-        "10gw",
-        "26일",
-        "2000억원",
-        "19%",
-        "7%",
-        "1년",
-        "re100",
-        "fax02"
-      ],
-      "quantities": {
-        "%": [
-          "19",
-          "7"
-        ],
-        "mw": [
-          "10000"
-        ],
-        "년": [
-          "1",
-          "2001",
-          "2005",
-          "2026"
-        ],
-        "억원": [
-          "2000"
-        ],
-        "월": [
-          "10",
-          "12",
-          "9"
-        ],
-        "일": [
-          "12",
-          "2",
-          "24",
-          "26",
-          "28"
-        ],
-        "조원": [
-          "9"
-        ],
-        "호기": [
-          "2"
-        ]
-      },
-      "quantity_rules": 3,
-      "verified_event_date": {
-        "value": "2026-12-02",
-        "type": "scheduled",
-        "precision": "day",
-        "source": "title"
-      },
-      "manifest_fingerprint": "4afe178d6577a9356c41fab72df090c4da48c101a4f3069eae54934ca35ad6ab"
-    },
-    "verified_source_components": {
-      "article_hash": "01e23d0b1ffc7281",
-      "title": "f31e42cdc3d3b7137bc3af47d6faa5decdef90bfbe303393150fce7cba040ad9",
-      "source_excerpt": "5675d9602abf49a94d60491dd41a5bbcf75d1d1bacdcd5578eefcbffa6fa3eb7",
-      "published_at": "2a0f23d67ed1ecbd9a3c943e05a300dc2798a2de0c174d9af47fb0d1c5d0cd56"
-    },
-    "hash": "01e23d0b1ffc7281",
-    "published_at": "2026-11-30T21:47:00+00:00"
-  },
   "2b49d05c56dd4d60": {
     "features": {
       "event_type": "policy_decision",
@@ -538544,5 +537459,1278 @@
     },
     "hash": "3afba40493f4b59b",
     "published_at": "2026-12-14T21:36:00+00:00"
+  },
+  "ed4829957e0c347b": {
+    "features": {
+      "event_type": "other",
+      "korea_relevance": 2,
+      "market_materiality": 2,
+      "policy_materiality": 2,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "nice_to_know",
+    "section": "international",
+    "scope": "overseas",
+    "category": "정책",
+    "topics": [
+      "security_trade"
+    ],
+    "countries": [
+      "US",
+      "CN"
+    ],
+    "article_type": "news",
+    "title_kr": "도널드 트럼프 미국 대통령 주최 2026 G20 정상회의 마이애미 개막",
+    "summary": "도널드 트럼프 미국 대통령이 주최하는 2026 G20 정상회의가 플로리다주 마이애미에서 개막했다.",
+    "detail": "도널드 트럼프 미국 대통령이 주최하는 2026 주요 20개국 정상회의가 미국 플로리다주 마이애미의 트럼프 내셔널 도럴 마이애미에서 이틀간의 일정으로 개막했다. 이번 회의의 최대 관전 포인트는 15일 예정된 미중 정상회담으로, 내년 1월 10일 만료되는 양국 간 무역전쟁 휴전의 연장 여부가 주목된다. 또한 에너지 공급망 확보와 AI 혁신 선도가 핵심 의제로 다뤄지며, 공동선언문 대신 의장국 미국의 입장이 담긴 의장 성명이 발표될 가능성이 거론된다.",
+    "implication": "미중 무역 갈등 봉합 여부는 글로벌 공급망 안정성과 직결되며, 향후 통상 환경 변화의 가늠자가 될 것이다.",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#G20",
+      "#미중관계",
+      "#통상"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-14T21:56:05.301473+00:00",
+    "title": "G20 정상회의 개막...트럼프·시진핑 무역휴전 연장 주목",
+    "link": "https://www.ytn.co.kr/_ln/0104_202612150059004346",
+    "feed": "정책",
+    "domain": "ytn.co.kr",
+    "matched": "사용후핵연료",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "ed4829957e0c347b",
+      "source_components": {
+        "article_hash": "ed4829957e0c347b",
+        "title": "38cb3652e169f20da3ef7125fee5a957b55c9f3888d5e6532f0ebbb2ae2a61c6",
+        "source_excerpt": "29cb6357849f01e3de84bfb9004c17936e3e63a54a11a589ee951f84052f1783",
+        "published_at": "aeb640079005899ff3300d4509b016ef3b2322342b08ac2f19c3566583023427"
+      },
+      "source_fingerprint": "4d821e7bd3d6c087f202ebd30ad9f0ad8f0fc65eee87620919a826fe7149e150",
+      "entities": [],
+      "countries": [
+        "CN",
+        "KR",
+        "UA",
+        "US"
+      ],
+      "topics": [
+        "fuel_supply"
+      ],
+      "stages": [
+        "review"
+      ],
+      "claims": [
+        "15일",
+        "1월",
+        "10일",
+        "14일"
+      ],
+      "quantities": {
+        "개": [
+          "20"
+        ],
+        "년": [
+          "2027"
+        ],
+        "월": [
+          "1"
+        ],
+        "일": [
+          "10",
+          "14",
+          "15"
+        ]
+      },
+      "quantity_rules": 3,
+      "manifest_fingerprint": "978f0f9f7f12e708928855a54946a2df8b493f3285df77f7a14e1b955bd74045"
+    },
+    "verified_source_components": {
+      "article_hash": "ed4829957e0c347b",
+      "title": "38cb3652e169f20da3ef7125fee5a957b55c9f3888d5e6532f0ebbb2ae2a61c6",
+      "source_excerpt": "29cb6357849f01e3de84bfb9004c17936e3e63a54a11a589ee951f84052f1783",
+      "published_at": "aeb640079005899ff3300d4509b016ef3b2322342b08ac2f19c3566583023427"
+    },
+    "hash": "ed4829957e0c347b",
+    "published_at": "2026-12-14T15:59:00+00:00",
+    "summary_repair": {
+      "at": "2026-12-14T21:56:05.301473+00:00",
+      "note": "사실검사 모순[detail]: 요약이 '내년 1월 10일 만료되는 무역전쟁 휴전의 연장 여부가 결정될지 주목된다.' 라고 썼으나 원문은 '미중 정상회담의 최대 관전 포인트는 내년 1월 10일 만료되는 양국 간 무역전쟁 휴전의 연장 여부입니다.' — 원문은 연장 여부가 '결정될지'가 아니라 '연장 여부가 주목된다'고 서술하고 있음",
+      "before": {
+        "title_kr": "G20 정상회의 개막…미중 무역전쟁 휴전 연장 및 글로벌 경제 의제 논의",
+        "summary": "미국 마이애미에서 G20 정상회의가 개막한 가운데, 미중 정상회담을 통한 무역전쟁 휴전 연장 여부가 최대 관전 포인트로 부상했다."
+      }
+    }
+  },
+  "cfdd7dc68b529e0a": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 3,
+      "market_materiality": 1,
+      "policy_materiality": 3,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "nice_to_know",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [
+      "power_market"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "policy",
+    "title_kr": "정부, 태안화력 2호기 가동 15개월 연장…2028년 3월까지 운영",
+    "summary": "정부가 AI 산업 확산에 따른 전력 수요 급증과 에너지 수급 위기를 고려해 태안화력 2호기의 가동을 2028년 3월까지 15개월 연장하기로 결정했다.",
+    "detail": "당초 폐쇄 예정이었던 태안화력 2호기의 가동이 15개월 연장된다. 중동 정세 불안으로 인한 에너지 수급 불확실성과 AI 데이터센터 등 전력 수요 증가가 맞물리면서, 기존 탈석탄 정책의 속도 조절이 불가피해진 결과다. 이번 결정으로 석탄 발전의 필요성이 다시 부각되고 있다.",
+    "implication": "",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#전력수급",
+      "#탈석탄",
+      "#태안화력"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-14T21:56:05.301473+00:00",
+    "title": "[단독] 이달 말 문 닫으려던 태안화력 2호기, 15개월 더 돌린다",
+    "link": "https://www.chosun.com/economy/industry-company/2026/12/15/72ABMB25YJA7NPAGIAZAXBUFGQ",
+    "feed": "정책",
+    "domain": "chosun.com",
+    "matched": "전력수급기본계획",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "cfdd7dc68b529e0a",
+      "source_components": {
+        "article_hash": "cfdd7dc68b529e0a",
+        "title": "bb26ba342a26927a3188d4d64be416965c53a6dccfcfa8b180ff3b728a252eb0",
+        "source_excerpt": "32b55f38eb904ddcdec3df72fea4642075067b9169513e7a32908e91037ee18d",
+        "published_at": "8f3116d7a7290af6bd7957746532cfd0a2b58d936e0b205769fe7c430cca794a"
+      },
+      "source_fingerprint": "8825c6914b43e5bd4aab944f15af50ae66a7fed29002ee3b354e19bef7fa27ce",
+      "entities": [
+        "basic-plan",
+        "kepco"
+      ],
+      "countries": [
+        "KR"
+      ],
+      "topics": [
+        "reactor_operation",
+        "reactor_project"
+      ],
+      "stages": [
+        "approval"
+      ],
+      "claims": [
+        "2호기",
+        "15개월",
+        "2월",
+        "12월",
+        "1호기",
+        "2028년",
+        "3월"
+      ],
+      "quantities": {
+        "개": [
+          "15"
+        ],
+        "년": [
+          "2028"
+        ],
+        "월": [
+          "12",
+          "2",
+          "3"
+        ],
+        "호기": [
+          "1",
+          "2"
+        ]
+      },
+      "quantity_rules": 3,
+      "manifest_fingerprint": "f85920d95b6e85f8b5ae6ec16d80ae39d1c72450862759e6c618c1944354ffcb"
+    },
+    "verified_source_components": {
+      "article_hash": "cfdd7dc68b529e0a",
+      "title": "bb26ba342a26927a3188d4d64be416965c53a6dccfcfa8b180ff3b728a252eb0",
+      "source_excerpt": "32b55f38eb904ddcdec3df72fea4642075067b9169513e7a32908e91037ee18d",
+      "published_at": "8f3116d7a7290af6bd7957746532cfd0a2b58d936e0b205769fe7c430cca794a"
+    },
+    "hash": "cfdd7dc68b529e0a",
+    "published_at": "2026-12-14T20:01:00+00:00"
+  },
+  "ee4ac56899673a3d": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 3,
+      "market_materiality": 1,
+      "policy_materiality": 3,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "nice_to_know",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [
+      "fuel_cycle"
+    ],
+    "countries": [
+      "KR",
+      "US"
+    ],
+    "article_type": "news",
+    "title_kr": "이 대통령, 한미 원자력 협력 실무 협의 조속한 결론 기대",
+    "summary": "이재명 대통령은 한미 간 우라늄 농축 및 사용후핵연료 재처리 권한 협의가 원칙적 합의를 바탕으로 실무적 절차를 밟고 있으며 조만간 결론이 날 것이라고 밝혔다.",
+    "detail": "이 대통령은 CNBC 인터뷰에서 한미 원자력 협력 현안에 대해 양국 정상이 원칙적 합의를 마친 사안임을 강조했다. 구체적인 실행 방안은 실무적인 단계에 있으며, 다소 지연되는 측면이 있으나 빠른 시일 내 최종 결론에 도달할 것이라고 언급했다. 또한 한반도 비핵화 목표를 견지하면서도 북한의 핵 프로그램 진전을 막는 현실적 대응을 병행하겠다고 밝혔다.",
+    "implication": "",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#한미원자력협정",
+      "#핵연료주기",
+      "#비핵화"
+    ],
+    "related_reports": [],
+    "event_date": "2026-12-15",
+    "event_date_type": "announcement",
+    "event_date_precision": "day",
+    "event_date_source": "article_text",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-14T21:56:05.301473+00:00",
+    "title": "李대통령 “한국 주식, 지금이 가장 저렴… 한반도 비핵화 포기 못 해”",
+    "link": "https://www.seoul.co.kr/news/politics/2026/12/15/20261215002002?wlog_tag3=naver",
+    "feed": "정책",
+    "domain": "seoul.co.kr",
+    "matched": "사용후핵연료",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "ee4ac56899673a3d",
+      "source_components": {
+        "article_hash": "ee4ac56899673a3d",
+        "title": "ef07f1204dc54df3d7173c16e4b3265fc78178b6300b04588558d37095eac628",
+        "source_excerpt": "b6732c422146233fb83433545b0f5cc0e70a2badaaf79995892aa661699519d8",
+        "published_at": "acbc915e3eb3dfa578c184ac7c082ed985225a4196408ffb6f37c37ea6a63e66"
+      },
+      "source_fingerprint": "e0477c24d1cb906ead9d1c1b4ed4f1f5a7e1cd308d8ffe42409ee00f535acb2c",
+      "entities": [],
+      "countries": [
+        "KR",
+        "US"
+      ],
+      "topics": [
+        "fuel_supply",
+        "waste"
+      ],
+      "stages": [],
+      "claims": [
+        "13일"
+      ],
+      "quantities": {
+        "개": [
+          "20"
+        ],
+        "년": [
+          "2026"
+        ],
+        "월": [
+          "12"
+        ],
+        "일": [
+          "13",
+          "15"
+        ],
+        "조원": [
+          "20"
+        ]
+      },
+      "quantity_rules": 3,
+      "verified_event_date": {
+        "value": "2026-12-15",
+        "type": "announcement",
+        "precision": "day",
+        "source": "article_text"
+      },
+      "manifest_fingerprint": "842ae3b6be7949ccb317a4fc459a858e54c66eb370b9f56361bf2f86d87142c3"
+    },
+    "verified_source_components": {
+      "article_hash": "ee4ac56899673a3d",
+      "title": "ef07f1204dc54df3d7173c16e4b3265fc78178b6300b04588558d37095eac628",
+      "source_excerpt": "b6732c422146233fb83433545b0f5cc0e70a2badaaf79995892aa661699519d8",
+      "published_at": "acbc915e3eb3dfa578c184ac7c082ed985225a4196408ffb6f37c37ea6a63e66"
+    },
+    "hash": "ee4ac56899673a3d",
+    "published_at": "2026-12-14T20:03:00+00:00"
+  },
+  "9363e5380cc4700a": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 3,
+      "market_materiality": 1,
+      "policy_materiality": 2,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "nice_to_know",
+    "section": "khnp",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [
+      "security_trade"
+    ],
+    "countries": [
+      "KR",
+      "US"
+    ],
+    "article_type": "news",
+    "title_kr": "이 대통령, G20서 한미 정상회담 조율…안보·투자 현안 논의 전망",
+    "summary": "이재명 대통령이 G20 정상회의에서 트럼프 대통령과 교류하며 한미 정상회담 성사를 위한 외교적 포석을 다지고 있다.",
+    "detail": "이 대통령은 G20 정상회의 세션 발언을 통해 미래 성장 전략을 제시했다. 특히 트럼프 대통령의 슬로건을 인용한 발언으로 친밀감을 표하며 정상회담 성사를 추진 중이다. 회담 성사 시 전작권 환수, 핵추진 잠수함 건조, 우라늄 농축 및 사용후핵연료 재처리, 대북 정보공유 제한 해제 등 안보 현안과 3500억 달러 규모의 대미 투자 후속 논의가 의제로 오를 전망이다.",
+    "implication": "한미 정상회담이 성사될 경우 원자력 및 안보 분야의 정책적 진전이 가속화될 것으로 보인다.",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#한미정상회담",
+      "#안보협력",
+      "#대미투자"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-14T21:56:05.301473+00:00",
+    "title": "李대통령, 오늘 트럼프 주최 만찬 참석…시진핑 등 다자외교 공들이기",
+    "link": "https://www.news1.kr/politics/president/6386673",
+    "feed": "정책",
+    "domain": "news1.kr",
+    "matched": "사용후핵연료",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "9363e5380cc4700a",
+      "source_components": {
+        "article_hash": "9363e5380cc4700a",
+        "title": "60adc5dc9bbb44d9204b91e9831245f275f14816fbe45eb198a77e213ae2dacc",
+        "source_excerpt": "c95a16865e97f7fc166cf0380edc13bda795b8e2768e7fb3402c31cc28f2b860",
+        "published_at": "29d284602f3211e43e7cf192f4d23fa916a0f6c8573104159b4326391006bba8"
+      },
+      "source_fingerprint": "aa251ae2a635d9c2cf8a1941f39170b7989294e70ea7ff6a1a74814d9c90cd8c",
+      "entities": [],
+      "countries": [
+        "CN",
+        "IN",
+        "KR",
+        "US"
+      ],
+      "topics": [
+        "fuel_supply",
+        "waste"
+      ],
+      "stages": [],
+      "claims": [
+        "3500억달러",
+        "14일",
+        "15일"
+      ],
+      "quantities": {
+        "개": [
+          "20",
+          "37"
+        ],
+        "년": [
+          "2026"
+        ],
+        "달러": [
+          "350000000000"
+        ],
+        "월": [
+          "12"
+        ],
+        "일": [
+          "14",
+          "15"
+        ]
+      },
+      "quantity_rules": 3,
+      "manifest_fingerprint": "82e28cdd7a644d412993d86a48b5053b67344ed7cc0842a3768019b73aa60062"
+    },
+    "verified_source_components": {
+      "article_hash": "9363e5380cc4700a",
+      "title": "60adc5dc9bbb44d9204b91e9831245f275f14816fbe45eb198a77e213ae2dacc",
+      "source_excerpt": "c95a16865e97f7fc166cf0380edc13bda795b8e2768e7fb3402c31cc28f2b860",
+      "published_at": "29d284602f3211e43e7cf192f4d23fa916a0f6c8573104159b4326391006bba8"
+    },
+    "hash": "9363e5380cc4700a",
+    "published_at": "2026-12-14T20:05:00+00:00"
+  },
+  "4d38193dc6501d97": {
+    "features": {
+      "event_type": "regulatory_action",
+      "korea_relevance": 1,
+      "market_materiality": 1,
+      "policy_materiality": 2,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "nice_to_know",
+    "section": "international",
+    "scope": "overseas",
+    "category": "규제",
+    "topics": [
+      "fuel_cycle",
+      "regulation"
+    ],
+    "countries": [
+      "US"
+    ],
+    "article_type": "analysis",
+    "title_kr": "미국, 핵연료 제조시설 인허가에 46개월 소요…원전 부활의 병목",
+    "summary": "미국이 원자력 산업 부활을 추진 중이나, 핵연료 제조시설 한 곳의 인허가에 46개월이 소요되는 등 규제 절차의 지연이 산업 성장의 병목으로 지적된다.",
+    "detail": "",
+    "implication": "",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#미국원전",
+      "#핵연료",
+      "#인허가"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-14T21:56:05.301473+00:00",
+    "title": "[심층] 美 핵연료 공장 허가에 46개월…원전 르네상스의 역설",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zNGxyWFlvY09RQnRfd3RnZm9nZVltd18yd3FoVnoxOGR5WE1nN1hRZ182WjB0SFVES3JGVDNkUnF4UGYyZTFqN2VZVkV6cGk5bFBfOGxWVkVYdjU3dUcyVmVDelA?oc=5",
+    "feed": "정책",
+    "domain": "esnews.kr",
+    "matched": "국내 원자력 보도",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "4d38193dc6501d97",
+      "source_components": {
+        "article_hash": "4d38193dc6501d97",
+        "title": "ccf8fa3244c0262ae3267a97419bf1ba54c6b8c9a1bfd9792a3bc7ba3cd0ddb2",
+        "source_excerpt": "a7d9ed08523eb6d95d23833e05bb17644e5d2f01b85a305754d43ac4a75e8434",
+        "published_at": "8c27fa95a7f3f11e7ead810d48f787aceacaae7b990838e622bed2ba0af9ef13"
+      },
+      "source_fingerprint": "7b8e0b050b5226ba89e184421f192185756ae5595e1fc4b2f780a2f8c51988a1",
+      "entities": [],
+      "countries": [
+        "US"
+      ],
+      "topics": [
+        "fuel_supply",
+        "reactor_project"
+      ],
+      "stages": [
+        "approval"
+      ],
+      "claims": [
+        "46개월"
+      ],
+      "quantities": {
+        "개": [
+          "46"
+        ]
+      },
+      "quantity_rules": 3,
+      "manifest_fingerprint": "cf980a29643f86884ead138a0bb42c94d4fd95cb0c27196c295dd6c7cda5ea6c"
+    },
+    "verified_source_components": {
+      "article_hash": "4d38193dc6501d97",
+      "title": "ccf8fa3244c0262ae3267a97419bf1ba54c6b8c9a1bfd9792a3bc7ba3cd0ddb2",
+      "source_excerpt": "a7d9ed08523eb6d95d23833e05bb17644e5d2f01b85a305754d43ac4a75e8434",
+      "published_at": "8c27fa95a7f3f11e7ead810d48f787aceacaae7b990838e622bed2ba0af9ef13"
+    },
+    "hash": "4d38193dc6501d97",
+    "published_at": "2026-12-14T20:54:06+00:00"
+  },
+  "1d13f45e77f91d7d": {
+    "features": {
+      "event_type": "market_signal",
+      "korea_relevance": 2,
+      "market_materiality": 3,
+      "policy_materiality": 1,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "market",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "시장",
+    "topics": [
+      "power_market",
+      "datacenter_ai"
+    ],
+    "countries": [
+      "KR",
+      "US"
+    ],
+    "article_type": "news",
+    "title_kr": "뉴욕증시 급락에 국내 전력기기·원전주 변동성 확대 우려",
+    "summary": "뉴욕증시의 기술주 급락으로 국내 반도체 및 전력기기 관련주의 변동성이 커질 수 있으나, AI 데이터센터발 전력 수요 증가는 여전히 유효한 산업 흐름이다.",
+    "detail": "뉴욕증시가 AI 투자 수익성에 대한 의문과 고금리 우려로 1% 이상 하락했다. 국내 증시 역시 외국인 수급 변화에 따라 반도체 및 전력기기 관련주의 변동성이 확대될 전망이다. 다만 HD현대일렉트릭, 두산에너빌리티 등 전력 인프라 및 원전 관련 기업은 AI 데이터센터 확산에 따른 중장기적 성장 기대가 여전히 유효하다.",
+    "implication": "단기적인 시장 변동성에도 불구하고 AI 데이터센터향 전력 수요는 원전 및 전력기기 산업의 중장기적 성장 동력으로 작용할 것이다.",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#증시",
+      "#전력기기",
+      "#데이터센터"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-14T21:56:05.301473+00:00",
+    "title": "장 초반 반등도 소용없었다…뉴욕증시 다시 급락, 국내 반도체주 비상",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514061",
+    "feed": "정책",
+    "domain": "pinpointnews.co.kr",
+    "matched": "데이터센터 전력",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "1d13f45e77f91d7d",
+      "source_components": {
+        "article_hash": "1d13f45e77f91d7d",
+        "title": "d5f13c789e0ca00d7667d4991f1164172e8612a43824b89556ad0c1043cab1f7",
+        "source_excerpt": "d7325c77b1f769ccced47a0050501be64178ba83147b6195d7e8143b5b122c1a",
+        "published_at": "36c61c3943197ce148f10026476dfc0b34b206481570daf1836e9d01c9033285"
+      },
+      "source_fingerprint": "bddf9369d288a0ebbf979337e45302d711f90f73e2ad3cc8517ac77b9ad6c232",
+      "entities": [
+        "doosan"
+      ],
+      "countries": [
+        "US"
+      ],
+      "topics": [
+        "reactor_project"
+      ],
+      "stages": [
+        "cancellation",
+        "contract"
+      ],
+      "claims": [
+        "1%",
+        "14일"
+      ],
+      "quantities": {
+        "%": [
+          "1"
+        ],
+        "일": [
+          "14"
+        ]
+      },
+      "quantity_rules": 3,
+      "manifest_fingerprint": "87bdef55a7db8f026c687602cf9725f9e9784b5eca8494ac463598ecb5dba489"
+    },
+    "verified_source_components": {
+      "article_hash": "1d13f45e77f91d7d",
+      "title": "d5f13c789e0ca00d7667d4991f1164172e8612a43824b89556ad0c1043cab1f7",
+      "source_excerpt": "d7325c77b1f769ccced47a0050501be64178ba83147b6195d7e8143b5b122c1a",
+      "published_at": "36c61c3943197ce148f10026476dfc0b34b206481570daf1836e9d01c9033285"
+    },
+    "hash": "1d13f45e77f91d7d",
+    "published_at": "2026-12-14T21:26:00+00:00"
+  },
+  "e1d08f0b2b1cb385": {
+    "features": {
+      "event_type": "corporate_move",
+      "korea_relevance": 1,
+      "market_materiality": 1,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "smr",
+    "scope": "overseas",
+    "category": "시장",
+    "topics": [
+      "datacenter_ai"
+    ],
+    "countries": [
+      "GLOBAL"
+    ],
+    "article_type": "analysis",
+    "title_kr": "데이터센터 냉각 시장 경쟁 심화와 열관리 기술의 중요성",
+    "summary": "데이터센터 전력 밀도 상승으로 칩 냉각부터 대형 냉동기까지 아우르는 열관리 기술이 필수 요소로 부상하며 관련 기업들의 경쟁이 치열해지고 있다.",
+    "detail": "",
+    "implication": "",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#데이터센터",
+      "#열관리"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-14T21:56:05.301473+00:00",
+    "title": "\"삼성이 19조나 줬다고?\"…LG전자, 덩달아 재평가 받는 이유 [분석+]",
+    "link": "https://www.hankyung.com/article/2026121488786",
+    "feed": "정책",
+    "domain": "hankyung.com",
+    "matched": "데이터센터 전력",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "e1d08f0b2b1cb385",
+      "source_components": {
+        "article_hash": "e1d08f0b2b1cb385",
+        "title": "e01fdab4538088996e5a1ed8633349f75c905b994184669ac332dd62bc900c19",
+        "source_excerpt": "0b07312eae8baa2efe03bac262b3963c10392d8202f4ca764edd56a18361eb6c",
+        "published_at": "bcf2aa150f85a73806587eb10b08041e54ef8271700ccfe3cdab744990ff65e0"
+      },
+      "source_fingerprint": "bff5b452fc2092f19ef00e561424d93dd7ea5494ab35e030deff77b0dae5fd4d",
+      "entities": [],
+      "countries": [],
+      "topics": [],
+      "stages": [],
+      "claims": [],
+      "quantities": {},
+      "quantity_rules": 3,
+      "manifest_fingerprint": "fbb5665cf7ea73ad6a116e05ebb25e1f0e7062ca4986c818dfa4b72cb6347010"
+    },
+    "verified_source_components": {
+      "article_hash": "e1d08f0b2b1cb385",
+      "title": "e01fdab4538088996e5a1ed8633349f75c905b994184669ac332dd62bc900c19",
+      "source_excerpt": "0b07312eae8baa2efe03bac262b3963c10392d8202f4ca764edd56a18361eb6c",
+      "published_at": "bcf2aa150f85a73806587eb10b08041e54ef8271700ccfe3cdab744990ff65e0"
+    },
+    "hash": "e1d08f0b2b1cb385",
+    "published_at": "2026-12-14T21:31:00+00:00"
+  },
+  "3cca0c2b7d09b858": {
+    "features": {
+      "event_type": "market_signal",
+      "korea_relevance": 1,
+      "market_materiality": 2,
+      "policy_materiality": 1,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "nice_to_know",
+    "section": "international",
+    "scope": "overseas",
+    "category": "시장",
+    "topics": [
+      "power_market",
+      "datacenter_ai"
+    ],
+    "countries": [
+      "GLOBAL"
+    ],
+    "article_type": "analysis",
+    "title_kr": "AI 데이터센터 전력·용수 공급난, 글로벌 경제 리스크로 부상",
+    "summary": "AI 데이터센터 확장에 필요한 전력과 용수 공급의 기술적 한계가 드러나며, 이것이 단순한 산업 문제를 넘어 글로벌 경제 리스크로 확산되고 있다.",
+    "detail": "데이터센터는 전력뿐만 아니라 냉각을 위한 막대한 양의 물을 필요로 한다. 전문가들은 AI 기업들이 계획한 데이터센터 확장을 뒷받침할 기술적 경로가 불투명하다고 지적하며, 에너지 공급 위기가 장기적인 경제 불안 요인이 될 수 있다고 경고했다.",
+    "implication": "",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#데이터센터",
+      "#에너지위기",
+      "#AI"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-14T21:56:05.301473+00:00",
+    "title": "AI 거품에 에너지 공급 위기 겹쳐…\"증시 넘어 세계 경제로 확산\"",
+    "link": "https://www.tokenpost.kr/news/cryptocurrency/455109",
+    "feed": "정책",
+    "domain": "tokenpost.kr",
+    "matched": "데이터센터 전력",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "3cca0c2b7d09b858",
+      "source_components": {
+        "article_hash": "3cca0c2b7d09b858",
+        "title": "f5bd88c40bd4881af8d03d02a99e211b80d3d73a9d8e06e62d1680164f7ecfd3",
+        "source_excerpt": "85f90d08f4d687228cce5059b13bef9e7b035848aa44257d9dc1f026dc09b78c",
+        "published_at": "b34511d52151a41f60fc8a35360811fd79cc5ad4f9a2efc30878ece3fbcdd503"
+      },
+      "source_fingerprint": "d35e8c3303f989dd983d7248f6eae49d622675a9b51f314c4a6ac2f5691b4c83",
+      "entities": [],
+      "countries": [],
+      "topics": [],
+      "stages": [],
+      "claims": [],
+      "quantities": {},
+      "quantity_rules": 3,
+      "manifest_fingerprint": "5c22cba0877fb6ffe4b9f28a2cd18ec3db3cde8284b2becd48d1b83224c5520e"
+    },
+    "verified_source_components": {
+      "article_hash": "3cca0c2b7d09b858",
+      "title": "f5bd88c40bd4881af8d03d02a99e211b80d3d73a9d8e06e62d1680164f7ecfd3",
+      "source_excerpt": "85f90d08f4d687228cce5059b13bef9e7b035848aa44257d9dc1f026dc09b78c",
+      "published_at": "b34511d52151a41f60fc8a35360811fd79cc5ad4f9a2efc30878ece3fbcdd503"
+    },
+    "hash": "3cca0c2b7d09b858",
+    "published_at": "2026-12-14T21:34:00+00:00"
+  },
+  "b56cbd443f41f6b6": {
+    "features": {
+      "event_type": "corporate_move",
+      "korea_relevance": 2,
+      "market_materiality": 2,
+      "policy_materiality": 1,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "nice_to_know",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "시장",
+    "topics": [
+      "power_market",
+      "datacenter_ai"
+    ],
+    "countries": [
+      "KR",
+      "US"
+    ],
+    "article_type": "news",
+    "title_kr": "엔비디아, 2027년 AI 데이터센터 800V 직류 배전 전환 추진",
+    "summary": "엔비디아가 2027년까지 AI 데이터센터 전원 배전을 800V 직류로 전환할 계획을 밝힘에 따라, 국내 전력기기 업계가 고체전력변압기 및 직류 변환 부품 개발에 속도를 내고 있다.",
+    "detail": "엔비디아의 800V 직류 전환 계획은 서버 랙의 저항 전력 손실을 이론상 99.64% 줄이기 위한 조치다. 이에 따라 LS일렉트릭, 효성중공업, HD현대일렉트릭 등 국내 기업들은 38kV급 배전 수요와 데이터센터용 직류 컨버터, 고체차단기 등 관련 솔루션 개발을 추진 중이다. 아툼은 AI 서버용 3.3kW·12kW 전원공급장치 생산을 확대하고 있다. 다만, 실제 상용화는 발열 관리와 전자기 간섭 문제 해결 여부에 달려 있다.",
+    "implication": "",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#데이터센터",
+      "#전력기기",
+      "#직류배전"
+    ],
+    "related_reports": [],
+    "event_date": "2027-01-01",
+    "event_date_type": "scheduled",
+    "event_date_precision": "year",
+    "event_date_source": "article_text",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-14T21:56:05.301473+00:00",
+    "title": "엔비디아 800V 직류 전환 추진에 한국 전력기기 경쟁 본격화",
+    "link": "https://www.g-enews.com/view.php?ud=20261215062425588fbbec65dfb_1",
+    "feed": "정책",
+    "domain": "g-enews.com",
+    "matched": "데이터센터 전력",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "b56cbd443f41f6b6",
+      "source_components": {
+        "article_hash": "b56cbd443f41f6b6",
+        "title": "ae67ff20c20f3bfde560cc72ec3314fdecd6aa28a36ba6650746af4b9bbd8109",
+        "source_excerpt": "207cae185fccedf6991b00b2baa8fdd7e0cf28b8fe9e0981f1065f888832bba2",
+        "published_at": "b3f1bda79988e29e158570c4713d891332d994c9cc42ee1b1406abb9747c1b86"
+      },
+      "source_fingerprint": "deee875089d946f258232ecb89a10c49d30edf697a2c27131378d7ed4954fa31",
+      "entities": [],
+      "countries": [
+        "CA",
+        "IN",
+        "KR",
+        "US"
+      ],
+      "topics": [
+        "grid"
+      ],
+      "stages": [
+        "cancellation",
+        "contract"
+      ],
+      "claims": [
+        "600kw",
+        "2027년",
+        "99.64%",
+        "12월",
+        "14일",
+        "1mw",
+        "2만달러",
+        "3000달러",
+        "2000달러",
+        "3.3kw",
+        "12kw",
+        "3년",
+        "370억달러",
+        "2월",
+        "75%",
+        "2012년",
+        "8월",
+        "9일",
+        "fa-50",
+        "cle53"
+      ],
+      "quantities": {
+        "%": [
+          "75",
+          "99.64"
+        ],
+        "mw": [
+          "0.0033",
+          "0.012",
+          "0.6",
+          "1"
+        ],
+        "년": [
+          "2012",
+          "2026",
+          "2027",
+          "3"
+        ],
+        "달러": [
+          "2000",
+          "20000",
+          "3000",
+          "37000000000"
+        ],
+        "월": [
+          "12",
+          "2",
+          "8"
+        ],
+        "일": [
+          "14",
+          "9"
+        ],
+        "호기": [
+          "53"
+        ]
+      },
+      "quantity_rules": 3,
+      "verified_event_date": {
+        "value": "2027-01-01",
+        "type": "scheduled",
+        "precision": "year",
+        "source": "article_text"
+      },
+      "manifest_fingerprint": "366a4f12d067b8faf7dd050f144f2035f47fc54566efd2905ce09d184360d293"
+    },
+    "verified_source_components": {
+      "article_hash": "b56cbd443f41f6b6",
+      "title": "ae67ff20c20f3bfde560cc72ec3314fdecd6aa28a36ba6650746af4b9bbd8109",
+      "source_excerpt": "207cae185fccedf6991b00b2baa8fdd7e0cf28b8fe9e0981f1065f888832bba2",
+      "published_at": "b3f1bda79988e29e158570c4713d891332d994c9cc42ee1b1406abb9747c1b86"
+    },
+    "hash": "b56cbd443f41f6b6",
+    "published_at": "2026-12-14T21:36:00+00:00"
+  },
+  "2b834741222baae7": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 0,
+      "market_materiality": 1,
+      "policy_materiality": 2,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "nice_to_know",
+    "section": "international",
+    "scope": "overseas",
+    "category": "정책",
+    "topics": [
+      "newbuild"
+    ],
+    "countries": [
+      "BE"
+    ],
+    "article_type": "news",
+    "title_kr": "벨기에, 연정 붕괴로 원전 7기 국유화 계획 차질",
+    "summary": "벨기에가 탈원전 정책 폐기 이후 추진해 온 원전 7기 국유화 계획이 내년도 예산안 갈등에 따른 연립정부 붕괴로 표류하고 있다.",
+    "detail": "벨기에는 탈원전 정책을 폐기하고 원전 7기를 국유화하는 방안을 추진해 왔으나, 최근 예산안을 둘러싼 정치적 갈등으로 연립정부가 붕괴하면서 관련 협상이 중단되었다. 프랑스 에너지기업 엔지(ENGIE)와의 협상 등 후속 절차가 정치적 불확실성으로 인해 차질을 빚고 있다.",
+    "implication": "정치적 리스크가 원전 운영 주체 변경 및 국유화라는 국가 에너지 정책의 이행 속도를 늦추는 주요 변수로 작용하고 있다.",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#벨기에",
+      "#탈원전",
+      "#국유화"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-14T21:56:05.301473+00:00",
+    "title": "벨기에 원전 7기 국유화 제동…연정 붕괴에 협상 표류",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oaXZKQk1CQ2hFYmdCU29tOUhmQnVxaGgyc245TVRrZUpuaVB5a1BrMjRKeG92RVozamZXLWFVTC1ESXRKa2NaZXFnYU80dUlJbE1MZkY0MW9BTklrRUt4X1NLVVo?oc=5",
+    "feed": "정책",
+    "domain": "esnews.kr",
+    "matched": "국내 원자력 보도",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "2b834741222baae7",
+      "source_components": {
+        "article_hash": "2b834741222baae7",
+        "title": "a56224e1bba5b4f310fdbb95082db75bee57f9280aebed2601b25c5b9dc871c4",
+        "source_excerpt": "33a1a6d4dac3cf72db80745c902a95f5c4331a024c63aa869e210eb229e34571",
+        "published_at": "33f8f71759efb8b657c7c5e7f4ee66350811fe2dc9c83d781ca148f29e9a0de8"
+      },
+      "source_fingerprint": "937500ef96051defa96fb9b4664351a52f0846ac7075a610c24ce5ef86a6b539",
+      "entities": [],
+      "countries": [
+        "FR"
+      ],
+      "topics": [
+        "reactor_project"
+      ],
+      "stages": [],
+      "claims": [
+        "7기"
+      ],
+      "quantities": {
+        "기": [
+          "7"
+        ]
+      },
+      "quantity_rules": 3,
+      "manifest_fingerprint": "1e0bf62884b6b842d14cdbbac30e2306c8db76db5f475ec8738c99c27e440a19"
+    },
+    "verified_source_components": {
+      "article_hash": "2b834741222baae7",
+      "title": "a56224e1bba5b4f310fdbb95082db75bee57f9280aebed2601b25c5b9dc871c4",
+      "source_excerpt": "33a1a6d4dac3cf72db80745c902a95f5c4331a024c63aa869e210eb229e34571",
+      "published_at": "33f8f71759efb8b657c7c5e7f4ee66350811fe2dc9c83d781ca148f29e9a0de8"
+    },
+    "hash": "2b834741222baae7",
+    "published_at": "2026-12-14T21:39:47+00:00"
+  },
+  "478ee0eb00e913f8": {
+    "features": {
+      "event_type": "project_milestone",
+      "korea_relevance": 0,
+      "market_materiality": 1,
+      "policy_materiality": 2,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "nice_to_know",
+    "section": "smr",
+    "scope": "overseas",
+    "category": "정책",
+    "topics": [
+      "smr",
+      "fuel_cycle"
+    ],
+    "countries": [
+      "KZ",
+      "US"
+    ],
+    "article_type": "news",
+    "title_kr": "미국, 카자흐스탄에 SMR 도입 타당성 평가 결과 전달",
+    "summary": "미국 정부가 카자흐스탄에 SMR 기술 도입을 위한 타당성 평가 결과를 전달하며 에너지 안보 협력을 강화하고 있다.",
+    "detail": "",
+    "implication": "카자흐스탄이 러시아·중국과 원전 건설을 논의하는 가운데 미국이 SMR 기술 평가를 제공하며 기술 영향력 확대를 시도하고 있다.",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#SMR",
+      "#카자흐스탄",
+      "#우라늄"
+    ],
+    "related_reports": [],
+    "event_date": "2026-12-01",
+    "event_date_type": "announcement",
+    "event_date_precision": "month",
+    "event_date_source": "article_text",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-14T21:56:05.301473+00:00",
+    "title": "Kazakhstan, U.S. to explore new nuclear cooperation",
+    "link": "https://www.ans.org/news/2026-12-14/article-8662/kazakhstan-us-to-explore-new-nuclear-cooperation",
+    "feed": "정책",
+    "domain": "ans.org",
+    "matched": "ANS Nuclear Newswire",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "478ee0eb00e913f8",
+      "source_components": {
+        "article_hash": "478ee0eb00e913f8",
+        "title": "e48e49dbd56c1b00503dac521745b2d0eb56ff636873debd283663dc4bcebd6e",
+        "source_excerpt": "b31e9b921f2fda75b0ab8a3bf39c3b8e005add236b54ddf0f23378946fbe8275",
+        "published_at": "def2fe5be9e2a09207206608f0c3a3c34b276e1734f3b75af906a6cf69dda00c"
+      },
+      "source_fingerprint": "019ddb602106771c5da467480189875fbce8fbc78d2c66937223c07448fb2ebc",
+      "entities": [
+        "holtec",
+        "iaea",
+        "nuscale",
+        "oecd-nea"
+      ],
+      "countries": [
+        "CA",
+        "CN",
+        "KZ",
+        "RO",
+        "RU",
+        "SE",
+        "US"
+      ],
+      "topics": [
+        "fuel_supply",
+        "reactor_operation",
+        "reactor_project"
+      ],
+      "stages": [
+        "shutdown"
+      ],
+      "claims": [
+        "of16",
+        "bwrx-300",
+        "smr-300",
+        "six77",
+        "its50",
+        "its77",
+        "smr-160",
+        "vver-1200",
+        "in1999",
+        "the2026",
+        "exceed30",
+        "the1999",
+        "in2025",
+        "about13",
+        "by2050"
+      ],
+      "quantities": {
+        "mw": [
+          "135",
+          "50",
+          "77"
+        ],
+        "기": [
+          "2"
+        ],
+        "년": [
+          "2026"
+        ],
+        "월": [
+          "12"
+        ],
+        "일": [
+          "14"
+        ],
+        "호기": [
+          "2"
+        ]
+      },
+      "quantity_rules": 3,
+      "verified_event_date": {
+        "value": "2026-12-01",
+        "type": "announcement",
+        "precision": "month",
+        "source": "article_text"
+      },
+      "manifest_fingerprint": "6c394b03802072be5d0fe75c23bed183b90101eced290510fc32111dd1e5a8f8"
+    },
+    "verified_source_components": {
+      "article_hash": "478ee0eb00e913f8",
+      "title": "e48e49dbd56c1b00503dac521745b2d0eb56ff636873debd283663dc4bcebd6e",
+      "source_excerpt": "b31e9b921f2fda75b0ab8a3bf39c3b8e005add236b54ddf0f23378946fbe8275",
+      "published_at": "def2fe5be9e2a09207206608f0c3a3c34b276e1734f3b75af906a6cf69dda00c"
+    },
+    "hash": "478ee0eb00e913f8",
+    "published_at": "2026-12-14T21:45:28+00:00"
+  },
+  "897088ebbe479f4c": {
+    "features": {
+      "event_type": "other",
+      "korea_relevance": 0,
+      "market_materiality": 0,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "international",
+    "scope": "overseas",
+    "category": "정책",
+    "topics": [],
+    "countries": [
+      "KP"
+    ],
+    "article_type": "news",
+    "title_kr": "북한, 한미NCG 회의 거론하며 핵무력 증강 의지 표명",
+    "summary": "북한이 한미 핵협의그룹(NCG) 회의 결과를 비난하며 핵무력 증강 및 추가 조치를 예고했다.",
+    "detail": "",
+    "implication": "",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "off_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-14T21:56:05.301473+00:00",
+    "title": "北, 한미NCG회의 거론…\"핵활동에 가속력 부가·필요성 부각\"",
+    "link": "https://www.yna.co.kr/view/AKR20261215014800504?input=1195m",
+    "feed": "정책",
+    "domain": "yna.co.kr",
+    "matched": "원자력 정책",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "897088ebbe479f4c",
+      "source_components": {
+        "article_hash": "897088ebbe479f4c",
+        "title": "f6b04b0879bfe7c35a54b3b9b1428af17803148fd6f460faf32ac4de383c6708",
+        "source_excerpt": "d49b94dc94eb62f912dbec7f9f86f4f793ed6f00403777da65620ce7d1812f3c",
+        "published_at": "424fc359029d9fcba12332470b4c24ab94ba1b6624f430f982992a3365fbf76e"
+      },
+      "source_fingerprint": "510fe0af49d5c4d465e85e9e0150c7c3a5673ddf036784a66cbf1a74f68e0d53",
+      "entities": [
+        "iaea"
+      ],
+      "countries": [
+        "JP",
+        "KR",
+        "US"
+      ],
+      "topics": [],
+      "stages": [
+        "approval"
+      ],
+      "claims": [
+        "15일",
+        "100기"
+      ],
+      "quantities": {
+        "기": [
+          "100"
+        ],
+        "년": [
+          "2026"
+        ],
+        "월": [
+          "12"
+        ],
+        "일": [
+          "13",
+          "15"
+        ]
+      },
+      "quantity_rules": 3,
+      "manifest_fingerprint": "1f3d332e2b938b15d7cfef421277f701928cdeb87ce0e5b50bc5f31b36fd8a8b"
+    },
+    "verified_source_components": {
+      "article_hash": "897088ebbe479f4c",
+      "title": "f6b04b0879bfe7c35a54b3b9b1428af17803148fd6f460faf32ac4de383c6708",
+      "source_excerpt": "d49b94dc94eb62f912dbec7f9f86f4f793ed6f00403777da65620ce7d1812f3c",
+      "published_at": "424fc359029d9fcba12332470b4c24ab94ba1b6624f430f982992a3365fbf76e"
+    },
+    "hash": "897088ebbe479f4c",
+    "published_at": "2026-12-14T21:53:00+00:00"
   }
 }
