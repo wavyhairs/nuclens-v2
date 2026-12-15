@@ -1,7 +1,7 @@
 {
   "minted": {
-    "count": 5,
-    "date": "2026-12-15"
+    "count": 1,
+    "date": "2026-12-16"
   },
   "retired": {
     "acrs": {
@@ -51,14 +51,6 @@
       "term": "BAAJA 법안에",
       "type": "plant",
       "until": "2026-12-03T18:41:44.530415+00:00"
-    },
-    "bwxt캐나다와": {
-      "new_articles": 0,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-16T15:41:33.586487+00:00",
-      "term": "BWXT 캐나다와",
-      "type": "plant",
-      "until": "2026-10-30T15:41:33.586487+00:00"
     },
     "candu": {
       "new_articles": 0,
@@ -187,14 +179,6 @@
       "term": "Laser",
       "type": "company",
       "until": "2026-12-17T00:42:14.532206+00:00"
-    },
-    "macst": {
-      "new_articles": 11,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-16T12:41:28.265195+00:00",
-      "term": "MACST",
-      "type": "company",
-      "until": "2026-10-30T12:41:28.265195+00:00"
     },
     "mcre": {
       "new_articles": 0,
@@ -739,14 +723,6 @@
       "term": "산적 한미",
       "type": "plant",
       "until": "2026-11-02T03:40:28.683050+00:00"
-    },
-    "선급협회": {
-      "new_articles": 0,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-16T12:41:28.265195+00:00",
-      "term": "선급협회",
-      "type": "org",
-      "until": "2026-10-30T12:41:28.265195+00:00"
     },
     "선출전국": {
       "new_articles": 3,
@@ -1340,6 +1316,14 @@
       "type": "plant",
       "until": "2026-12-27T03:41:31.356447+00:00"
     },
+    "한국재료연구원": {
+      "new_articles": 0,
+      "reason": "성과 없음",
+      "retired_at": "2026-12-15T15:41:35.325047+00:00",
+      "term": "한국재료연구원",
+      "type": "org",
+      "until": "2026-12-29T15:41:35.325047+00:00"
+    },
     "한국전기안전공사": {
       "new_articles": 2,
       "reason": "기간 만료",
@@ -1438,10 +1422,44 @@
     }
   },
   "spent": {
-    "count": 12,
-    "date": "2026-12-15"
+    "count": 3,
+    "date": "2026-12-16"
   },
   "terms": {
+    "bandi": {
+      "articles": 1,
+      "created_at": "2026-12-15T15:41:31.694833+00:00",
+      "domains": [
+        "hankookilbo.com"
+      ],
+      "evidence": [
+        {
+          "domain": "hankookilbo.com",
+          "hash": "82f3b5dc54c8c6ae",
+          "importance": "must_read",
+          "title": "한화오션·한국전력기술, 해양 부유식 원자력발전선(FNPP) 공동개발 협약"
+        }
+      ],
+      "expires_at": "2026-12-16T15:41:35.324947+00:00",
+      "importance": "must_read",
+      "last_result_count": 8,
+      "last_run": "2026-12-15T15:41:35.324947+00:00",
+      "new_articles": 8,
+      "origin": "auto",
+      "planned_at": "2026-12-15T15:41:31.694833+00:00",
+      "queries_run": 1,
+      "query": "BANDI 원자력",
+      "score": 3.6,
+      "status": "extended",
+      "term": "BANDI",
+      "ttl_hours": 24,
+      "type": "company",
+      "yield_days": [
+        "2026-12-16"
+      ],
+      "yields": 1,
+      "zero_streak": 0
+    },
     "fnpp": {
       "articles": 3,
       "created_at": "2026-12-15T09:41:29.692690+00:00",
@@ -1587,12 +1605,12 @@
       ],
       "expires_at": "2026-12-16T03:41:34.160698+00:00",
       "importance": "nice_to_know",
-      "last_result_count": 3,
-      "last_run": "2026-12-15T03:41:34.160698+00:00",
+      "last_result_count": 0,
+      "last_run": "2026-12-15T15:41:35.324947+00:00",
       "new_articles": 6,
       "origin": "auto",
-      "planned_at": "2026-12-15T03:41:31.566462+00:00",
-      "queries_run": 2,
+      "planned_at": "2026-12-15T15:41:31.694833+00:00",
+      "queries_run": 3,
       "query": "한국산업안전보건공단 원자력",
       "score": 3.21,
       "status": "extended",
@@ -1603,54 +1621,7 @@
         "2026-12-15"
       ],
       "yields": 2,
-      "zero_streak": 0
-    },
-    "한국재료연구원": {
-      "articles": 4,
-      "created_at": "2026-12-14T15:41:39.309914+00:00",
-      "domains": [
-        "mhns.co.kr",
-        "sedaily.com",
-        "gndomin.com",
-        "knnews.co.kr"
-      ],
-      "evidence": [
-        {
-          "domain": "mhns.co.kr",
-          "hash": "a3af78631fb762b8",
-          "importance": "nice_to_know",
-          "title": "국립창원대, 한국전기연·재료연과 SMR 플랫폼 등 국책사업 협력 강화"
-        },
-        {
-          "domain": "sedaily.com",
-          "hash": "1ee3b26ba264d898",
-          "importance": "noise",
-          "title": "연구소기업 아크로멧, 시리즈B 200억원 투자 유치"
-        },
-        {
-          "domain": "gndomin.com",
-          "hash": "efb47d62347eb95d",
-          "importance": "nice_to_know",
-          "title": "국립창원대, 한국전기연·재료연과 SMR 등 대형 국책사업 협력 확대"
-        }
-      ],
-      "expires_at": "2026-12-15T15:41:39.309914+00:00",
-      "importance": "nice_to_know",
-      "last_result_count": 0,
-      "last_run": "2026-12-15T00:42:15.154180+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-15T00:42:10.728972+00:00",
-      "queries_run": 2,
-      "query": "한국재료연구원 원자력",
-      "score": 3.43,
-      "status": "tracking",
-      "term": "한국재료연구원",
-      "ttl_hours": 24,
-      "type": "org",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
+      "zero_streak": 1
     }
   },
   "version": 1
