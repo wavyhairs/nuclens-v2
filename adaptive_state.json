@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 4,
+    "count": 5,
     "date": "2026-12-15"
   },
   "retired": {
@@ -451,6 +451,14 @@
       "term": "고준위방폐물관리위원회",
       "type": "org",
       "until": "2026-11-03T06:40:38.904809+00:00"
+    },
+    "공론화위원회가2040년": {
+      "new_articles": 2,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-15T09:41:29.692690+00:00",
+      "term": "공론화위원회가 2040년",
+      "type": "plant",
+      "until": "2026-12-29T09:41:29.692690+00:00"
     },
     "국립방사선방호연구소": {
       "new_articles": 0,
@@ -1430,10 +1438,58 @@
     }
   },
   "spent": {
-    "count": 10,
+    "count": 12,
     "date": "2026-12-15"
   },
   "terms": {
+    "fnpp": {
+      "articles": 3,
+      "created_at": "2026-12-15T09:41:29.692690+00:00",
+      "domains": [
+        "heraldcorp.com",
+        "sedaily.com",
+        "mk.co.kr"
+      ],
+      "evidence": [
+        {
+          "domain": "heraldcorp.com",
+          "hash": "722f2df63ea32449",
+          "importance": "nice_to_know",
+          "title": "한화오션·한전기술, 해양 SMR ‘반디’ 적용 부유식 원전 공동개발 협약"
+        },
+        {
+          "domain": "sedaily.com",
+          "hash": "45890792b21cae57",
+          "importance": "nice_to_know",
+          "title": "한화오션·한전기술, 해양 소형모듈원전(FNPP) 공동개발 협약 체결"
+        },
+        {
+          "domain": "mk.co.kr",
+          "hash": "c45203840459e5fe",
+          "importance": "nice_to_know",
+          "title": "한화오션·한국전력기술, 부유식 원자력 발전선(FNPP) 공동개발 협약"
+        }
+      ],
+      "expires_at": "2026-12-17T09:41:29.692690+00:00",
+      "importance": "nice_to_know",
+      "last_result_count": 30,
+      "last_run": "2026-12-15T09:41:32.456846+00:00",
+      "new_articles": 30,
+      "origin": "auto",
+      "planned_at": "2026-12-15T09:41:29.692690+00:00",
+      "queries_run": 1,
+      "query": "FNPP 원자력",
+      "score": 4.6,
+      "status": "extended",
+      "term": "FNPP",
+      "ttl_hours": 48,
+      "type": "company",
+      "yield_days": [
+        "2026-12-15"
+      ],
+      "yields": 1,
+      "zero_streak": 0
+    },
     "hpr1000": {
       "articles": 1,
       "created_at": "2026-12-14T18:41:40.192681+00:00",
@@ -1466,40 +1522,6 @@
       "yields": 0,
       "zero_streak": 2
     },
-    "공론화위원회가2040년": {
-      "articles": 1,
-      "created_at": "2026-12-14T09:41:10.807528+00:00",
-      "domains": [
-        "sidae.com"
-      ],
-      "evidence": [
-        {
-          "domain": "sidae.com",
-          "hash": "dab9f15f54801fe8",
-          "importance": "must_read",
-          "title": "원전 공론화위, 2040년 원전 비중 39~48% 대 16~25% 권고안 17일 발표"
-        }
-      ],
-      "expires_at": "2026-12-15T09:41:12.044822+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-15T00:42:15.154180+00:00",
-      "new_articles": 2,
-      "origin": "auto",
-      "planned_at": "2026-12-15T00:42:10.728972+00:00",
-      "queries_run": 3,
-      "query": "공론화위원회가 2040년 원전",
-      "score": 3.6,
-      "status": "extended",
-      "term": "공론화위원회가 2040년",
-      "ttl_hours": 24,
-      "type": "plant",
-      "yield_days": [
-        "2026-12-14"
-      ],
-      "yields": 1,
-      "zero_streak": 2
-    },
     "텍사스주가첨단": {
       "articles": 1,
       "created_at": "2026-12-14T18:41:40.192681+00:00",
@@ -1514,23 +1536,25 @@
           "title": "미국 텍사스주, 첨단 원전 건설 및 공급망 지원에 3억 4500만 달러 지원"
         }
       ],
-      "expires_at": "2026-12-15T18:41:40.192681+00:00",
+      "expires_at": "2026-12-16T09:41:32.456846+00:00",
       "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-15T00:42:15.154180+00:00",
-      "new_articles": 0,
+      "last_result_count": 1,
+      "last_run": "2026-12-15T09:41:32.456846+00:00",
+      "new_articles": 1,
       "origin": "auto",
-      "planned_at": "2026-12-15T00:42:10.728972+00:00",
-      "queries_run": 2,
+      "planned_at": "2026-12-15T09:41:29.692690+00:00",
+      "queries_run": 3,
       "query": "텍사스주가 첨단 원전",
       "score": 3.6,
-      "status": "tracking",
+      "status": "extended",
       "term": "텍사스주가 첨단",
       "ttl_hours": 24,
       "type": "plant",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
+      "yield_days": [
+        "2026-12-15"
+      ],
+      "yields": 1,
+      "zero_streak": 0
     },
     "한국산업안전보건공단": {
       "articles": 4,
