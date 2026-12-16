@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 3,
+    "count": 4,
     "date": "2026-12-16"
   },
   "retired": {
@@ -331,14 +331,6 @@
       "term": "SRS",
       "type": "company",
       "until": "2026-12-10T22:41:23.512951+00:00"
-    },
-    "ssn": {
-      "new_articles": 0,
-      "reason": "기간 만료",
-      "retired_at": "2026-11-03T15:42:15.926941+00:00",
-      "term": "SSN",
-      "type": "company",
-      "until": "2026-11-17T15:42:15.926941+00:00"
     },
     "tandf": {
       "new_articles": 0,
@@ -1300,6 +1292,14 @@
       "type": "org",
       "until": "2026-11-07T03:40:54.867909+00:00"
     },
+    "한국산업안전보건공단": {
+      "new_articles": 6,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-16T06:41:30.248605+00:00",
+      "term": "한국산업안전보건공단",
+      "type": "org",
+      "until": "2026-12-30T06:41:30.248605+00:00"
+    },
     "한국자산관리공사": {
       "new_articles": 1,
       "reason": "기간 만료",
@@ -1422,7 +1422,7 @@
     }
   },
   "spent": {
-    "count": 11,
+    "count": 12,
     "date": "2026-12-16"
   },
   "terms": {
@@ -1507,6 +1507,40 @@
         "2026-12-16"
       ],
       "yields": 3,
+      "zero_streak": 0
+    },
+    "ssn": {
+      "articles": 1,
+      "created_at": "2026-12-16T06:41:30.248605+00:00",
+      "domains": [
+        "munhwa.com"
+      ],
+      "evidence": [
+        {
+          "domain": "munhwa.com",
+          "hash": "64a492283929f238",
+          "importance": "must_read",
+          "title": "한미 정상회담 18일 개최…원자력추진잠수함 협력 논의 예정"
+        }
+      ],
+      "expires_at": "2026-12-17T06:41:31.758386+00:00",
+      "importance": "must_read",
+      "last_result_count": 2,
+      "last_run": "2026-12-16T06:41:31.758386+00:00",
+      "new_articles": 2,
+      "origin": "auto",
+      "planned_at": "2026-12-16T06:41:30.248605+00:00",
+      "queries_run": 1,
+      "query": "SSN 원자력",
+      "score": 3.6,
+      "status": "extended",
+      "term": "SSN",
+      "ttl_hours": 24,
+      "type": "company",
+      "yield_days": [
+        "2026-12-16"
+      ],
+      "yields": 1,
       "zero_streak": 0
     },
     "국민건강보험공단": {
@@ -1624,55 +1658,6 @@
         "2026-12-15"
       ],
       "yields": 1,
-      "zero_streak": 2
-    },
-    "한국산업안전보건공단": {
-      "articles": 4,
-      "created_at": "2026-12-14T18:41:40.192681+00:00",
-      "domains": [
-        "heraldcorp.com",
-        "knpnews.com",
-        "todayenergy.kr",
-        "e-platform.net"
-      ],
-      "evidence": [
-        {
-          "domain": "heraldcorp.com",
-          "hash": "1e9f576e139ffdd0",
-          "importance": "nice_to_know",
-          "title": "한수원, 협력사·지역 중소기업 대상 VR 산업재해 예방교육 확대"
-        },
-        {
-          "domain": "knpnews.com",
-          "hash": "5bf264fa952aeb27",
-          "importance": "nice_to_know",
-          "title": "한수원-산업안전보건공단, 안전문화 확산 및 산업재해 예방 업무협약 체결"
-        },
-        {
-          "domain": "todayenergy.kr",
-          "hash": "335d026a4c8d3749",
-          "importance": "noise",
-          "title": "한수원-산업안전보건공단, 안전문화 확산 업무협약 체결"
-        }
-      ],
-      "expires_at": "2026-12-16T03:41:34.160698+00:00",
-      "importance": "nice_to_know",
-      "last_result_count": 0,
-      "last_run": "2026-12-16T00:41:43.804146+00:00",
-      "new_articles": 6,
-      "origin": "auto",
-      "planned_at": "2026-12-16T00:41:41.144540+00:00",
-      "queries_run": 4,
-      "query": "한국산업안전보건공단 원자력",
-      "score": 3.21,
-      "status": "extended",
-      "term": "한국산업안전보건공단",
-      "ttl_hours": 24,
-      "type": "org",
-      "yield_days": [
-        "2026-12-15"
-      ],
-      "yields": 2,
       "zero_streak": 2
     }
   },
