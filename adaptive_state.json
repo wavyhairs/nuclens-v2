@@ -1,7 +1,7 @@
 {
   "minted": {
-    "count": 4,
-    "date": "2026-12-16"
+    "count": 2,
+    "date": "2026-12-17"
   },
   "retired": {
     "acrs": {
@@ -1422,8 +1422,8 @@
     }
   },
   "spent": {
-    "count": 12,
-    "date": "2026-12-16"
+    "count": 3,
+    "date": "2026-12-17"
   },
   "terms": {
     "bandi": {
@@ -1576,12 +1576,12 @@
       ],
       "expires_at": "2026-12-16T18:41:48.735110+00:00",
       "importance": "",
-      "last_result_count": 1,
-      "last_run": "2026-12-15T18:41:48.735110+00:00",
+      "last_result_count": 0,
+      "last_run": "2026-12-16T15:41:28.848225+00:00",
       "new_articles": 1,
       "origin": "auto",
-      "planned_at": "2026-12-15T18:41:44.705442+00:00",
-      "queries_run": 1,
+      "planned_at": "2026-12-16T15:41:25.394630+00:00",
+      "queries_run": 2,
       "query": "국민건강보험공단 원자력",
       "score": 3.46,
       "status": "extended",
@@ -1592,7 +1592,54 @@
         "2026-12-16"
       ],
       "yields": 1,
-      "zero_streak": 0
+      "zero_streak": 1
+    },
+    "국산화와한국표준형": {
+      "articles": 4,
+      "created_at": "2026-12-16T15:41:25.394630+00:00",
+      "domains": [
+        "kaeri.re.kr",
+        "fnnews.com",
+        "sedaily.com",
+        "todayenergy.kr"
+      ],
+      "evidence": [
+        {
+          "domain": "kaeri.re.kr",
+          "hash": "5b8dd20e6cc0092a",
+          "importance": "nice_to_know",
+          "title": "장인순 전 한국원자력연구원장, 2026년 대한민국 과학기술유공자 지정"
+        },
+        {
+          "domain": "fnnews.com",
+          "hash": "754cdb8934b76083",
+          "importance": "noise",
+          "title": "장인순 전 원자력연구원장, 2026년 대한민국 과학기술유공자 지정"
+        },
+        {
+          "domain": "sedaily.com",
+          "hash": "2eacdcc7b9643864",
+          "importance": "noise",
+          "title": "장인순 전 한국원자력연구원장, 2026년 대한민국 과학기술유공자 지정"
+        }
+      ],
+      "expires_at": "2026-12-17T15:41:25.394630+00:00",
+      "importance": "nice_to_know",
+      "last_result_count": 0,
+      "last_run": "2026-12-16T15:41:28.848225+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-16T15:41:25.394630+00:00",
+      "queries_run": 1,
+      "query": "국산화와 한국표준형 원전",
+      "score": 3.42,
+      "status": "tracking",
+      "term": "국산화와 한국표준형",
+      "ttl_hours": 24,
+      "type": "plant",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
     },
     "노형인epr2": {
       "articles": 1,
@@ -1622,6 +1669,52 @@
       "term": "노형인 EPR2",
       "ttl_hours": 24,
       "type": "plant",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
+    },
+    "혁신로드맵": {
+      "articles": 3,
+      "created_at": "2026-12-16T15:41:25.394630+00:00",
+      "domains": [
+        "asiae.co.kr",
+        "yna.co.kr",
+        "mk.co.kr"
+      ],
+      "evidence": [
+        {
+          "domain": "asiae.co.kr",
+          "hash": "d8038f9bc8bda8f4",
+          "importance": "noise",
+          "title": "정부, 국가전략기술 55개 혁신로드맵 공개 및 13.7조 투입"
+        },
+        {
+          "domain": "yna.co.kr",
+          "hash": "feee3c5c04bf8286",
+          "importance": "nice_to_know",
+          "title": "과기정통부, SMR 등 포함한 '국가전략기술 임무중심 혁신로드맵' 발표"
+        },
+        {
+          "domain": "mk.co.kr",
+          "hash": "4ae6fa318e068e93",
+          "importance": "must_read",
+          "title": "과기정통부, 내년 국가전략기술 R&D에 13조7000억원 투입…SMR 상용화 포함"
+        }
+      ],
+      "expires_at": "2026-12-17T15:41:25.394630+00:00",
+      "importance": "must_read",
+      "last_result_count": 0,
+      "last_run": "2026-12-16T15:41:28.848225+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-16T15:41:25.394630+00:00",
+      "queries_run": 1,
+      "query": "혁신로드맵 원자력",
+      "score": 3.12,
+      "status": "tracking",
+      "term": "혁신로드맵",
+      "ttl_hours": 24,
+      "type": "project",
       "yield_days": [],
       "yields": 0,
       "zero_streak": 1
