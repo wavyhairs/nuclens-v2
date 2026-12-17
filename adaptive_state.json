@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 2,
+    "count": 3,
     "date": "2026-12-18"
   },
   "retired": {
@@ -147,6 +147,14 @@
       "term": "FID",
       "type": "company",
       "until": "2026-12-27T18:44:42.441225+00:00"
+    },
+    "fnpp": {
+      "new_articles": 37,
+      "reason": "성과 없음",
+      "retired_at": "2026-12-17T18:41:46.244784+00:00",
+      "term": "FNPP",
+      "type": "company",
+      "until": "2026-12-31T18:41:46.244784+00:00"
     },
     "fser": {
       "new_articles": 0,
@@ -1454,7 +1462,7 @@
     }
   },
   "spent": {
-    "count": 3,
+    "count": 6,
     "date": "2026-12-18"
   },
   "terms": {
@@ -1504,54 +1512,37 @@
       "yields": 0,
       "zero_streak": 1
     },
-    "fnpp": {
-      "articles": 3,
-      "created_at": "2026-12-15T09:41:29.692690+00:00",
+    "반영주목": {
+      "articles": 1,
+      "created_at": "2026-12-17T18:41:42.812173+00:00",
       "domains": [
-        "heraldcorp.com",
-        "sedaily.com",
-        "mk.co.kr"
+        "kmib.co.kr"
       ],
       "evidence": [
         {
-          "domain": "heraldcorp.com",
-          "hash": "722f2df63ea32449",
-          "importance": "nice_to_know",
-          "title": "한화오션·한전기술, 해양 SMR ‘반디’ 적용 부유식 원전 공동개발 협약"
-        },
-        {
-          "domain": "sedaily.com",
-          "hash": "45890792b21cae57",
-          "importance": "nice_to_know",
-          "title": "한화오션·한전기술, 해양 소형모듈원전(FNPP) 공동개발 협약 체결"
-        },
-        {
-          "domain": "mk.co.kr",
-          "hash": "c45203840459e5fe",
-          "importance": "nice_to_know",
-          "title": "한화오션·한국전력기술, 부유식 원자력 발전선(FNPP) 공동개발 협약"
+          "domain": "kmib.co.kr",
+          "hash": "9f7d51295ac3be0e",
+          "importance": "must_read",
+          "title": "원전 공론화위, 2040년 원전 비중 30~50% 권고…12차 전기본 반영 주목"
         }
       ],
-      "expires_at": "2026-12-17T09:41:29.692690+00:00",
-      "importance": "nice_to_know",
+      "expires_at": "2026-12-18T18:41:42.812173+00:00",
+      "importance": "must_read",
       "last_result_count": 0,
-      "last_run": "2026-12-17T00:41:52.180539+00:00",
-      "new_articles": 37,
+      "last_run": "2026-12-17T18:41:46.244716+00:00",
+      "new_articles": 0,
       "origin": "auto",
-      "planned_at": "2026-12-17T00:41:49.644773+00:00",
-      "queries_run": 5,
-      "query": "FNPP 원자력",
-      "score": 4.6,
-      "status": "promote_candidate",
-      "term": "FNPP",
-      "ttl_hours": 48,
-      "type": "company",
-      "yield_days": [
-        "2026-12-15",
-        "2026-12-16"
-      ],
-      "yields": 3,
-      "zero_streak": 2
+      "planned_at": "2026-12-17T18:41:42.812173+00:00",
+      "queries_run": 1,
+      "query": "반영 주목 원전",
+      "score": 3.6,
+      "status": "tracking",
+      "term": "반영 주목",
+      "ttl_hours": 24,
+      "type": "plant",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
     },
     "영흥화력5": {
       "articles": 3,
@@ -1697,12 +1688,12 @@
       ],
       "expires_at": "2026-12-17T21:41:55.203781+00:00",
       "importance": "must_read",
-      "last_result_count": 1,
-      "last_run": "2026-12-16T21:41:55.203781+00:00",
+      "last_result_count": 0,
+      "last_run": "2026-12-17T18:41:46.244716+00:00",
       "new_articles": 1,
       "origin": "auto",
-      "planned_at": "2026-12-16T21:41:51.164987+00:00",
-      "queries_run": 2,
+      "planned_at": "2026-12-17T18:41:42.812173+00:00",
+      "queries_run": 3,
       "query": "혁신로드맵 원자력",
       "score": 3.12,
       "status": "extended",
@@ -1713,7 +1704,7 @@
         "2026-12-17"
       ],
       "yields": 1,
-      "zero_streak": 0
+      "zero_streak": 1
     }
   },
   "version": 1
