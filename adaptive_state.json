@@ -340,6 +340,14 @@
       "type": "company",
       "until": "2026-12-10T22:41:23.512951+00:00"
     },
+    "ssn": {
+      "new_articles": 2,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-17T09:41:21.351046+00:00",
+      "term": "SSN",
+      "type": "company",
+      "until": "2026-12-31T09:41:21.351046+00:00"
+    },
     "tandf": {
       "new_articles": 0,
       "reason": "기간 만료",
@@ -1490,40 +1498,6 @@
       ],
       "yields": 3,
       "zero_streak": 2
-    },
-    "ssn": {
-      "articles": 1,
-      "created_at": "2026-12-16T06:41:30.248605+00:00",
-      "domains": [
-        "munhwa.com"
-      ],
-      "evidence": [
-        {
-          "domain": "munhwa.com",
-          "hash": "64a492283929f238",
-          "importance": "must_read",
-          "title": "한미 정상회담 18일 개최…원자력추진잠수함 협력 논의 예정"
-        }
-      ],
-      "expires_at": "2026-12-17T06:41:31.758386+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-16T21:41:55.203781+00:00",
-      "new_articles": 2,
-      "origin": "auto",
-      "planned_at": "2026-12-16T21:41:51.164987+00:00",
-      "queries_run": 2,
-      "query": "SSN 원자력",
-      "score": 3.6,
-      "status": "extended",
-      "term": "SSN",
-      "ttl_hours": 24,
-      "type": "company",
-      "yield_days": [
-        "2026-12-16"
-      ],
-      "yields": 1,
-      "zero_streak": 1
     },
     "국산화와한국표준형": {
       "articles": 4,
