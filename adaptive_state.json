@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 3,
+    "count": 5,
     "date": "2026-12-18"
   },
   "retired": {
@@ -1462,7 +1462,7 @@
     }
   },
   "spent": {
-    "count": 6,
+    "count": 9,
     "date": "2026-12-18"
   },
   "terms": {
@@ -1508,6 +1508,91 @@
       "term": "CEPS",
       "ttl_hours": 48,
       "type": "company",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
+    },
+    "radiant": {
+      "articles": 2,
+      "created_at": "2026-12-17T21:41:32.887594+00:00",
+      "domains": [
+        "powermag.com",
+        "ans.org"
+      ],
+      "evidence": [
+        {
+          "domain": "powermag.com",
+          "hash": "b2c90167f27a8d17",
+          "importance": "must_read",
+          "title": "Radiant, 아이다호 국립연구소 DOME에서 마이크로원자로 'Kaleidos' 임계 도달"
+        },
+        {
+          "domain": "ans.org",
+          "hash": "3a2508d5b4acd7de",
+          "importance": "must_read",
+          "title": "미국 Radiant, INL DOME 시설서 Kaleidos 마이크로원자로 임계 도달"
+        }
+      ],
+      "expires_at": "2026-12-18T21:41:32.887594+00:00",
+      "importance": "must_read",
+      "last_result_count": 0,
+      "last_run": "2026-12-17T21:41:36.672803+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-17T21:41:32.887594+00:00",
+      "queries_run": 1,
+      "query": "Radiant 원자력",
+      "score": 4.1,
+      "status": "tracking",
+      "term": "Radiant",
+      "ttl_hours": 24,
+      "type": "company",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
+    },
+    "건설기술연구원": {
+      "articles": 3,
+      "created_at": "2026-12-17T21:41:32.887594+00:00",
+      "domains": [
+        "polinews.co.kr",
+        "smarttimes.co.kr",
+        "electimes.com"
+      ],
+      "evidence": [
+        {
+          "domain": "polinews.co.kr",
+          "hash": "537caaf78ef278a7",
+          "importance": "nice_to_know",
+          "title": "현대차그룹, SMR 및 원전 사업 책임자 부사장 승진 인사 단행"
+        },
+        {
+          "domain": "smarttimes.co.kr",
+          "hash": "253d609c542776a3",
+          "importance": "nice_to_know",
+          "title": "현대차그룹 임원인사, 김재영 부사장 SMR·데이터센터 사업 총괄"
+        },
+        {
+          "domain": "electimes.com",
+          "hash": "d7dc06a1da00d1fd",
+          "importance": "nice_to_know",
+          "title": "현대차그룹, 임원인사 단행…SMR·AI 데이터센터 기술 개발 강화"
+        }
+      ],
+      "expires_at": "2026-12-18T21:41:32.887594+00:00",
+      "importance": "nice_to_know",
+      "last_result_count": 0,
+      "last_run": "2026-12-17T21:41:36.672803+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-17T21:41:32.887594+00:00",
+      "queries_run": 1,
+      "query": "건설기술연구원 원자력",
+      "score": 3.7,
+      "status": "tracking",
+      "term": "건설기술연구원",
+      "ttl_hours": 24,
+      "type": "org",
       "yield_days": [],
       "yields": 0,
       "zero_streak": 1
@@ -1604,14 +1689,14 @@
           "title": "원전 공론화위, 2040년 전력수요 750TWh 이상 시 원전 비중 30~50% 권고"
         }
       ],
-      "expires_at": "2026-12-18T06:41:30.056245+00:00",
+      "expires_at": "2026-12-18T21:41:36.672803+00:00",
       "importance": "must_read",
-      "last_result_count": 17,
-      "last_run": "2026-12-17T06:41:30.056245+00:00",
-      "new_articles": 17,
+      "last_result_count": 3,
+      "last_run": "2026-12-17T21:41:36.672803+00:00",
+      "new_articles": 20,
       "origin": "auto",
-      "planned_at": "2026-12-17T06:41:28.697563+00:00",
-      "queries_run": 1,
+      "planned_at": "2026-12-17T21:41:32.887594+00:00",
+      "queries_run": 2,
       "query": "이상 시 원전",
       "score": 3.6,
       "status": "extended",
@@ -1619,9 +1704,10 @@
       "ttl_hours": 24,
       "type": "plant",
       "yield_days": [
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ],
-      "yields": 1,
+      "yields": 2,
       "zero_streak": 0
     },
     "이상일": {
