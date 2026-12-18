@@ -1,133 +1,4 @@
 {
-  "e4c1cafc1818b302": {
-    "features": {
-      "event_type": "market_signal",
-      "korea_relevance": 0,
-      "market_materiality": 2,
-      "policy_materiality": 0,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 0
-    },
-    "importance": "noise",
-    "section": "international",
-    "scope": "overseas",
-    "category": "시장",
-    "topics": [
-      "datacenter_ai"
-    ],
-    "countries": [
-      "US"
-    ],
-    "article_type": "news",
-    "title_kr": "뉴욕증시, 엔비디아 등 AI 반도체주 급락으로 동반 하락",
-    "summary": "엔비디아의 분기보고서 제출 지연 우려와 AI 인프라 투자 수익성 의구심이 확산하며 뉴욕증시 기술주가 일제히 급락했다.",
-    "detail": "",
-    "implication": "",
-    "why_important": "",
-    "why_short": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#AI반도체",
-      "#뉴욕증시",
-      "#데이터센터"
-    ],
-    "related_reports": [],
-    "event_date": null,
-    "event_date_type": "unknown",
-    "event_date_precision": "unknown",
-    "event_date_source": "unknown",
-    "topic_verdict": "off_topic",
-    "curation_status": "reviewed",
-    "curation_source": "gemini",
-    "cached_at": "2026-12-04T21:46:31.208711+00:00",
-    "title": "엔비디아·브로드컴·AMD 동반 급락…뉴욕증시 AI 반도체 매도세 확산",
-    "link": "https://www.jemin.com/news/articleView.html?idxno=850056",
-    "feed": "정책",
-    "domain": "jemin.com",
-    "matched": "데이터센터 전력",
-    "verified_evidence": {
-      "version": 2,
-      "article_hash": "e4c1cafc1818b302",
-      "source_components": {
-        "article_hash": "e4c1cafc1818b302",
-        "title": "7864abfa7330b44dfb99e2006f49eb95aec48e3fe254da848be5ac6444418cca",
-        "source_excerpt": "5d77c05daa1bded1b04ccf3f4c29b9a0b094bb96ab6d0f34207af4cd754f9d12",
-        "published_at": "d6b83fc655b9320332d2a8a98292d79373f81a122e37926f09c902c095da7414"
-      },
-      "source_fingerprint": "79cf2028fc533c17b9b7f45b72f9c55816436506f82fecc285eb28ce73f08cce",
-      "entities": [],
-      "countries": [
-        "US"
-      ],
-      "topics": [],
-      "stages": [
-        "cancellation",
-        "review"
-      ],
-      "claims": [
-        "4일",
-        "0.77%",
-        "1.47%",
-        "2.37%",
-        "8.17%",
-        "8.90%",
-        "8.65%",
-        "9.44%",
-        "6.11%",
-        "5.53%",
-        "5.07%",
-        "12.23%",
-        "11.76%",
-        "10.03%",
-        "9.51%",
-        "11월",
-        "6000명",
-        "0.2%"
-      ],
-      "quantities": {
-        "%": [
-          "0.2",
-          "0.77",
-          "1.47",
-          "10.03",
-          "11.76",
-          "12.23",
-          "2.37",
-          "5.07",
-          "5.53",
-          "6.11",
-          "8.17",
-          "8.65",
-          "8.9",
-          "9.44",
-          "9.51"
-        ],
-        "명": [
-          "6000"
-        ],
-        "월": [
-          "11"
-        ],
-        "일": [
-          "4"
-        ]
-      },
-      "quantity_rules": 3,
-      "manifest_fingerprint": "5a9ea3b00c8f7efacc60bc730af5c366b21620956c205edaa6948939fadcd7ff"
-    },
-    "verified_source_components": {
-      "article_hash": "e4c1cafc1818b302",
-      "title": "7864abfa7330b44dfb99e2006f49eb95aec48e3fe254da848be5ac6444418cca",
-      "source_excerpt": "5d77c05daa1bded1b04ccf3f4c29b9a0b094bb96ab6d0f34207af4cd754f9d12",
-      "published_at": "d6b83fc655b9320332d2a8a98292d79373f81a122e37926f09c902c095da7414"
-    },
-    "hash": "e4c1cafc1818b302",
-    "published_at": "2026-12-04T21:42:00+00:00"
-  },
   "566e1150241cc6de": {
     "features": {
       "event_type": "policy_decision",
@@ -568673,5 +568544,989 @@
     },
     "hash": "353cf0c54c5fd46c",
     "published_at": "2026-12-18T21:38:12+00:00"
+  },
+  "36cd5eb2a5912656": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 3,
+      "market_materiality": 2,
+      "policy_materiality": 3,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "nice_to_know",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [
+      "newbuild",
+      "power_market"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "policy",
+    "title_kr": "원전 공론화위, 2040년 원전 비중 30~50% 권고…신규 원전 건설 가능성 시사",
+    "summary": "원전 공론화위원회가 2040년 전력수요 750TWh 이상 시 원전 비중 30~50%를 권고하며 신규 원전 건설 필요성을 시사했다.",
+    "detail": "위원회는 2040년 전력수요가 750TWh 이상일 경우 원전 비중을 30~50%로 설정할 것을 권고했다. 시민참여단은 2040년 전력수요가 750TWh를 넘을 것으로 전망했으며, 원전 비중 30% 이상을 선택한 비율이 79.3%에 달했다. 정부는 이번 권고안과 석탄 폐지 로드맵 등을 종합해 2027년 1월 제12차 전력수급기본계획 정부안을 확정할 예정이다.",
+    "implication": "권고안에 따른 원전 비중 40~50% 설정 시 신규 원전 5~13기 건설이 필요할 것으로 분석되어 향후 12차 전기본의 신규 원전 물량 확정 여부가 핵심이다.",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#12차전기본",
+      "#신규원전",
+      "#공론화"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-18T21:54:36.045354+00:00",
+    "title": "[해설] 원전 공론화 결과 향방 ‘주목’",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEY2Q3SzFpREhEWjZtc1N0ZTg0V0FobnJPZzZZWGF5a0dNSFhVNkZjNGhYdUY1WnhwZnlMTHMyaVhfS0JoUTAxQXF1eGFwdkRqRE1TWkNVWG5Yc0h1enYxNW5uazRSQ0NsLWV1RQ?oc=5",
+    "feed": "정책",
+    "domain": "todayenergy.kr",
+    "matched": "국내 원자력 보도",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "36cd5eb2a5912656",
+      "source_components": {
+        "article_hash": "36cd5eb2a5912656",
+        "title": "d9fc085d13091006e37acc558ab8dc790b57378ab2afb84a1752cf091512b899",
+        "source_excerpt": "24c28348637f1c0525c9fc0367b1dd45e9c4dada7c09daa6fbe2c0546cb97457",
+        "published_at": "e07c280bb22c7341b7453ec85b8120cbdb5e8a25594feff4ad3c6d31863c0804"
+      },
+      "source_fingerprint": "ca98b5006d0e48ae711c5b468b3e129be058b28e23d197c6a93ea927d460686b",
+      "entities": [
+        "basic-plan"
+      ],
+      "countries": [],
+      "topics": [
+        "fuel_supply",
+        "grid",
+        "reactor_operation",
+        "reactor_project",
+        "safety",
+        "waste"
+      ],
+      "stages": [
+        "approval",
+        "cancellation",
+        "incident",
+        "review"
+      ],
+      "claims": [
+        "17일",
+        "2039년",
+        "2040년",
+        "2041년",
+        "2027년",
+        "1월",
+        "2월",
+        "77.4%",
+        "64.3%",
+        "53.9%",
+        "44.5%",
+        "37.3%",
+        "16.3%",
+        "13.8%",
+        "48.3%",
+        "750twh",
+        "30%",
+        "50%",
+        "81.5%",
+        "260명",
+        "850twh",
+        "47.3%",
+        "151명",
+        "34.2%",
+        "109명",
+        "18.5%",
+        "59명",
+        "79.3%",
+        "40%",
+        "32.3%",
+        "103명",
+        "31.0%",
+        "99명",
+        "63.3%",
+        "202명",
+        "85.4%",
+        "222명",
+        "66.5%",
+        "173명",
+        "2개",
+        "253명",
+        "52.6%",
+        "41.1%",
+        "66명",
+        "20.7%",
+        "40.9%",
+        "31.8%",
+        "0기",
+        "5기",
+        "13기",
+        "2024년",
+        "52.5%",
+        "31명",
+        "47.5%",
+        "28명",
+        "50.5%",
+        "29.5%",
+        "20.1%",
+        "63.1%",
+        "53.5%",
+        "42.9%",
+        "37.9%",
+        "54.3%",
+        "53.2%",
+        "56.3%",
+        "45.3%",
+        "88.4%",
+        "282명",
+        "57.4%",
+        "40.4%",
+        "42.2%",
+        "40.1%"
+      ],
+      "quantities": {
+        "%": [
+          "13.8",
+          "16.3",
+          "18.5",
+          "20.1",
+          "20.7",
+          "29.5",
+          "30",
+          "31",
+          "31.8",
+          "32.3",
+          "34.2",
+          "37.3",
+          "37.9",
+          "40",
+          "40.1",
+          "40.4",
+          "40.9",
+          "41.1",
+          "42.2",
+          "42.9",
+          "44.5",
+          "45.3",
+          "47.3",
+          "47.5",
+          "48.3",
+          "50",
+          "50.5",
+          "52.5",
+          "52.6",
+          "53.2",
+          "53.5",
+          "53.9",
+          "54.3",
+          "56.3",
+          "57.4",
+          "63.1",
+          "63.3",
+          "64.3",
+          "66.5",
+          "77.4"
+        ],
+        "mwh": [
+          "750000000",
+          "850000000"
+        ],
+        "개": [
+          "2"
+        ],
+        "기": [
+          "0",
+          "13",
+          "5"
+        ],
+        "년": [
+          "2024",
+          "2027",
+          "2039",
+          "2040",
+          "2041"
+        ],
+        "명": [
+          "103",
+          "109",
+          "151",
+          "173",
+          "202",
+          "222",
+          "253",
+          "260",
+          "28",
+          "282",
+          "31",
+          "59",
+          "66",
+          "99"
+        ],
+        "월": [
+          "1",
+          "2"
+        ],
+        "일": [
+          "17"
+        ]
+      },
+      "quantity_rules": 3,
+      "manifest_fingerprint": "a37dc3a38414025450f63ea8170fdae08aecc91b9f4ebbd88ee8c33480c90541"
+    },
+    "verified_source_components": {
+      "article_hash": "36cd5eb2a5912656",
+      "title": "d9fc085d13091006e37acc558ab8dc790b57378ab2afb84a1752cf091512b899",
+      "source_excerpt": "24c28348637f1c0525c9fc0367b1dd45e9c4dada7c09daa6fbe2c0546cb97457",
+      "published_at": "e07c280bb22c7341b7453ec85b8120cbdb5e8a25594feff4ad3c6d31863c0804"
+    },
+    "hash": "36cd5eb2a5912656",
+    "published_at": "2026-12-18T02:45:31+00:00"
+  },
+  "3936b86bdc1d4c6f": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 1,
+      "market_materiality": 0,
+      "policy_materiality": 1,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "international",
+    "scope": "overseas",
+    "category": "정책",
+    "topics": [],
+    "countries": [
+      "JP"
+    ],
+    "article_type": "news",
+    "title_kr": "일본, 안보 3문서 개정…비핵 3원칙 유지 속 핵추진 잠수함 도입 검토",
+    "summary": "일본 내각이 안보 3문서를 개정하며 비핵 3원칙을 견지하되 핵추진 잠수함 도입 검토를 명시했다.",
+    "detail": "일본 정부는 18일 국무회의에서 안보 3문서를 확정했다. 비핵 3원칙은 정책상 방침으로 유지하나 기존의 '앞으로도 계속 지키겠다'는 문구는 삭제했다. 또한 2027 회계연도까지 핵추진 잠수함 도입 여부를 결론짓기로 했으며, 방위비를 향후 5년간 66조 3천억 엔으로 대폭 증액했다.",
+    "implication": "",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#일본안보",
+      "#핵추진잠수함"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "off_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-18T21:54:36.045354+00:00",
+    "title": "日 '비핵 3원칙 유지' 안보 3문서 개정…핵추진 잠수함 검토·방위비 GD...",
+    "link": "https://www.jemin.com/news/articleView.html?idxno=852997",
+    "feed": "정책",
+    "domain": "jemin.com",
+    "matched": "원자력 정책",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "3936b86bdc1d4c6f",
+      "source_components": {
+        "article_hash": "3936b86bdc1d4c6f",
+        "title": "72500ec9279df0da48ecf9df8f08824f080638a0b80b3a14cdd271c73ac1ebe5",
+        "source_excerpt": "107ecc36fe1f8300e51c78698ed337037c65efe3b27038747a3db99afbf26b7b",
+        "published_at": "2172bfde7461275f7f683550e55ff389f05bf813e9a4318c7bd2fdc46756dd55"
+      },
+      "source_fingerprint": "d66ec65f4bea1ce9c82874d7bcfe1f0ad0c294479b652cc196b1832aecbf35dc",
+      "entities": [],
+      "countries": [
+        "CN",
+        "JP",
+        "RU",
+        "US"
+      ],
+      "topics": [
+        "safety"
+      ],
+      "stages": [
+        "approval",
+        "cancellation",
+        "incident"
+      ],
+      "claims": [
+        "18일",
+        "2022년",
+        "4년",
+        "1년",
+        "2010년",
+        "2027년",
+        "4월",
+        "3월",
+        "2036년",
+        "553조원",
+        "5년",
+        "3%"
+      ],
+      "quantities": {
+        "%": [
+          "3"
+        ],
+        "년": [
+          "1",
+          "2010",
+          "2022",
+          "2027",
+          "2036",
+          "4",
+          "5"
+        ],
+        "월": [
+          "3",
+          "4"
+        ],
+        "일": [
+          "18"
+        ],
+        "조원": [
+          "553"
+        ]
+      },
+      "quantity_rules": 3,
+      "manifest_fingerprint": "0db571b30c185b95b7fedf54eb53dc09362f99ecea5a4e76f2ce6601ba4ce88a"
+    },
+    "verified_source_components": {
+      "article_hash": "3936b86bdc1d4c6f",
+      "title": "72500ec9279df0da48ecf9df8f08824f080638a0b80b3a14cdd271c73ac1ebe5",
+      "source_excerpt": "107ecc36fe1f8300e51c78698ed337037c65efe3b27038747a3db99afbf26b7b",
+      "published_at": "2172bfde7461275f7f683550e55ff389f05bf813e9a4318c7bd2fdc46756dd55"
+    },
+    "hash": "3936b86bdc1d4c6f",
+    "published_at": "2026-12-18T16:22:00+00:00"
+  },
+  "40446740b8cb4773": {
+    "features": {
+      "event_type": "other",
+      "korea_relevance": 3,
+      "market_materiality": 1,
+      "policy_materiality": 3,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "nice_to_know",
+    "section": "khnp",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [
+      "fuel_cycle"
+    ],
+    "countries": [
+      "KR",
+      "US"
+    ],
+    "article_type": "news",
+    "title_kr": "한미 정상회담 개최…핵추진 잠수함 및 핵연료주기 협력 진전 주목",
+    "summary": "이재명 대통령과 트럼프 미국 대통령이 마러라고에서 정상회담을 갖고 핵추진 잠수함 및 핵연료주기 협력을 논의한다.",
+    "detail": "이재명 대통령은 18일(현지시간) 미국 플로리다주 마러라고 리조트에서 트럼프 대통령과 네 번째 한미 정상회담을 진행한다. 정부는 이번 회담을 통해 6월 이후 답보 상태인 핵추진 잠수함 건조와 우라늄 농축 및 사용후핵연료 재처리 권한 확대를 위한 안보 협의를 진전시킬 계획이다.",
+    "implication": "",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#한미정상회담",
+      "#핵연료주기",
+      "#핵추진잠수함"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-18T21:54:36.045354+00:00",
+    "title": "한미, ‘핵잠-마스가’ 구체화 주목… “트럼프 확실한 답변이 관건”",
+    "link": "https://www.donga.com/news/Politics/article/all/20261218/135228866/2",
+    "feed": "정책",
+    "domain": "donga.com",
+    "matched": "사용후핵연료",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "40446740b8cb4773",
+      "source_components": {
+        "article_hash": "40446740b8cb4773",
+        "title": "d84a0e8315ef25560f12a7acc0541ca384b4d76894ae2bf943374d5e5bbcd689",
+        "source_excerpt": "565a6a6527056960e82396d49977764c506cc71f11edd758f4a6cb7999293358",
+        "published_at": "8d257f23508c76463c5df99affd98d82a89fb485463b555d56f3969c7bba09bc"
+      },
+      "source_fingerprint": "9fc4bf3dc3f9c285322c82713d17e8b452da4071ac0ec9c32477589a5ea5d2b7",
+      "entities": [],
+      "countries": [
+        "US"
+      ],
+      "topics": [
+        "fuel_supply",
+        "waste"
+      ],
+      "stages": [
+        "approval"
+      ],
+      "claims": [
+        "6월",
+        "18일",
+        "9월",
+        "3개월"
+      ],
+      "quantities": {
+        "개": [
+          "3"
+        ],
+        "년": [
+          "2026"
+        ],
+        "월": [
+          "12",
+          "6",
+          "9"
+        ],
+        "일": [
+          "18"
+        ]
+      },
+      "quantity_rules": 3,
+      "manifest_fingerprint": "5b8af85ec030d524448258bfbe3c14d5566da436f224c070cbbcbd7faa0ef045"
+    },
+    "verified_source_components": {
+      "article_hash": "40446740b8cb4773",
+      "title": "d84a0e8315ef25560f12a7acc0541ca384b4d76894ae2bf943374d5e5bbcd689",
+      "source_excerpt": "565a6a6527056960e82396d49977764c506cc71f11edd758f4a6cb7999293358",
+      "published_at": "8d257f23508c76463c5df99affd98d82a89fb485463b555d56f3969c7bba09bc"
+    },
+    "hash": "40446740b8cb4773",
+    "published_at": "2026-12-18T16:44:00+00:00"
+  },
+  "72dc8ce9e0e14ad0": {
+    "features": {
+      "event_type": "corporate_move",
+      "korea_relevance": 2,
+      "market_materiality": 2,
+      "policy_materiality": 1,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "international",
+    "scope": "overseas",
+    "category": "시장",
+    "topics": [
+      "newbuild"
+    ],
+    "countries": [
+      "US",
+      "KR"
+    ],
+    "article_type": "news",
+    "title_kr": "백악관, 한미 정상회담 앞두고 3500억 달러 대미 투자 성과 강조",
+    "summary": "백악관은 한미 정상회담을 앞두고 원전 및 LNG 인프라 등 한국의 3500억 달러 대미 투자 성과를 부각했다.",
+    "detail": "백악관은 트럼프 대통령의 '미국 우선주의' 정책 성과로 한국의 대규모 대미 투자를 언급했다. 특히 1200억 달러 규모의 원자력발전소 건설과 500억 달러 규모의 알래스카 LNG 파이프라인 사업 등을 통해 양국 협력의 중요성을 재확인했다.",
+    "implication": "",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#대미투자",
+      "#원전수출"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-18T21:54:36.045354+00:00",
+    "title": "백악관, 회담 직전 투자 유치 성과 부각… “李대통령 만나 계속 성과 ...",
+    "link": "https://www.chosun.com/international/us/2026/12/19/YE7I2UUNUVBXBJA65HFZOJZIIY",
+    "feed": "정책",
+    "domain": "chosun.com",
+    "matched": "원자력 정책",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "72dc8ce9e0e14ad0",
+      "source_components": {
+        "article_hash": "72dc8ce9e0e14ad0",
+        "title": "b3ef567d23a77c6e267ade39863f66a6a1dd4659a608e6497f217756ccddf5b3",
+        "source_excerpt": "7bc06ecd247104082d828016c3f70677cd1ea1da10f1d72e08cc0303f31291bd",
+        "published_at": "0a565df1ad7a135042f8ede5efc099bcbde88d1fded1bbc166295c57c2c36fa4"
+      },
+      "source_fingerprint": "960aa300018aa44559d9034183e66835b3598931cd719e4ae69e69dc2b1d4e88",
+      "entities": [],
+      "countries": [
+        "KR",
+        "US"
+      ],
+      "topics": [
+        "reactor_project"
+      ],
+      "stages": [],
+      "claims": [
+        "8개",
+        "1200억달러",
+        "500억달러",
+        "3500억달러"
+      ],
+      "quantities": {
+        "개": [
+          "8"
+        ],
+        "달러": [
+          "120000000000",
+          "350000000000",
+          "50000000000"
+        ]
+      },
+      "quantity_rules": 3,
+      "manifest_fingerprint": "df9c9d185f3b1d26cfd862817f82c71e7dadccea4da0795bb9b815eb136cdf43"
+    },
+    "verified_source_components": {
+      "article_hash": "72dc8ce9e0e14ad0",
+      "title": "b3ef567d23a77c6e267ade39863f66a6a1dd4659a608e6497f217756ccddf5b3",
+      "source_excerpt": "7bc06ecd247104082d828016c3f70677cd1ea1da10f1d72e08cc0303f31291bd",
+      "published_at": "0a565df1ad7a135042f8ede5efc099bcbde88d1fded1bbc166295c57c2c36fa4"
+    },
+    "hash": "72dc8ce9e0e14ad0",
+    "published_at": "2026-12-18T20:00:00+00:00"
+  },
+  "bbbe5cbd0ca56444": {
+    "features": {
+      "event_type": "corporate_move",
+      "korea_relevance": 2,
+      "market_materiality": 2,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "international",
+    "scope": "overseas",
+    "category": "시장",
+    "topics": [
+      "datacenter_ai"
+    ],
+    "countries": [
+      "US"
+    ],
+    "article_type": "news",
+    "title_kr": "삼성전자·TSMC, 미국 텍사스 2나노 반도체 공장 투자 확대",
+    "summary": "삼성전자와 TSMC가 미국 텍사스에 2나노 공정 반도체 생산시설을 대규모로 확충하며 수주 경쟁에 나선다.",
+    "detail": "삼성전자는 텍사스 투자 규모를 최대 1330억 달러로 확대하고 2나노 이하 공정 시설 3곳을 추가 건설한다. TSMC 또한 226억 달러를 투자해 2나노 공장을 짓기로 했다. 이는 AI 데이터센터 전력 효율을 높이기 위한 빅테크의 수요에 대응하기 위한 전략이다.",
+    "implication": "",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#반도체투자",
+      "#AI데이터센터"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-18T21:54:36.045354+00:00",
+    "title": "텍사스서 이웃 되는 삼성·TSMC…왜 2나노일까",
+    "link": "https://www.dailian.co.kr/news/view/1729274?sc=Naver",
+    "feed": "정책",
+    "domain": "dailian.co.kr",
+    "matched": "송전망 건설",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "bbbe5cbd0ca56444",
+      "source_components": {
+        "article_hash": "bbbe5cbd0ca56444",
+        "title": "df211e2761883cdcd7c0c366cb928fd77f4b1be9412d17e172d13aa8a2e3b23e",
+        "source_excerpt": "3dfc0c86c8632f1632f0adf9059f599694b94c43e0ffd63739de3b7484bcb3c5",
+        "published_at": "924538ce6710fdd452c824c161e054946e5118c19837871f72736109e94d44f2"
+      },
+      "source_fingerprint": "59fc322ba0e779a0337dada5b15a59ed6c616efa2487eb119433f6443f24ee10",
+      "entities": [
+        "iea"
+      ],
+      "countries": [
+        "US"
+      ],
+      "topics": [
+        "grid",
+        "reactor_operation",
+        "reactor_project"
+      ],
+      "stages": [
+        "application",
+        "completion",
+        "contract"
+      ],
+      "claims": [
+        "750억달러",
+        "19일",
+        "16일",
+        "370억달러",
+        "1330억달러",
+        "181조원",
+        "226억달러",
+        "5000억원",
+        "2030년",
+        "426twh",
+        "5년",
+        "15%",
+        "30%",
+        "2022년",
+        "2028년",
+        "3년",
+        "3%",
+        "8%",
+        "33%",
+        "10월",
+        "74%",
+        "5.4%",
+        "100개",
+        "165억달러"
+      ],
+      "quantities": {
+        "%": [
+          "15",
+          "3",
+          "30",
+          "33",
+          "5.4",
+          "74",
+          "8"
+        ],
+        "mwh": [
+          "224000000",
+          "426000000"
+        ],
+        "개": [
+          "100",
+          "60",
+          "90"
+        ],
+        "년": [
+          "2022",
+          "2028",
+          "2030",
+          "2031",
+          "3",
+          "5"
+        ],
+        "달러": [
+          "133000000000",
+          "16500000000",
+          "22600000000",
+          "37000000000",
+          "75000000000"
+        ],
+        "억원": [
+          "5000"
+        ],
+        "월": [
+          "10"
+        ],
+        "일": [
+          "16",
+          "19"
+        ],
+        "조원": [
+          "181"
+        ]
+      },
+      "quantity_rules": 3,
+      "manifest_fingerprint": "afa43228c0c09784d22696e6fa812b2c3f0aacdaf42d2041d6bd990c0c642b50"
+    },
+    "verified_source_components": {
+      "article_hash": "bbbe5cbd0ca56444",
+      "title": "df211e2761883cdcd7c0c366cb928fd77f4b1be9412d17e172d13aa8a2e3b23e",
+      "source_excerpt": "3dfc0c86c8632f1632f0adf9059f599694b94c43e0ffd63739de3b7484bcb3c5",
+      "published_at": "924538ce6710fdd452c824c161e054946e5118c19837871f72736109e94d44f2"
+    },
+    "hash": "bbbe5cbd0ca56444",
+    "published_at": "2026-12-18T21:00:00+00:00"
+  },
+  "7efa89990f52cc25": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 3,
+      "market_materiality": 2,
+      "policy_materiality": 2,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "nice_to_know",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "시장",
+    "topics": [
+      "finance"
+    ],
+    "countries": [
+      "US",
+      "KR"
+    ],
+    "article_type": "policy",
+    "title_kr": "정부, 미국 엔시날 가스복합발전소에 76억 달러 추가 투자 의결",
+    "summary": "정부가 미국 엔시날 가스복합발전소 사업에 76억 달러를 추가 투자하기로 의결했으나 국산 기자재 참여는 불투명하다.",
+    "detail": "한미전략투자 운영위원회는 엔시날 사업 2차 투자금 76억 달러 집행을 의결했다. 총사업비 223억 달러 중 한국이 100억 달러를 부담하게 된다. 핵심 설비인 가스터빈의 국산 제품 공급 여부는 아직 결정되지 않았으며, 정부는 내년 1분기 공급계약을 체결할 예정이다.",
+    "implication": "대규모 투자금 집행에도 불구하고 핵심 기자재인 가스터빈의 국산화율 확보 여부가 사업의 상업적 실익을 결정할 핵심 변수다.",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#대미투자",
+      "#가스터빈",
+      "#엔시날"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-18T21:54:36.045354+00:00",
+    "title": "10조 더 보내는데…대미투자 1호 국산 터빈 참여는 '빈칸'",
+    "link": "https://news.mtn.co.kr/article/2026121810111897244",
+    "feed": "정책",
+    "domain": "mtn.co.kr",
+    "matched": "데이터센터 전력",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "7efa89990f52cc25",
+      "source_components": {
+        "article_hash": "7efa89990f52cc25",
+        "title": "6e3b70d49e474438cef345afe67a0a79bc418dddaaec2bd91136af1a31e8f7d4",
+        "source_excerpt": "153443cf6c5c8c1f7caf78ce71247341a933ae20fbcb8061771b0f4df64277af",
+        "published_at": "3ddc126f16086965e34b7993d8c22844f35909d383ea5caddaeecf8a65b06f94"
+      },
+      "source_fingerprint": "ed739d630a1b82ec48cc9f3a7e8b63bde0ce5d99b4441668e072f974a4b43bcd",
+      "entities": [
+        "doosan"
+      ],
+      "countries": [
+        "KR",
+        "US"
+      ],
+      "topics": [
+        "grid",
+        "reactor_operation",
+        "reactor_project"
+      ],
+      "stages": [
+        "approval",
+        "construction",
+        "contract"
+      ],
+      "claims": [
+        "2029년",
+        "2032년",
+        "1.4gw",
+        "380mw",
+        "14기",
+        "76억달러",
+        "10조원",
+        "18일",
+        "10월",
+        "15일",
+        "22일",
+        "24억달러",
+        "223억달러",
+        "45%",
+        "100억달러",
+        "6.5gw",
+        "1일",
+        "2028년",
+        "12기",
+        "5월",
+        "6년",
+        "17일"
+      ],
+      "quantities": {
+        "%": [
+          "45"
+        ],
+        "mw": [
+          "1400",
+          "380",
+          "6500"
+        ],
+        "기": [
+          "1",
+          "12",
+          "14"
+        ],
+        "년": [
+          "2026",
+          "2028",
+          "2029",
+          "2032",
+          "6"
+        ],
+        "달러": [
+          "10000000000",
+          "22300000000",
+          "2400000000",
+          "7600000000"
+        ],
+        "월": [
+          "10",
+          "5"
+        ],
+        "일": [
+          "1",
+          "15",
+          "17",
+          "18",
+          "22"
+        ],
+        "조원": [
+          "10"
+        ]
+      },
+      "quantity_rules": 3,
+      "manifest_fingerprint": "a72f5b33e01c70f936055f9e90335ac1d6ce8b11b4a2846712377281809613b9"
+    },
+    "verified_source_components": {
+      "article_hash": "7efa89990f52cc25",
+      "title": "6e3b70d49e474438cef345afe67a0a79bc418dddaaec2bd91136af1a31e8f7d4",
+      "source_excerpt": "153443cf6c5c8c1f7caf78ce71247341a933ae20fbcb8061771b0f4df64277af",
+      "published_at": "3ddc126f16086965e34b7993d8c22844f35909d383ea5caddaeecf8a65b06f94"
+    },
+    "hash": "7efa89990f52cc25",
+    "published_at": "2026-12-18T21:02:00+00:00"
+  },
+  "1bf5dcffdc818cfe": {
+    "features": {
+      "event_type": "corporate_move",
+      "korea_relevance": 2,
+      "market_materiality": 1,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "시장",
+    "topics": [
+      "datacenter_ai"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "corporate",
+    "title_kr": "LG CNS, 모듈형 데이터센터 및 GPU 확보로 AX 시장 공략",
+    "summary": "LG CNS가 모듈형 데이터센터와 GPU 자원을 확보하며 AI 전환 시장 공략을 가속화한다.",
+    "detail": "LG CNS는 프리패브 모듈형 데이터센터를 선보이고 약 3800억 원 규모의 GPU를 확보했다. 이를 통해 데이터센터 구축 및 운영 효율성을 높여 AI 전환(AX) 시장에서 경쟁력을 강화할 계획이다.",
+    "implication": "",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#데이터센터",
+      "#AI전환"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "adjacent",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-18T21:54:36.045354+00:00",
+    "title": "[흑과백⑭-백] LG CNS, 글로벌 빅테크 협력…AX·RX 시장 공략",
+    "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096652",
+    "feed": "정책",
+    "domain": "shinailbo.co.kr",
+    "matched": "데이터센터 전력",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "1bf5dcffdc818cfe",
+      "source_components": {
+        "article_hash": "1bf5dcffdc818cfe",
+        "title": "80821c800e508095cb84682bd5d82fd5e4c0af481c14f5bc2f3b4be8a6ff4f5f",
+        "source_excerpt": "1ec7b333436aebf1c34b484da4bd0ec5e9750d405ecdad44681e3e3972f891ec",
+        "published_at": "b9a2c29c385fd56a8991cc7aad06b5eb9513527e070721336d90fbee79479d10"
+      },
+      "source_fingerprint": "c6275082a3a24e26888631fbf7bb1f73c03ffbb604037d11f5ee8fbf59b6c8cc",
+      "entities": [],
+      "countries": [],
+      "topics": [],
+      "stages": [],
+      "claims": [
+        "9월",
+        "3800억원",
+        "4mw"
+      ],
+      "quantities": {
+        "mw": [
+          "4"
+        ],
+        "억원": [
+          "3800"
+        ],
+        "월": [
+          "9"
+        ]
+      },
+      "quantity_rules": 3,
+      "manifest_fingerprint": "743ef3b95d14ca3405fae8b940e1efcceddb1ebba44a9e95588e27f55267b78f"
+    },
+    "verified_source_components": {
+      "article_hash": "1bf5dcffdc818cfe",
+      "title": "80821c800e508095cb84682bd5d82fd5e4c0af481c14f5bc2f3b4be8a6ff4f5f",
+      "source_excerpt": "1ec7b333436aebf1c34b484da4bd0ec5e9750d405ecdad44681e3e3972f891ec",
+      "published_at": "b9a2c29c385fd56a8991cc7aad06b5eb9513527e070721336d90fbee79479d10"
+    },
+    "hash": "1bf5dcffdc818cfe",
+    "published_at": "2026-12-18T21:06:00+00:00"
   }
 }
