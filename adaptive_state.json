@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 1,
+    "count": 2,
     "date": "2026-12-21"
   },
   "retired": {
@@ -1526,7 +1526,7 @@
     }
   },
   "spent": {
-    "count": 5,
+    "count": 6,
     "date": "2026-12-21"
   },
   "terms": {
@@ -1611,6 +1611,55 @@
         "2026-12-21"
       ],
       "yields": 5,
+      "zero_streak": 0
+    },
+    "취소와": {
+      "articles": 4,
+      "created_at": "2026-12-21T06:41:28.745918+00:00",
+      "domains": [
+        "knn.co.kr",
+        "electimes.com",
+        "tradersunion.com",
+        "thepowernews.co.kr"
+      ],
+      "evidence": [
+        {
+          "domain": "knn.co.kr",
+          "hash": "e93ae44dce717c77",
+          "importance": "nice_to_know",
+          "title": "탈핵단체, 노후 원전 수명 연장 중단 및 신규 원전·SMR 건설 철회 촉구"
+        },
+        {
+          "domain": "electimes.com",
+          "hash": "bdba35964c39f699",
+          "importance": "nice_to_know",
+          "title": "전국 탈핵단체, 부산서 원전 계속운전 및 신규 건설 반대 집회 개최"
+        },
+        {
+          "domain": "tradersunion.com",
+          "hash": "2cfc63ab59bcd398",
+          "importance": "nice_to_know",
+          "title": "전국 탈핵단체, 부산서 원전 계속운전 승인 취소 및 신규 건설 철회 요구"
+        }
+      ],
+      "expires_at": "2026-12-22T06:41:29.962695+00:00",
+      "importance": "nice_to_know",
+      "last_result_count": 1,
+      "last_run": "2026-12-21T06:41:29.962695+00:00",
+      "new_articles": 1,
+      "origin": "auto",
+      "planned_at": "2026-12-21T06:41:28.745918+00:00",
+      "queries_run": 1,
+      "query": "취소와 원전",
+      "score": 3.9,
+      "status": "extended",
+      "term": "취소와",
+      "ttl_hours": 24,
+      "type": "plant",
+      "yield_days": [
+        "2026-12-21"
+      ],
+      "yields": 1,
       "zero_streak": 0
     }
   },
