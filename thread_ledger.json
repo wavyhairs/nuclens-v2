@@ -1,15 +1,15 @@
 {
  "build": {
-  "asked": 152,
-  "at": "2026-12-22T04:54:10+09:00",
-  "candidates": 29236,
+  "asked": 21,
+  "at": "2026-12-22T07:18:11+09:00",
+  "candidates": 29258,
   "contract": "thread-judge-v1",
-  "events": 1094,
+  "events": 1095,
   "failed": 0,
   "status": "ok",
   "threads": 307
  },
- "generated_at": "2026-12-22T04:54:10+09:00",
+ "generated_at": "2026-12-22T07:18:11+09:00",
  "live_thread_ids": [
   "thread-00acdf9acd3c2c99",
   "thread-032ec4eda6533257",
@@ -66,7 +66,6 @@
   "thread-34b1a4acda66f2da",
   "thread-358ba2b6e59bbe03",
   "thread-3776c3bf06447bd5",
-  "thread-377faf9ef257dfed",
   "thread-387e3d2ac7f18815",
   "thread-39e5132a404c5308",
   "thread-3a7bc82547a4150f",
@@ -112,6 +111,7 @@
   "thread-5dbf6e540130abc5",
   "thread-5dc9228b09761bc1",
   "thread-5e2b62feefa0b1c1",
+  "thread-5e949b28e7e6ac2a",
   "thread-5fadae3eb6778409",
   "thread-5fb7d9aa7e330bb6",
   "thread-600c0794f5bec3f6",
@@ -1070,26 +1070,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "issue-0d29e5a153e4d297",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-0115d97f3d8970ac",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "issue-417bacb5581d9fcd",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-0115d97f3d8970ac",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-05T12:12:19+09:00",
      "decision": "detach",
      "event_id": "issue-0d29e5a153e4d297",
@@ -1461,6 +1441,26 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "issue-417bacb5581d9fcd",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-0115d97f3d8970ac",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "issue-0d29e5a153e4d297",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-0115d97f3d8970ac",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "issue-417bacb5581d9fcd",
      "evidence": [],
@@ -2421,22 +2421,6 @@
     {
      "decided_at": "2026-12-10T04:37:35+09:00",
      "decision": "merge",
-     "event_id": "thread-1b6209d62a9805dc",
-     "evidence": [
-      "issue-c45a602bd034d8ae",
-      "story-1ec3e078cb668f94",
-      "story-4d181084fd09b33f",
-      "story-b97c22bb9cfd168d",
-      "story-fc8c73b80e9cc8b0"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-03c4a5b77f814f16",
-     "version": "thread-identity-v1"
-    },
-    {
-     "decided_at": "2026-12-10T04:37:35+09:00",
-     "decision": "merge",
      "event_id": "thread-5daa5f7cb6c848ea",
      "evidence": [
       "issue-c45a602bd034d8ae",
@@ -3055,6 +3039,16 @@
      "reason": "first_seen 이 이른 쪽이 주소를 가진다",
      "thread_id": "thread-03c4a5b77f814f16",
      "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "story-1ec3e078cb668f94",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-03c4a5b77f814f16",
+     "version": "thread-judge-v1"
     }
    ],
    "scope": {
@@ -3590,60 +3584,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-10T04:37:35+09:00",
-     "decision": "merge",
-     "event_id": "thread-ed9e07bb0703d938",
-     "evidence": [
-      "issue-03e750bdec0ed533",
-      "issue-4da5b7ab6c225c78",
-      "issue-63c61266bb0dc771",
-      "issue-bdf0fa9bc581aaa0",
-      "story-34b54b6a74dfabbb",
-      "story-c6ba35ab708d60f5",
-      "story-d186fd7060c89e35"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-04919c08038dfeb8",
-     "version": "thread-identity-v1"
-    },
-    {
-     "decided_at": "2026-12-11T04:49:05+09:00",
-     "decision": "attach",
-     "event_id": "issue-03e750bdec0ed533",
-     "evidence": [
-      "issue-03e750bdec0ed533",
-      "issue-4da5b7ab6c225c78",
-      "issue-63c61266bb0dc771",
-      "issue-bdf0fa9bc581aaa0",
-      "story-34b54b6a74dfabbb",
-      "story-c6ba35ab708d60f5",
-      "story-d186fd7060c89e35"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-04919c08038dfeb8",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-11T04:49:05+09:00",
-     "decision": "attach",
-     "event_id": "story-34b54b6a74dfabbb",
-     "evidence": [
-      "issue-03e750bdec0ed533",
-      "issue-4da5b7ab6c225c78",
-      "issue-63c61266bb0dc771",
-      "issue-bdf0fa9bc581aaa0",
-      "story-34b54b6a74dfabbb",
-      "story-c6ba35ab708d60f5",
-      "story-d186fd7060c89e35"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-04919c08038dfeb8",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-11T04:49:05+09:00",
      "decision": "merge",
      "event_id": "thread-ed9e07bb0703d938",
@@ -4293,6 +4233,60 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "merge",
+     "event_id": "thread-ed9e07bb0703d938",
+     "evidence": [
+      "issue-03e750bdec0ed533",
+      "issue-4da5b7ab6c225c78",
+      "issue-63c61266bb0dc771",
+      "issue-bdf0fa9bc581aaa0",
+      "story-34b54b6a74dfabbb",
+      "story-c6ba35ab708d60f5",
+      "story-d186fd7060c89e35"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-04919c08038dfeb8",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "issue-03e750bdec0ed533",
+     "evidence": [
+      "issue-03e750bdec0ed533",
+      "issue-4da5b7ab6c225c78",
+      "issue-63c61266bb0dc771",
+      "issue-bdf0fa9bc581aaa0",
+      "story-34b54b6a74dfabbb",
+      "story-c6ba35ab708d60f5",
+      "story-d186fd7060c89e35"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-04919c08038dfeb8",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-34b54b6a74dfabbb",
+     "evidence": [
+      "issue-03e750bdec0ed533",
+      "issue-4da5b7ab6c225c78",
+      "issue-63c61266bb0dc771",
+      "issue-bdf0fa9bc581aaa0",
+      "story-34b54b6a74dfabbb",
+      "story-c6ba35ab708d60f5",
+      "story-d186fd7060c89e35"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-04919c08038dfeb8",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "merge",
      "event_id": "thread-ed9e07bb0703d938",
      "evidence": [
@@ -5676,6 +5670,16 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "story-30f008f022265447",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-05848e1d97ccd425",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "story-30f008f022265447",
      "evidence": [],
@@ -7607,6 +7611,16 @@
      "reason": "이번 판정에서 같은 스토리로 보지 않았다",
      "thread_id": "thread-09dd7e08df8bc6b9",
      "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "story-7dcaf5a11918ec5e",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-09dd7e08df8bc6b9",
+     "version": "thread-judge-v1"
     }
    ],
    "scope": {
@@ -8572,26 +8586,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "issue-1607707ec5ba0d05",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-0ca3a34f3fe9905d",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "issue-6a278c9de55d7527",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-0ca3a34f3fe9905d",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-05T12:12:19+09:00",
      "decision": "detach",
      "event_id": "issue-1607707ec5ba0d05",
@@ -8963,6 +8957,26 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "issue-6a278c9de55d7527",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-0ca3a34f3fe9905d",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "issue-1607707ec5ba0d05",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-0ca3a34f3fe9905d",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "issue-6a278c9de55d7527",
      "evidence": [],
@@ -9165,6 +9179,16 @@
      "reason": "이번 판정에서 같은 스토리로 보지 않았다",
      "thread_id": "thread-0d2263e672d15568",
      "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "story-e7194df18af9a0fe",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-0d2263e672d15568",
+     "version": "thread-judge-v1"
     }
    ],
    "scope": {
@@ -9316,53 +9340,6 @@
    ],
    "moved_to": "",
    "relations": [
-    {
-     "decided_at": "2026-09-14T04:40:14+09:00",
-     "decision": "attach",
-     "event_id": "issue-01e1896c892484a1",
-     "evidence": [
-      "issue-01e1896c892484a1",
-      "issue-8d4e6351d6c710b2"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-0e127a84c23ba349",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-09-14T04:40:14+09:00",
-     "decision": "detach",
-     "event_id": "issue-27690c176d3ab1e1",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-0e127a84c23ba349",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-09-20T06:22:59+09:00",
-     "decision": "attach",
-     "event_id": "issue-8d4e6351d6c710b2",
-     "evidence": [
-      "issue-8d4e6351d6c710b2"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-0e127a84c23ba349",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-09-20T06:22:59+09:00",
-     "decision": "attach",
-     "event_id": "issue-6b4bcffb54f95abb",
-     "evidence": [
-      "issue-8d4e6351d6c710b2"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-0e127a84c23ba349",
-     "version": "thread-judge-v1"
-    },
     {
      "decided_at": "2026-09-21T04:52:44+09:00",
      "decision": "attach",
@@ -9839,6 +9816,70 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "merge",
+     "event_id": "thread-8a2051509dd61200",
+     "evidence": [
+      "issue-2bd6fbe43be1036a",
+      "issue-8d4e6351d6c710b2",
+      "story-07936af1601c97dc",
+      "story-3fb25c8cd30fd600",
+      "story-72d5b9cead4bd9ec"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-0e127a84c23ba349",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-3fb25c8cd30fd600",
+     "evidence": [
+      "issue-2bd6fbe43be1036a",
+      "issue-8d4e6351d6c710b2",
+      "story-07936af1601c97dc",
+      "story-3fb25c8cd30fd600",
+      "story-72d5b9cead4bd9ec"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-0e127a84c23ba349",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-07936af1601c97dc",
+     "evidence": [
+      "issue-2bd6fbe43be1036a",
+      "issue-8d4e6351d6c710b2",
+      "story-07936af1601c97dc",
+      "story-3fb25c8cd30fd600",
+      "story-72d5b9cead4bd9ec"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-0e127a84c23ba349",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "merge",
+     "event_id": "thread-3d313c3dc066f9b2",
+     "evidence": [
+      "issue-2bd6fbe43be1036a",
+      "issue-8d4e6351d6c710b2",
+      "story-07936af1601c97dc",
+      "story-3fb25c8cd30fd600",
+      "story-72d5b9cead4bd9ec"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-0e127a84c23ba349",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "merge",
      "event_id": "thread-8a2051509dd61200",
      "evidence": [
@@ -10458,6 +10499,21 @@
      "reason": "스토리가 합쳐졌다",
      "thread_id": "thread-0eec9b81775978eb",
      "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-66738c9585266a88",
+     "evidence": [
+      "story-5e60edff9fdd5933",
+      "story-66738c9585266a88",
+      "story-6a2b22b3dbf81a01",
+      "story-bb2eefb88c3fc899"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-0eec9b81775978eb",
+     "version": "thread-judge-v1"
     }
    ],
    "scope": {
@@ -10836,6 +10892,36 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "merge",
+     "event_id": "thread-d59c549175af3c73",
+     "evidence": [
+      "story-63013dbe7e59bcc8",
+      "story-671be7ee9ce090aa",
+      "story-6d8027ce069eec38",
+      "story-7eab5728eaa649b5"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-0fd07b3191c7483c",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-671be7ee9ce090aa",
+     "evidence": [
+      "story-63013dbe7e59bcc8",
+      "story-671be7ee9ce090aa",
+      "story-6d8027ce069eec38",
+      "story-7eab5728eaa649b5"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-0fd07b3191c7483c",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "merge",
      "event_id": "thread-d59c549175af3c73",
      "evidence": [
@@ -11527,6 +11613,16 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "story-b4a936d94bf21a9b",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-126abd12e298c4e6",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "story-b4a936d94bf21a9b",
      "evidence": [],
@@ -12314,6 +12410,21 @@
      "reason": "스토리가 합쳐졌다",
      "thread_id": "thread-14d100bd54d8ca36",
      "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-c7c3d084a49f596b",
+     "evidence": [
+      "issue-269538276bb6a27b",
+      "story-2f380f7148859f49",
+      "story-c7c3d084a49f596b",
+      "story-fb547af274954d42"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-14d100bd54d8ca36",
+     "version": "thread-judge-v1"
     }
    ],
    "scope": {
@@ -12634,38 +12745,31 @@
    ],
    "event_ids": [
     "issue-7fbf45e0f47e3880",
+    "story-5cc162d0cc50fe32",
     "story-36572a6dcc4a7bdd"
    ],
    "first_seen": "2026-08-11",
    "identity_evidence": [
     "issue-7fbf45e0f47e3880",
-    "story-36572a6dcc4a7bdd"
+    "story-36572a6dcc4a7bdd",
+    "story-5cc162d0cc50fe32"
    ],
    "identity_origin": "inherited",
    "last_seen": "2026-12-08",
    "links": [
     {
      "from": "issue-7fbf45e0f47e3880",
-     "relationship": "stage_progress",
+     "relationship": "same_matter",
+     "to": "story-5cc162d0cc50fe32"
+    },
+    {
+     "from": "story-5cc162d0cc50fe32",
+     "relationship": "cause_effect",
      "to": "story-36572a6dcc4a7bdd"
     }
    ],
    "moved_to": "",
    "relations": [
-    {
-     "decided_at": "2026-11-14T07:17:14+09:00",
-     "decision": "merge",
-     "event_id": "thread-1f2a83863249a21b",
-     "evidence": [
-      "issue-7fbf45e0f47e3880",
-      "story-5cc162d0cc50fe32",
-      "story-6cb7fa154c8c53f7"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-16d13e2a259ea14f",
-     "version": "thread-identity-v1"
-    },
     {
      "decided_at": "2026-11-15T07:29:54+09:00",
      "decision": "attach",
@@ -13221,6 +13325,20 @@
      "reason": "스토리가 합쳐졌다",
      "thread_id": "thread-16d13e2a259ea14f",
      "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-5cc162d0cc50fe32",
+     "evidence": [
+      "issue-7fbf45e0f47e3880",
+      "story-36572a6dcc4a7bdd",
+      "story-5cc162d0cc50fe32"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-16d13e2a259ea14f",
+     "version": "thread-judge-v1"
     }
    ],
    "scope": {
@@ -13234,7 +13352,9 @@
       "dukovany",
       "khnp"
      ],
-     "event_families": [],
+     "event_families": [
+      "corporate_move"
+     ],
      "units": []
     }
    },
@@ -13259,26 +13379,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "story-50a0d5222dadcb85",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-17346e3a426d30ab",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "story-844109b3a19e53b5",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-17346e3a426d30ab",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-05T12:12:19+09:00",
      "decision": "detach",
      "event_id": "story-50a0d5222dadcb85",
@@ -13650,6 +13750,26 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "story-844109b3a19e53b5",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-17346e3a426d30ab",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "story-50a0d5222dadcb85",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-17346e3a426d30ab",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "story-844109b3a19e53b5",
      "evidence": [],
@@ -14867,82 +14987,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-14T07:03:24+09:00",
-     "decision": "attach",
-     "event_id": "issue-51dcb7c7707f1ab4",
-     "evidence": [
-      "issue-1f5270f31d6e57ef",
-      "issue-414635dfc63ab9c4",
-      "issue-51dcb7c7707f1ab4",
-      "issue-86025b5da7ff3e53",
-      "story-3aa4064dc574b3f6",
-      "story-414635dfc63ab9c4",
-      "story-421195361b67ea60",
-      "story-44ebf66ad79f317f"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-1b2159428e9c9dd9",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-14T07:03:24+09:00",
-     "decision": "merge",
-     "event_id": "thread-b7d01535019a34dd",
-     "evidence": [
-      "issue-1f5270f31d6e57ef",
-      "issue-414635dfc63ab9c4",
-      "issue-51dcb7c7707f1ab4",
-      "issue-86025b5da7ff3e53",
-      "story-3aa4064dc574b3f6",
-      "story-414635dfc63ab9c4",
-      "story-421195361b67ea60",
-      "story-44ebf66ad79f317f"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-1b2159428e9c9dd9",
-     "version": "thread-identity-v1"
-    },
-    {
-     "decided_at": "2026-12-15T07:26:23+09:00",
-     "decision": "attach",
-     "event_id": "issue-86025b5da7ff3e53",
-     "evidence": [
-      "issue-1f5270f31d6e57ef",
-      "issue-414635dfc63ab9c4",
-      "issue-51dcb7c7707f1ab4",
-      "issue-86025b5da7ff3e53",
-      "story-3aa4064dc574b3f6",
-      "story-414635dfc63ab9c4",
-      "story-421195361b67ea60",
-      "story-44ebf66ad79f317f"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-1b2159428e9c9dd9",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-15T07:26:23+09:00",
-     "decision": "attach",
-     "event_id": "issue-414635dfc63ab9c4",
-     "evidence": [
-      "issue-1f5270f31d6e57ef",
-      "issue-414635dfc63ab9c4",
-      "issue-51dcb7c7707f1ab4",
-      "issue-86025b5da7ff3e53",
-      "story-3aa4064dc574b3f6",
-      "story-414635dfc63ab9c4",
-      "story-421195361b67ea60",
-      "story-44ebf66ad79f317f"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-1b2159428e9c9dd9",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-15T07:26:23+09:00",
      "decision": "attach",
      "event_id": "issue-51dcb7c7707f1ab4",
@@ -15625,6 +15669,82 @@
      "reason": "first_seen 이 이른 쪽이 주소를 가진다",
      "thread_id": "thread-1b2159428e9c9dd9",
      "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "issue-86025b5da7ff3e53",
+     "evidence": [
+      "issue-1f5270f31d6e57ef",
+      "issue-414635dfc63ab9c4",
+      "issue-51dcb7c7707f1ab4",
+      "issue-86025b5da7ff3e53",
+      "story-3aa4064dc574b3f6",
+      "story-414635dfc63ab9c4",
+      "story-421195361b67ea60",
+      "story-44ebf66ad79f317f"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-1b2159428e9c9dd9",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "issue-414635dfc63ab9c4",
+     "evidence": [
+      "issue-1f5270f31d6e57ef",
+      "issue-414635dfc63ab9c4",
+      "issue-51dcb7c7707f1ab4",
+      "issue-86025b5da7ff3e53",
+      "story-3aa4064dc574b3f6",
+      "story-414635dfc63ab9c4",
+      "story-421195361b67ea60",
+      "story-44ebf66ad79f317f"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-1b2159428e9c9dd9",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "issue-51dcb7c7707f1ab4",
+     "evidence": [
+      "issue-1f5270f31d6e57ef",
+      "issue-414635dfc63ab9c4",
+      "issue-51dcb7c7707f1ab4",
+      "issue-86025b5da7ff3e53",
+      "story-3aa4064dc574b3f6",
+      "story-414635dfc63ab9c4",
+      "story-421195361b67ea60",
+      "story-44ebf66ad79f317f"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-1b2159428e9c9dd9",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "merge",
+     "event_id": "thread-b7d01535019a34dd",
+     "evidence": [
+      "issue-1f5270f31d6e57ef",
+      "issue-414635dfc63ab9c4",
+      "issue-51dcb7c7707f1ab4",
+      "issue-86025b5da7ff3e53",
+      "story-3aa4064dc574b3f6",
+      "story-414635dfc63ab9c4",
+      "story-421195361b67ea60",
+      "story-44ebf66ad79f317f"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-1b2159428e9c9dd9",
+     "version": "thread-identity-v1"
     }
    ],
    "scope": {
@@ -15954,36 +16074,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-10T04:37:35+09:00",
-     "decision": "detach",
-     "event_id": "story-6951200de453f0d7",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-1bf2c11b15da2451",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-11T04:49:05+09:00",
-     "decision": "detach",
-     "event_id": "issue-2373d90047ca2464",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-1bf2c11b15da2451",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-11T04:49:05+09:00",
-     "decision": "detach",
-     "event_id": "issue-59b66e399462ed45",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-1bf2c11b15da2451",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-11T04:49:05+09:00",
      "decision": "detach",
      "event_id": "story-6951200de453f0d7",
@@ -16345,6 +16435,36 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "story-6951200de453f0d7",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-1bf2c11b15da2451",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "issue-2373d90047ca2464",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-1bf2c11b15da2451",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "issue-59b66e399462ed45",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-1bf2c11b15da2451",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "story-6951200de453f0d7",
      "evidence": [],
@@ -17121,6 +17241,16 @@
      "reason": "이번 판정에서 같은 스토리로 보지 않았다",
      "thread_id": "thread-1d1b96b95cda62b6",
      "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "story-bf878d18d2c40a4c",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-1d1b96b95cda62b6",
+     "version": "thread-judge-v1"
     }
    ],
    "scope": {
@@ -17322,26 +17452,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "issue-2cd9a95afd7c96a0",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-1e284778c81d81c8",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "issue-6c95b950a031c36a",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-1e284778c81d81c8",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-05T12:12:19+09:00",
      "decision": "detach",
      "event_id": "issue-2cd9a95afd7c96a0",
@@ -17713,6 +17823,26 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "issue-6c95b950a031c36a",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-1e284778c81d81c8",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "issue-2cd9a95afd7c96a0",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-1e284778c81d81c8",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "issue-6c95b950a031c36a",
      "evidence": [],
@@ -17770,16 +17900,6 @@
    ],
    "moved_to": "",
    "relations": [
-    {
-     "decided_at": "2026-11-21T07:07:25+09:00",
-     "decision": "detach",
-     "event_id": "story-80d868494eefad16",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-1e86b0a89064867e",
-     "version": "thread-judge-v1"
-    },
     {
      "decided_at": "2026-11-22T04:36:16+09:00",
      "decision": "detach",
@@ -18169,6 +18289,16 @@
      "reason": "이번 판정에서 같은 스토리로 보지 않았다",
      "thread_id": "thread-1e86b0a89064867e",
      "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "story-80d868494eefad16",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-1e86b0a89064867e",
+     "version": "thread-judge-v1"
     }
    ],
    "scope": {
@@ -18192,33 +18322,57 @@
   "thread-1f2a83863249a21b": {
    "anchor_event_id": "issue-6c28e5d6eeed09d6",
    "entity_ids": [
+    "doosan",
     "dukovany",
     "kepco-kps",
     "khnp",
+    "kins",
+    "nssc",
     "team-korea"
    ],
    "event_ids": [
     "issue-6c28e5d6eeed09d6",
-    "story-5cc162d0cc50fe32",
+    "issue-8ccbba2a3e6f3bd8",
+    "story-3c8ac90639a80e9e",
+    "story-e299dc0cfab1d7ee",
+    "story-b93bc1c07787539b",
     "story-075df05f0dd60cbf"
    ],
    "first_seen": "2026-08-25",
    "identity_evidence": [
     "issue-6c28e5d6eeed09d6",
+    "issue-8ccbba2a3e6f3bd8",
     "story-075df05f0dd60cbf",
-    "story-5cc162d0cc50fe32"
+    "story-3c8ac90639a80e9e",
+    "story-b93bc1c07787539b",
+    "story-e299dc0cfab1d7ee"
    ],
    "identity_origin": "inherited",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "links": [
     {
      "from": "issue-6c28e5d6eeed09d6",
-     "relationship": "cause_effect",
-     "to": "story-5cc162d0cc50fe32"
+     "relationship": "stage_progress",
+     "to": "issue-8ccbba2a3e6f3bd8"
     },
     {
-     "from": "story-5cc162d0cc50fe32",
-     "relationship": "cause_effect",
+     "from": "issue-8ccbba2a3e6f3bd8",
+     "relationship": "stage_progress",
+     "to": "story-3c8ac90639a80e9e"
+    },
+    {
+     "from": "story-3c8ac90639a80e9e",
+     "relationship": "stage_progress",
+     "to": "story-e299dc0cfab1d7ee"
+    },
+    {
+     "from": "story-e299dc0cfab1d7ee",
+     "relationship": "same_matter",
+     "to": "story-b93bc1c07787539b"
+    },
+    {
+     "from": "story-b93bc1c07787539b",
+     "relationship": "stage_progress",
      "to": "story-075df05f0dd60cbf"
     }
    ],
@@ -18482,6 +18636,74 @@
      "reason": "판정이 같은 스토리로 보았다",
      "thread_id": "thread-1f2a83863249a21b",
      "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "issue-8ccbba2a3e6f3bd8",
+     "evidence": [
+      "issue-6c28e5d6eeed09d6",
+      "issue-8ccbba2a3e6f3bd8",
+      "story-075df05f0dd60cbf",
+      "story-3c8ac90639a80e9e",
+      "story-b93bc1c07787539b",
+      "story-e299dc0cfab1d7ee"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-1f2a83863249a21b",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-3c8ac90639a80e9e",
+     "evidence": [
+      "issue-6c28e5d6eeed09d6",
+      "issue-8ccbba2a3e6f3bd8",
+      "story-075df05f0dd60cbf",
+      "story-3c8ac90639a80e9e",
+      "story-b93bc1c07787539b",
+      "story-e299dc0cfab1d7ee"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-1f2a83863249a21b",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-e299dc0cfab1d7ee",
+     "evidence": [
+      "issue-6c28e5d6eeed09d6",
+      "issue-8ccbba2a3e6f3bd8",
+      "story-075df05f0dd60cbf",
+      "story-3c8ac90639a80e9e",
+      "story-b93bc1c07787539b",
+      "story-e299dc0cfab1d7ee"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-1f2a83863249a21b",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-b93bc1c07787539b",
+     "evidence": [
+      "issue-6c28e5d6eeed09d6",
+      "issue-8ccbba2a3e6f3bd8",
+      "story-075df05f0dd60cbf",
+      "story-3c8ac90639a80e9e",
+      "story-b93bc1c07787539b",
+      "story-e299dc0cfab1d7ee"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-1f2a83863249a21b",
+     "version": "thread-judge-v1"
     }
    ],
    "scope": {
@@ -18492,15 +18714,18 @@
     "includes": {
      "actions": [],
      "entity_ids": [
+      "doosan",
       "dukovany",
       "kepco-kps",
       "khnp",
+      "kins",
+      "nssc",
       "team-korea"
      ],
      "event_families": [
       "project_milestone",
       "corporate_move",
-      "contract_award"
+      "regulatory_cooperation"
      ],
      "units": []
     }
@@ -18752,25 +18977,6 @@
    ],
    "moved_to": "",
    "relations": [
-    {
-     "decided_at": "2026-11-29T07:15:52+09:00",
-     "decision": "attach",
-     "event_id": "story-71db1b47140a1ea2",
-     "evidence": [
-      "issue-40c55eaaa3e1c6e4",
-      "issue-fb600cacc188187d",
-      "story-110514064e83212b",
-      "story-24362c2b293624d9",
-      "story-3d9d44aee5038551",
-      "story-3e186048416f071c",
-      "story-3e5730a5ce752577",
-      "story-71db1b47140a1ea2"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-2041de21782419a0",
-     "version": "thread-judge-v1"
-    },
     {
      "decided_at": "2026-11-29T07:15:52+09:00",
      "decision": "attach",
@@ -19439,6 +19645,16 @@
      "reason": "이번 판정에서 같은 스토리로 보지 않았다",
      "thread_id": "thread-2041de21782419a0",
      "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "story-3e5730a5ce752577",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-2041de21782419a0",
+     "version": "thread-judge-v1"
     }
    ],
    "scope": {
@@ -20018,7 +20234,7 @@
     "story-6c7485a24575c512",
     "story-e82fc380d3625db7"
    ],
-   "identity_origin": "merged",
+   "identity_origin": "inherited",
    "last_seen": "2026-11-20",
    "links": [
     {
@@ -20330,26 +20546,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "issue-538c53ac4627ea3f",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-24d9de032ba463e5",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "issue-09465180cdc8f102",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-24d9de032ba463e5",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-05T12:12:19+09:00",
      "decision": "detach",
      "event_id": "issue-538c53ac4627ea3f",
@@ -20721,6 +20917,26 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "issue-09465180cdc8f102",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-24d9de032ba463e5",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "issue-538c53ac4627ea3f",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-24d9de032ba463e5",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "issue-09465180cdc8f102",
      "evidence": [],
@@ -21213,25 +21429,6 @@
    "relations": [
     {
      "decided_at": "2026-11-19T06:03:04+09:00",
-     "decision": "merge",
-     "event_id": "thread-fcc1579f256eefcf",
-     "evidence": [
-      "issue-40c55eaaa3e1c6e4",
-      "story-24362c2b293624d9",
-      "story-3e186048416f071c",
-      "story-3e5730a5ce752577",
-      "story-493c617e1ba8d70c",
-      "story-8e205925596e9fd2",
-      "story-afa0cf52daa8ec64",
-      "story-b19bf85ff7ba03d3"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-262c345d5c8a262a",
-     "version": "thread-identity-v1"
-    },
-    {
-     "decided_at": "2026-11-19T06:03:04+09:00",
      "decision": "detach",
      "event_id": "story-4af2a74e5a3eb0e3",
      "evidence": [],
@@ -21659,6 +21856,16 @@
      "reason": "이번 판정에서 같은 스토리로 보지 않았다",
      "thread_id": "thread-262c345d5c8a262a",
      "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "story-4af2a74e5a3eb0e3",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-262c345d5c8a262a",
+     "version": "thread-judge-v1"
     }
    ],
    "scope": {
@@ -22020,6 +22227,70 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "merge",
+     "event_id": "thread-93bbf6c35bb8aa81",
+     "evidence": [
+      "story-3071153a37659915",
+      "story-aadc53e9bb3ae9c6",
+      "story-e95bbb3445c5f10a",
+      "story-e98d26cac5bc559e",
+      "story-ff30e4468d3b910b"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-26cfbd96561f880a",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-e95bbb3445c5f10a",
+     "evidence": [
+      "story-3071153a37659915",
+      "story-aadc53e9bb3ae9c6",
+      "story-e95bbb3445c5f10a",
+      "story-e98d26cac5bc559e",
+      "story-ff30e4468d3b910b"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-26cfbd96561f880a",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-e98d26cac5bc559e",
+     "evidence": [
+      "story-3071153a37659915",
+      "story-aadc53e9bb3ae9c6",
+      "story-e95bbb3445c5f10a",
+      "story-e98d26cac5bc559e",
+      "story-ff30e4468d3b910b"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-26cfbd96561f880a",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-3071153a37659915",
+     "evidence": [
+      "story-3071153a37659915",
+      "story-aadc53e9bb3ae9c6",
+      "story-e95bbb3445c5f10a",
+      "story-e98d26cac5bc559e",
+      "story-ff30e4468d3b910b"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-26cfbd96561f880a",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "merge",
      "event_id": "thread-93bbf6c35bb8aa81",
      "evidence": [
@@ -25780,71 +26051,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-15T07:26:23+09:00",
-     "decision": "attach",
-     "event_id": "issue-42c963e3c0ee7aa3",
-     "evidence": [
-      "issue-42c963e3c0ee7aa3",
-      "issue-5976e83faefed3d5"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-31b97f4a12124a13",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-15T07:26:23+09:00",
-     "decision": "merge",
-     "event_id": "thread-3b73a15eaa576d15",
-     "evidence": [
-      "issue-42c963e3c0ee7aa3",
-      "issue-5976e83faefed3d5"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-31b97f4a12124a13",
-     "version": "thread-identity-v1"
-    },
-    {
-     "decided_at": "2026-12-16T07:52:44+09:00",
-     "decision": "attach",
-     "event_id": "issue-42c963e3c0ee7aa3",
-     "evidence": [
-      "issue-42c963e3c0ee7aa3",
-      "issue-5976e83faefed3d5"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-31b97f4a12124a13",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-16T07:52:44+09:00",
-     "decision": "merge",
-     "event_id": "thread-3b73a15eaa576d15",
-     "evidence": [
-      "issue-42c963e3c0ee7aa3",
-      "issue-5976e83faefed3d5"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-31b97f4a12124a13",
-     "version": "thread-identity-v1"
-    },
-    {
-     "decided_at": "2026-12-16T10:11:56+09:00",
-     "decision": "attach",
-     "event_id": "issue-42c963e3c0ee7aa3",
-     "evidence": [
-      "issue-42c963e3c0ee7aa3",
-      "issue-5976e83faefed3d5"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-31b97f4a12124a13",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-16T10:11:56+09:00",
      "decision": "merge",
      "event_id": "thread-3b73a15eaa576d15",
@@ -26442,6 +26648,91 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "merge",
+     "event_id": "thread-8d5cf200c8530d8b",
+     "evidence": [
+      "issue-5976e83faefed3d5",
+      "story-249bbc59c86e42a7",
+      "story-62abcf598ad90a6d",
+      "story-99e8417b939b0c3e",
+      "story-9a5b1e174d0f721a",
+      "story-fc306daa74c101ed"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-31b97f4a12124a13",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-249bbc59c86e42a7",
+     "evidence": [
+      "issue-5976e83faefed3d5",
+      "story-249bbc59c86e42a7",
+      "story-62abcf598ad90a6d",
+      "story-99e8417b939b0c3e",
+      "story-9a5b1e174d0f721a",
+      "story-fc306daa74c101ed"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-31b97f4a12124a13",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-9a5b1e174d0f721a",
+     "evidence": [
+      "issue-5976e83faefed3d5",
+      "story-249bbc59c86e42a7",
+      "story-62abcf598ad90a6d",
+      "story-99e8417b939b0c3e",
+      "story-9a5b1e174d0f721a",
+      "story-fc306daa74c101ed"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-31b97f4a12124a13",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-fc306daa74c101ed",
+     "evidence": [
+      "issue-5976e83faefed3d5",
+      "story-249bbc59c86e42a7",
+      "story-62abcf598ad90a6d",
+      "story-99e8417b939b0c3e",
+      "story-9a5b1e174d0f721a",
+      "story-fc306daa74c101ed"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-31b97f4a12124a13",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-99e8417b939b0c3e",
+     "evidence": [
+      "issue-5976e83faefed3d5",
+      "story-249bbc59c86e42a7",
+      "story-62abcf598ad90a6d",
+      "story-99e8417b939b0c3e",
+      "story-9a5b1e174d0f721a",
+      "story-fc306daa74c101ed"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-31b97f4a12124a13",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "merge",
      "event_id": "thread-8d5cf200c8530d8b",
      "evidence": [
@@ -27920,44 +28211,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-05T10:13:40+09:00",
-     "decision": "attach",
-     "event_id": "issue-ca20b30862dbeec1",
-     "evidence": [
-      "issue-16e489350f2e52bd",
-      "issue-4cda2ddfbef9ef4c",
-      "issue-5190f5f0f0d050de",
-      "issue-9dac780789493824",
-      "issue-a267fd2b0c6cf19b",
-      "issue-ab4182f3fbeab74b",
-      "issue-b5078cd9e9f6cf5f",
-      "issue-c693db7134e6be68"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-3776c3bf06447bd5",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-05T10:13:40+09:00",
-     "decision": "merge",
-     "event_id": "thread-5e475750797a4e05",
-     "evidence": [
-      "issue-16e489350f2e52bd",
-      "issue-4cda2ddfbef9ef4c",
-      "issue-5190f5f0f0d050de",
-      "issue-9dac780789493824",
-      "issue-a267fd2b0c6cf19b",
-      "issue-ab4182f3fbeab74b",
-      "issue-b5078cd9e9f6cf5f",
-      "issue-c693db7134e6be68"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-3776c3bf06447bd5",
-     "version": "thread-identity-v1"
-    },
-    {
      "decided_at": "2026-12-05T12:12:19+09:00",
      "decision": "attach",
      "event_id": "issue-ca20b30862dbeec1",
@@ -28662,6 +28915,44 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "merge",
+     "event_id": "thread-5e475750797a4e05",
+     "evidence": [
+      "issue-16e489350f2e52bd",
+      "issue-4cda2ddfbef9ef4c",
+      "issue-5190f5f0f0d050de",
+      "issue-9dac780789493824",
+      "issue-a267fd2b0c6cf19b",
+      "issue-ab4182f3fbeab74b",
+      "issue-b5078cd9e9f6cf5f",
+      "issue-c693db7134e6be68"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-3776c3bf06447bd5",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "issue-ca20b30862dbeec1",
+     "evidence": [
+      "issue-16e489350f2e52bd",
+      "issue-4cda2ddfbef9ef4c",
+      "issue-5190f5f0f0d050de",
+      "issue-9dac780789493824",
+      "issue-a267fd2b0c6cf19b",
+      "issue-ab4182f3fbeab74b",
+      "issue-b5078cd9e9f6cf5f",
+      "issue-c693db7134e6be68"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-3776c3bf06447bd5",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "merge",
      "event_id": "thread-5e475750797a4e05",
      "evidence": [
@@ -29367,120 +29658,6 @@
     {
      "decided_at": "2026-12-19T07:25:12+09:00",
      "decision": "attach",
-     "event_id": "story-191eef6537a68089",
-     "evidence": [
-      "issue-658e7fc2f563ff54",
-      "issue-8e205925596e9fd2",
-      "story-191eef6537a68089",
-      "story-2848a4c74e79ac1c",
-      "story-2bcacabd27e1c3c0",
-      "story-4e1bbcf5fe2a6b99",
-      "story-71db1b47140a1ea2",
-      "story-7524648ff8032947"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-387e3d2ac7f18815",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-19T07:25:12+09:00",
-     "decision": "attach",
-     "event_id": "issue-8e205925596e9fd2",
-     "evidence": [
-      "issue-658e7fc2f563ff54",
-      "issue-8e205925596e9fd2",
-      "story-191eef6537a68089",
-      "story-2848a4c74e79ac1c",
-      "story-2bcacabd27e1c3c0",
-      "story-4e1bbcf5fe2a6b99",
-      "story-71db1b47140a1ea2",
-      "story-7524648ff8032947"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-387e3d2ac7f18815",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-19T07:25:12+09:00",
-     "decision": "attach",
-     "event_id": "story-4e1bbcf5fe2a6b99",
-     "evidence": [
-      "issue-658e7fc2f563ff54",
-      "issue-8e205925596e9fd2",
-      "story-191eef6537a68089",
-      "story-2848a4c74e79ac1c",
-      "story-2bcacabd27e1c3c0",
-      "story-4e1bbcf5fe2a6b99",
-      "story-71db1b47140a1ea2",
-      "story-7524648ff8032947"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-387e3d2ac7f18815",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-19T07:25:12+09:00",
-     "decision": "attach",
-     "event_id": "story-2848a4c74e79ac1c",
-     "evidence": [
-      "issue-658e7fc2f563ff54",
-      "issue-8e205925596e9fd2",
-      "story-191eef6537a68089",
-      "story-2848a4c74e79ac1c",
-      "story-2bcacabd27e1c3c0",
-      "story-4e1bbcf5fe2a6b99",
-      "story-71db1b47140a1ea2",
-      "story-7524648ff8032947"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-387e3d2ac7f18815",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-19T07:25:12+09:00",
-     "decision": "attach",
-     "event_id": "story-770a1ccef10a297c",
-     "evidence": [
-      "issue-658e7fc2f563ff54",
-      "issue-8e205925596e9fd2",
-      "story-191eef6537a68089",
-      "story-2848a4c74e79ac1c",
-      "story-2bcacabd27e1c3c0",
-      "story-4e1bbcf5fe2a6b99",
-      "story-71db1b47140a1ea2",
-      "story-7524648ff8032947"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-387e3d2ac7f18815",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-19T07:25:12+09:00",
-     "decision": "attach",
-     "event_id": "story-9f4c99f51b32e804",
-     "evidence": [
-      "issue-658e7fc2f563ff54",
-      "issue-8e205925596e9fd2",
-      "story-191eef6537a68089",
-      "story-2848a4c74e79ac1c",
-      "story-2bcacabd27e1c3c0",
-      "story-4e1bbcf5fe2a6b99",
-      "story-71db1b47140a1ea2",
-      "story-7524648ff8032947"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-387e3d2ac7f18815",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-19T07:25:12+09:00",
-     "decision": "attach",
      "event_id": "story-7524648ff8032947",
      "evidence": [
       "issue-658e7fc2f563ff54",
@@ -30107,6 +30284,120 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "merge",
+     "event_id": "thread-cd78bac167d47d58",
+     "evidence": [
+      "issue-658e7fc2f563ff54",
+      "issue-8e205925596e9fd2",
+      "story-2848a4c74e79ac1c",
+      "story-4e1bbcf5fe2a6b99",
+      "story-71db1b47140a1ea2",
+      "story-724a3270a5cb5092",
+      "story-770a1ccef10a297c",
+      "story-9f4c99f51b32e804"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-387e3d2ac7f18815",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "issue-8e205925596e9fd2",
+     "evidence": [
+      "issue-658e7fc2f563ff54",
+      "issue-8e205925596e9fd2",
+      "story-2848a4c74e79ac1c",
+      "story-4e1bbcf5fe2a6b99",
+      "story-71db1b47140a1ea2",
+      "story-724a3270a5cb5092",
+      "story-770a1ccef10a297c",
+      "story-9f4c99f51b32e804"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-387e3d2ac7f18815",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-4e1bbcf5fe2a6b99",
+     "evidence": [
+      "issue-658e7fc2f563ff54",
+      "issue-8e205925596e9fd2",
+      "story-2848a4c74e79ac1c",
+      "story-4e1bbcf5fe2a6b99",
+      "story-71db1b47140a1ea2",
+      "story-724a3270a5cb5092",
+      "story-770a1ccef10a297c",
+      "story-9f4c99f51b32e804"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-387e3d2ac7f18815",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-2848a4c74e79ac1c",
+     "evidence": [
+      "issue-658e7fc2f563ff54",
+      "issue-8e205925596e9fd2",
+      "story-2848a4c74e79ac1c",
+      "story-4e1bbcf5fe2a6b99",
+      "story-71db1b47140a1ea2",
+      "story-724a3270a5cb5092",
+      "story-770a1ccef10a297c",
+      "story-9f4c99f51b32e804"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-387e3d2ac7f18815",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-770a1ccef10a297c",
+     "evidence": [
+      "issue-658e7fc2f563ff54",
+      "issue-8e205925596e9fd2",
+      "story-2848a4c74e79ac1c",
+      "story-4e1bbcf5fe2a6b99",
+      "story-71db1b47140a1ea2",
+      "story-724a3270a5cb5092",
+      "story-770a1ccef10a297c",
+      "story-9f4c99f51b32e804"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-387e3d2ac7f18815",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-9f4c99f51b32e804",
+     "evidence": [
+      "issue-658e7fc2f563ff54",
+      "issue-8e205925596e9fd2",
+      "story-2848a4c74e79ac1c",
+      "story-4e1bbcf5fe2a6b99",
+      "story-71db1b47140a1ea2",
+      "story-724a3270a5cb5092",
+      "story-770a1ccef10a297c",
+      "story-9f4c99f51b32e804"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-387e3d2ac7f18815",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "merge",
      "event_id": "thread-cd78bac167d47d58",
      "evidence": [
@@ -30814,54 +31105,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-11T04:49:05+09:00",
-     "decision": "attach",
-     "event_id": "issue-7a867b2ff27fd40f",
-     "evidence": [
-      "issue-7a867b2ff27fd40f",
-      "story-5de031ee6b7a6aab",
-      "story-7bc06b0dde0d292a",
-      "story-a399a72020f9a358",
-      "story-baca5170b9b93ee2"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-3a7bc82547a4150f",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-11T04:49:05+09:00",
-     "decision": "attach",
-     "event_id": "story-baca5170b9b93ee2",
-     "evidence": [
-      "issue-7a867b2ff27fd40f",
-      "story-5de031ee6b7a6aab",
-      "story-7bc06b0dde0d292a",
-      "story-a399a72020f9a358",
-      "story-baca5170b9b93ee2"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-3a7bc82547a4150f",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-11T04:49:05+09:00",
-     "decision": "merge",
-     "event_id": "thread-709272e914d62163",
-     "evidence": [
-      "issue-7a867b2ff27fd40f",
-      "story-5de031ee6b7a6aab",
-      "story-7bc06b0dde0d292a",
-      "story-a399a72020f9a358",
-      "story-baca5170b9b93ee2"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-3a7bc82547a4150f",
-     "version": "thread-identity-v1"
-    },
-    {
      "decided_at": "2026-12-12T07:30:00+09:00",
      "decision": "attach",
      "event_id": "issue-7a867b2ff27fd40f",
@@ -31483,6 +31726,57 @@
      "reason": "first_seen 이 이른 쪽이 주소를 가진다",
      "thread_id": "thread-3a7bc82547a4150f",
      "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "issue-7a867b2ff27fd40f",
+     "evidence": [
+      "issue-7a867b2ff27fd40f",
+      "story-5de031ee6b7a6aab",
+      "story-7bc06b0dde0d292a",
+      "story-911202adfe4760df",
+      "story-a399a72020f9a358",
+      "story-baca5170b9b93ee2"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-3a7bc82547a4150f",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-baca5170b9b93ee2",
+     "evidence": [
+      "issue-7a867b2ff27fd40f",
+      "story-5de031ee6b7a6aab",
+      "story-7bc06b0dde0d292a",
+      "story-911202adfe4760df",
+      "story-a399a72020f9a358",
+      "story-baca5170b9b93ee2"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-3a7bc82547a4150f",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "merge",
+     "event_id": "thread-709272e914d62163",
+     "evidence": [
+      "issue-7a867b2ff27fd40f",
+      "story-5de031ee6b7a6aab",
+      "story-7bc06b0dde0d292a",
+      "story-911202adfe4760df",
+      "story-a399a72020f9a358",
+      "story-baca5170b9b93ee2"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-3a7bc82547a4150f",
+     "version": "thread-identity-v1"
     }
    ],
    "scope": {
@@ -31740,59 +32034,6 @@
    ],
    "moved_to": "",
    "relations": [
-    {
-     "decided_at": "2026-10-15T07:29:19+09:00",
-     "decision": "merge",
-     "event_id": "thread-9f04f12dad83a5db",
-     "evidence": [
-      "issue-05da702fed62250a",
-      "issue-76ffb07f2b6ccb8d",
-      "issue-ad1dfc1516ce97b7",
-      "issue-d1e54858467d9da4",
-      "story-012dd6118008d06b",
-      "story-39a2e5de12c38fe1",
-      "story-546ff1104f5728a1",
-      "story-5fe3eac18a020401"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-3b73a15eaa576d15",
-     "version": "thread-identity-v1"
-    },
-    {
-     "decided_at": "2026-10-16T06:59:58+09:00",
-     "decision": "attach",
-     "event_id": "story-3829399405b29c04",
-     "evidence": [
-      "issue-05da702fed62250a",
-      "issue-76ffb07f2b6ccb8d",
-      "issue-ad1dfc1516ce97b7",
-      "story-0427146f06883f7f",
-      "story-3829399405b29c04",
-      "story-5fe3eac18a020401"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-3b73a15eaa576d15",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-10-16T06:59:58+09:00",
-     "decision": "attach",
-     "event_id": "story-5fe3eac18a020401",
-     "evidence": [
-      "issue-05da702fed62250a",
-      "issue-76ffb07f2b6ccb8d",
-      "issue-ad1dfc1516ce97b7",
-      "story-0427146f06883f7f",
-      "story-3829399405b29c04",
-      "story-5fe3eac18a020401"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-3b73a15eaa576d15",
-     "version": "thread-judge-v1"
-    },
     {
      "decided_at": "2026-10-16T06:59:58+09:00",
      "decision": "attach",
@@ -32355,6 +32596,51 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "attach",
+     "event_id": "story-fb52c6eecfd2166e",
+     "evidence": [
+      "issue-42c963e3c0ee7aa3",
+      "issue-76ffb07f2b6ccb8d",
+      "story-a72135a6a5be6dd5",
+      "story-fb52c6eecfd2166e"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-3b73a15eaa576d15",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "issue-76ffb07f2b6ccb8d",
+     "evidence": [
+      "issue-42c963e3c0ee7aa3",
+      "issue-76ffb07f2b6ccb8d",
+      "story-a72135a6a5be6dd5",
+      "story-fb52c6eecfd2166e"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-3b73a15eaa576d15",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-a72135a6a5be6dd5",
+     "evidence": [
+      "issue-42c963e3c0ee7aa3",
+      "issue-76ffb07f2b6ccb8d",
+      "story-a72135a6a5be6dd5",
+      "story-fb52c6eecfd2166e"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-3b73a15eaa576d15",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "attach",
      "event_id": "story-fb52c6eecfd2166e",
      "evidence": [
@@ -34263,7 +34549,7 @@
     },
     {
      "from": "story-f3713e2a06c978bd",
-     "relationship": "",
+     "relationship": "cause_effect",
      "to": "story-d791c540b4214eac"
     }
    ],
@@ -35766,16 +36052,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-11-21T07:07:25+09:00",
-     "decision": "detach",
-     "event_id": "story-3c5cb2a14696aef2",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-4273ed185038512c",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-11-22T04:36:16+09:00",
      "decision": "detach",
      "event_id": "story-3c5cb2a14696aef2",
@@ -36164,6 +36440,16 @@
      "reason": "이번 판정에서 같은 스토리로 보지 않았다",
      "thread_id": "thread-4273ed185038512c",
      "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "story-3c5cb2a14696aef2",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-4273ed185038512c",
+     "version": "thread-judge-v1"
     }
    ],
    "scope": {
@@ -36493,96 +36779,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-16T07:52:44+09:00",
-     "decision": "attach",
-     "event_id": "issue-616c6b13d9f03cfa",
-     "evidence": [
-      "issue-57d05d467873020d",
-      "issue-616c6b13d9f03cfa",
-      "issue-d5488ec8773bdc1a",
-      "issue-f3aaecbf767f005c",
-      "story-73656c5ced4ba697",
-      "story-aeea870445785e55",
-      "story-c3de2b9a5fc71ff5"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-45b1030339ac2703",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-16T07:52:44+09:00",
-     "decision": "attach",
-     "event_id": "issue-d5488ec8773bdc1a",
-     "evidence": [
-      "issue-57d05d467873020d",
-      "issue-616c6b13d9f03cfa",
-      "issue-d5488ec8773bdc1a",
-      "issue-f3aaecbf767f005c",
-      "story-73656c5ced4ba697",
-      "story-aeea870445785e55",
-      "story-c3de2b9a5fc71ff5"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-45b1030339ac2703",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-16T07:52:44+09:00",
-     "decision": "attach",
-     "event_id": "story-aeea870445785e55",
-     "evidence": [
-      "issue-57d05d467873020d",
-      "issue-616c6b13d9f03cfa",
-      "issue-d5488ec8773bdc1a",
-      "issue-f3aaecbf767f005c",
-      "story-73656c5ced4ba697",
-      "story-aeea870445785e55",
-      "story-c3de2b9a5fc71ff5"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-45b1030339ac2703",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-16T07:52:44+09:00",
-     "decision": "merge",
-     "event_id": "thread-8af19edd71ae748c",
-     "evidence": [
-      "issue-57d05d467873020d",
-      "issue-616c6b13d9f03cfa",
-      "issue-d5488ec8773bdc1a",
-      "issue-f3aaecbf767f005c",
-      "story-73656c5ced4ba697",
-      "story-aeea870445785e55",
-      "story-c3de2b9a5fc71ff5"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-45b1030339ac2703",
-     "version": "thread-identity-v1"
-    },
-    {
-     "decided_at": "2026-12-16T07:52:44+09:00",
-     "decision": "merge",
-     "event_id": "thread-d6a1fa1d2a4befde",
-     "evidence": [
-      "issue-57d05d467873020d",
-      "issue-616c6b13d9f03cfa",
-      "issue-d5488ec8773bdc1a",
-      "issue-f3aaecbf767f005c",
-      "story-73656c5ced4ba697",
-      "story-aeea870445785e55",
-      "story-c3de2b9a5fc71ff5"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-45b1030339ac2703",
-     "version": "thread-identity-v1"
-    },
-    {
      "decided_at": "2026-12-16T10:11:56+09:00",
      "decision": "attach",
      "event_id": "issue-616c6b13d9f03cfa",
@@ -37196,6 +37392,96 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "merge",
+     "event_id": "thread-d6a1fa1d2a4befde",
+     "evidence": [
+      "issue-57d05d467873020d",
+      "issue-616c6b13d9f03cfa",
+      "issue-d5488ec8773bdc1a",
+      "issue-f3aaecbf767f005c",
+      "story-73656c5ced4ba697",
+      "story-aeea870445785e55",
+      "story-c3de2b9a5fc71ff5"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-45b1030339ac2703",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "issue-616c6b13d9f03cfa",
+     "evidence": [
+      "issue-57d05d467873020d",
+      "issue-616c6b13d9f03cfa",
+      "issue-d5488ec8773bdc1a",
+      "issue-f3aaecbf767f005c",
+      "story-73656c5ced4ba697",
+      "story-aeea870445785e55",
+      "story-c3de2b9a5fc71ff5"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-45b1030339ac2703",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "issue-d5488ec8773bdc1a",
+     "evidence": [
+      "issue-57d05d467873020d",
+      "issue-616c6b13d9f03cfa",
+      "issue-d5488ec8773bdc1a",
+      "issue-f3aaecbf767f005c",
+      "story-73656c5ced4ba697",
+      "story-aeea870445785e55",
+      "story-c3de2b9a5fc71ff5"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-45b1030339ac2703",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-aeea870445785e55",
+     "evidence": [
+      "issue-57d05d467873020d",
+      "issue-616c6b13d9f03cfa",
+      "issue-d5488ec8773bdc1a",
+      "issue-f3aaecbf767f005c",
+      "story-73656c5ced4ba697",
+      "story-aeea870445785e55",
+      "story-c3de2b9a5fc71ff5"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-45b1030339ac2703",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "merge",
+     "event_id": "thread-8af19edd71ae748c",
+     "evidence": [
+      "issue-57d05d467873020d",
+      "issue-616c6b13d9f03cfa",
+      "issue-d5488ec8773bdc1a",
+      "issue-f3aaecbf767f005c",
+      "story-73656c5ced4ba697",
+      "story-aeea870445785e55",
+      "story-c3de2b9a5fc71ff5"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-45b1030339ac2703",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "merge",
      "event_id": "thread-d6a1fa1d2a4befde",
      "evidence": [
@@ -38716,6 +39002,36 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "merge",
+     "event_id": "thread-c255848e087bc755",
+     "evidence": [
+      "issue-3b00d0a5a0199c0b",
+      "issue-5841f6b7706c0048",
+      "story-bf86e789c30dfb34",
+      "story-f5e7aea8f45b2128"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-4d2b6267593aff2f",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-f5e7aea8f45b2128",
+     "evidence": [
+      "issue-3b00d0a5a0199c0b",
+      "issue-5841f6b7706c0048",
+      "story-bf86e789c30dfb34",
+      "story-f5e7aea8f45b2128"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-4d2b6267593aff2f",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "merge",
      "event_id": "thread-c255848e087bc755",
      "evidence": [
@@ -40263,6 +40579,21 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "attach",
+     "event_id": "story-e317f8765b0d98e2",
+     "evidence": [
+      "issue-b817c7c00ad978ec",
+      "issue-c45a602bd034d8ae",
+      "story-b102c0c44bc0f2ba",
+      "story-e317f8765b0d98e2"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-54770df78559539b",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "attach",
      "event_id": "story-e317f8765b0d98e2",
      "evidence": [
@@ -42313,6 +42644,26 @@
      "reason": "이번 판정에서 같은 스토리로 보지 않았다",
      "thread_id": "thread-57da29a587d8ce6d",
      "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "story-775f706b6461e058",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-57da29a587d8ce6d",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "story-2194666f792a92bb",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-57da29a587d8ce6d",
+     "version": "thread-judge-v1"
     }
    ],
    "scope": {
@@ -42642,74 +42993,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-14T07:03:24+09:00",
-     "decision": "attach",
-     "event_id": "story-e953ef2351651b19",
-     "evidence": [
-      "story-3e8ffcf2b346c1e6",
-      "story-5658c290d3369b54",
-      "story-69d9c080311fad4b",
-      "story-71596a4c2e20ad56",
-      "story-bd711166efdeeefc",
-      "story-e953ef2351651b19"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-580656f5329c17d3",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-14T07:03:24+09:00",
-     "decision": "attach",
-     "event_id": "story-71596a4c2e20ad56",
-     "evidence": [
-      "story-3e8ffcf2b346c1e6",
-      "story-5658c290d3369b54",
-      "story-69d9c080311fad4b",
-      "story-71596a4c2e20ad56",
-      "story-bd711166efdeeefc",
-      "story-e953ef2351651b19"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-580656f5329c17d3",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-14T07:03:24+09:00",
-     "decision": "attach",
-     "event_id": "story-5658c290d3369b54",
-     "evidence": [
-      "story-3e8ffcf2b346c1e6",
-      "story-5658c290d3369b54",
-      "story-69d9c080311fad4b",
-      "story-71596a4c2e20ad56",
-      "story-bd711166efdeeefc",
-      "story-e953ef2351651b19"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-580656f5329c17d3",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-14T07:03:24+09:00",
-     "decision": "merge",
-     "event_id": "thread-7c9aa752c9e06e45",
-     "evidence": [
-      "story-3e8ffcf2b346c1e6",
-      "story-5658c290d3369b54",
-      "story-69d9c080311fad4b",
-      "story-71596a4c2e20ad56",
-      "story-bd711166efdeeefc",
-      "story-e953ef2351651b19"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-580656f5329c17d3",
-     "version": "thread-identity-v1"
-    },
-    {
      "decided_at": "2026-12-15T07:26:23+09:00",
      "decision": "attach",
      "event_id": "story-e953ef2351651b19",
@@ -43306,6 +43589,74 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "merge",
+     "event_id": "thread-7c9aa752c9e06e45",
+     "evidence": [
+      "story-3e8ffcf2b346c1e6",
+      "story-5658c290d3369b54",
+      "story-69d9c080311fad4b",
+      "story-71596a4c2e20ad56",
+      "story-bd711166efdeeefc",
+      "story-e953ef2351651b19"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-580656f5329c17d3",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-e953ef2351651b19",
+     "evidence": [
+      "story-3e8ffcf2b346c1e6",
+      "story-5658c290d3369b54",
+      "story-69d9c080311fad4b",
+      "story-71596a4c2e20ad56",
+      "story-bd711166efdeeefc",
+      "story-e953ef2351651b19"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-580656f5329c17d3",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-71596a4c2e20ad56",
+     "evidence": [
+      "story-3e8ffcf2b346c1e6",
+      "story-5658c290d3369b54",
+      "story-69d9c080311fad4b",
+      "story-71596a4c2e20ad56",
+      "story-bd711166efdeeefc",
+      "story-e953ef2351651b19"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-580656f5329c17d3",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-5658c290d3369b54",
+     "evidence": [
+      "story-3e8ffcf2b346c1e6",
+      "story-5658c290d3369b54",
+      "story-69d9c080311fad4b",
+      "story-71596a4c2e20ad56",
+      "story-bd711166efdeeefc",
+      "story-e953ef2351651b19"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-580656f5329c17d3",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "merge",
      "event_id": "thread-7c9aa752c9e06e45",
      "evidence": [
@@ -44028,26 +44379,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "issue-d0468add0e6e8f36",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-5ac80d57c88d8c37",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "story-73914fa5b8bbb317",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-5ac80d57c88d8c37",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-05T12:12:19+09:00",
      "decision": "detach",
      "event_id": "issue-d0468add0e6e8f36",
@@ -44419,6 +44750,26 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "story-73914fa5b8bbb317",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-5ac80d57c88d8c37",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "issue-d0468add0e6e8f36",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-5ac80d57c88d8c37",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "story-73914fa5b8bbb317",
      "evidence": [],
@@ -44478,34 +44829,6 @@
    ],
    "moved_to": "",
    "relations": [
-    {
-     "decided_at": "2026-12-07T05:55:06+09:00",
-     "decision": "attach",
-     "event_id": "issue-2bdc5f2fb94508de",
-     "evidence": [
-      "issue-2bdc5f2fb94508de",
-      "issue-9fd4c4e2ded65b09",
-      "story-b6a9932bed566e25"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-5acb9f70948efd33",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-07T05:55:06+09:00",
-     "decision": "merge",
-     "event_id": "thread-d729161d601cbf40",
-     "evidence": [
-      "issue-2bdc5f2fb94508de",
-      "issue-9fd4c4e2ded65b09",
-      "story-b6a9932bed566e25"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-5acb9f70948efd33",
-     "version": "thread-identity-v1"
-    },
     {
      "decided_at": "2026-12-08T07:24:10+09:00",
      "decision": "attach",
@@ -45066,6 +45389,34 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "merge",
+     "event_id": "thread-d729161d601cbf40",
+     "evidence": [
+      "issue-2bdc5f2fb94508de",
+      "issue-9fd4c4e2ded65b09",
+      "story-b6a9932bed566e25"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-5acb9f70948efd33",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "issue-2bdc5f2fb94508de",
+     "evidence": [
+      "issue-2bdc5f2fb94508de",
+      "issue-9fd4c4e2ded65b09",
+      "story-b6a9932bed566e25"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-5acb9f70948efd33",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "merge",
      "event_id": "thread-d729161d601cbf40",
      "evidence": [
@@ -46967,177 +47318,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-18T05:14:46+09:00",
-     "decision": "merge",
-     "event_id": "thread-984365c59bf23159",
-     "evidence": [
-      "issue-627ba69c29d4adc5",
-      "story-0fe1e5be66a5cb09",
-      "story-2024dfc3afba142c",
-      "story-23637045fa235993",
-      "story-4c6afc267c6bc350",
-      "story-4fd71807aabfb5ae",
-      "story-5277aaa44d58c710",
-      "story-627ba69c29d4adc5"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-5dbf6e540130abc5",
-     "version": "thread-identity-v1"
-    },
-    {
-     "decided_at": "2026-12-18T05:14:46+09:00",
-     "decision": "merge",
-     "event_id": "thread-9bdf55aede5eb187",
-     "evidence": [
-      "issue-627ba69c29d4adc5",
-      "story-0fe1e5be66a5cb09",
-      "story-2024dfc3afba142c",
-      "story-23637045fa235993",
-      "story-4c6afc267c6bc350",
-      "story-4fd71807aabfb5ae",
-      "story-5277aaa44d58c710",
-      "story-627ba69c29d4adc5"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-5dbf6e540130abc5",
-     "version": "thread-identity-v1"
-    },
-    {
-     "decided_at": "2026-12-18T05:14:46+09:00",
-     "decision": "merge",
-     "event_id": "thread-d205bec846a6e001",
-     "evidence": [
-      "issue-627ba69c29d4adc5",
-      "story-0fe1e5be66a5cb09",
-      "story-2024dfc3afba142c",
-      "story-23637045fa235993",
-      "story-4c6afc267c6bc350",
-      "story-4fd71807aabfb5ae",
-      "story-5277aaa44d58c710",
-      "story-627ba69c29d4adc5"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-5dbf6e540130abc5",
-     "version": "thread-identity-v1"
-    },
-    {
-     "decided_at": "2026-12-18T05:14:46+09:00",
-     "decision": "merge",
-     "event_id": "thread-d3e440290036d62c",
-     "evidence": [
-      "issue-627ba69c29d4adc5",
-      "story-0fe1e5be66a5cb09",
-      "story-2024dfc3afba142c",
-      "story-23637045fa235993",
-      "story-4c6afc267c6bc350",
-      "story-4fd71807aabfb5ae",
-      "story-5277aaa44d58c710",
-      "story-627ba69c29d4adc5"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-5dbf6e540130abc5",
-     "version": "thread-identity-v1"
-    },
-    {
-     "decided_at": "2026-12-19T07:25:12+09:00",
-     "decision": "attach",
-     "event_id": "story-5277aaa44d58c710",
-     "evidence": [
-      "issue-627ba69c29d4adc5",
-      "story-0fe1e5be66a5cb09",
-      "story-2024dfc3afba142c",
-      "story-23637045fa235993",
-      "story-4c6afc267c6bc350",
-      "story-4fd71807aabfb5ae",
-      "story-5277aaa44d58c710",
-      "story-627ba69c29d4adc5"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-5dbf6e540130abc5",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-19T07:25:12+09:00",
-     "decision": "attach",
-     "event_id": "story-77f943b6f74f4e27",
-     "evidence": [
-      "issue-627ba69c29d4adc5",
-      "story-0fe1e5be66a5cb09",
-      "story-2024dfc3afba142c",
-      "story-23637045fa235993",
-      "story-4c6afc267c6bc350",
-      "story-4fd71807aabfb5ae",
-      "story-5277aaa44d58c710",
-      "story-627ba69c29d4adc5"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-5dbf6e540130abc5",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-19T07:25:12+09:00",
-     "decision": "attach",
-     "event_id": "issue-627ba69c29d4adc5",
-     "evidence": [
-      "issue-627ba69c29d4adc5",
-      "story-0fe1e5be66a5cb09",
-      "story-2024dfc3afba142c",
-      "story-23637045fa235993",
-      "story-4c6afc267c6bc350",
-      "story-4fd71807aabfb5ae",
-      "story-5277aaa44d58c710",
-      "story-627ba69c29d4adc5"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-5dbf6e540130abc5",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-19T07:25:12+09:00",
-     "decision": "attach",
-     "event_id": "story-f69c839a824cf47d",
-     "evidence": [
-      "issue-627ba69c29d4adc5",
-      "story-0fe1e5be66a5cb09",
-      "story-2024dfc3afba142c",
-      "story-23637045fa235993",
-      "story-4c6afc267c6bc350",
-      "story-4fd71807aabfb5ae",
-      "story-5277aaa44d58c710",
-      "story-627ba69c29d4adc5"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-5dbf6e540130abc5",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-19T07:25:12+09:00",
-     "decision": "attach",
-     "event_id": "story-b8e4b625d105b29b",
-     "evidence": [
-      "issue-627ba69c29d4adc5",
-      "story-0fe1e5be66a5cb09",
-      "story-2024dfc3afba142c",
-      "story-23637045fa235993",
-      "story-4c6afc267c6bc350",
-      "story-4fd71807aabfb5ae",
-      "story-5277aaa44d58c710",
-      "story-627ba69c29d4adc5"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-5dbf6e540130abc5",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-19T07:25:12+09:00",
      "decision": "merge",
      "event_id": "thread-984365c59bf23159",
@@ -47709,6 +47889,177 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "merge",
+     "event_id": "thread-d3e440290036d62c",
+     "evidence": [
+      "issue-627ba69c29d4adc5",
+      "story-0fe1e5be66a5cb09",
+      "story-2024dfc3afba142c",
+      "story-23637045fa235993",
+      "story-4c6afc267c6bc350",
+      "story-4fd71807aabfb5ae",
+      "story-5277aaa44d58c710",
+      "story-627ba69c29d4adc5"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-5dbf6e540130abc5",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-5277aaa44d58c710",
+     "evidence": [
+      "issue-627ba69c29d4adc5",
+      "story-0fe1e5be66a5cb09",
+      "story-2024dfc3afba142c",
+      "story-23637045fa235993",
+      "story-4c6afc267c6bc350",
+      "story-4fd71807aabfb5ae",
+      "story-5277aaa44d58c710",
+      "story-627ba69c29d4adc5"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-5dbf6e540130abc5",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-77f943b6f74f4e27",
+     "evidence": [
+      "issue-627ba69c29d4adc5",
+      "story-0fe1e5be66a5cb09",
+      "story-2024dfc3afba142c",
+      "story-23637045fa235993",
+      "story-4c6afc267c6bc350",
+      "story-4fd71807aabfb5ae",
+      "story-5277aaa44d58c710",
+      "story-627ba69c29d4adc5"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-5dbf6e540130abc5",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "issue-627ba69c29d4adc5",
+     "evidence": [
+      "issue-627ba69c29d4adc5",
+      "story-0fe1e5be66a5cb09",
+      "story-2024dfc3afba142c",
+      "story-23637045fa235993",
+      "story-4c6afc267c6bc350",
+      "story-4fd71807aabfb5ae",
+      "story-5277aaa44d58c710",
+      "story-627ba69c29d4adc5"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-5dbf6e540130abc5",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-f69c839a824cf47d",
+     "evidence": [
+      "issue-627ba69c29d4adc5",
+      "story-0fe1e5be66a5cb09",
+      "story-2024dfc3afba142c",
+      "story-23637045fa235993",
+      "story-4c6afc267c6bc350",
+      "story-4fd71807aabfb5ae",
+      "story-5277aaa44d58c710",
+      "story-627ba69c29d4adc5"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-5dbf6e540130abc5",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-b8e4b625d105b29b",
+     "evidence": [
+      "issue-627ba69c29d4adc5",
+      "story-0fe1e5be66a5cb09",
+      "story-2024dfc3afba142c",
+      "story-23637045fa235993",
+      "story-4c6afc267c6bc350",
+      "story-4fd71807aabfb5ae",
+      "story-5277aaa44d58c710",
+      "story-627ba69c29d4adc5"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-5dbf6e540130abc5",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "merge",
+     "event_id": "thread-984365c59bf23159",
+     "evidence": [
+      "issue-627ba69c29d4adc5",
+      "story-0fe1e5be66a5cb09",
+      "story-2024dfc3afba142c",
+      "story-23637045fa235993",
+      "story-4c6afc267c6bc350",
+      "story-4fd71807aabfb5ae",
+      "story-5277aaa44d58c710",
+      "story-627ba69c29d4adc5"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-5dbf6e540130abc5",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "merge",
+     "event_id": "thread-9bdf55aede5eb187",
+     "evidence": [
+      "issue-627ba69c29d4adc5",
+      "story-0fe1e5be66a5cb09",
+      "story-2024dfc3afba142c",
+      "story-23637045fa235993",
+      "story-4c6afc267c6bc350",
+      "story-4fd71807aabfb5ae",
+      "story-5277aaa44d58c710",
+      "story-627ba69c29d4adc5"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-5dbf6e540130abc5",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "merge",
+     "event_id": "thread-d205bec846a6e001",
+     "evidence": [
+      "issue-627ba69c29d4adc5",
+      "story-0fe1e5be66a5cb09",
+      "story-2024dfc3afba142c",
+      "story-23637045fa235993",
+      "story-4c6afc267c6bc350",
+      "story-4fd71807aabfb5ae",
+      "story-5277aaa44d58c710",
+      "story-627ba69c29d4adc5"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-5dbf6e540130abc5",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "merge",
      "event_id": "thread-d3e440290036d62c",
      "evidence": [
@@ -48485,24 +48836,25 @@
   "thread-5e949b28e7e6ac2a": {
    "anchor_event_id": "story-3d0e9259f5fb1aba",
    "entity_ids": [
+    "dukovany",
     "khnp"
    ],
    "event_ids": [
     "story-3d0e9259f5fb1aba",
-    "story-eca57efc3c3e84d2"
+    "story-e730ac1298490463"
    ],
    "first_seen": "2026-09-19",
    "identity_evidence": [
     "story-3d0e9259f5fb1aba",
-    "story-eca57efc3c3e84d2"
+    "story-e730ac1298490463"
    ],
    "identity_origin": "inherited",
-   "last_seen": "2026-10-20",
+   "last_seen": "2026-10-30",
    "links": [
     {
      "from": "story-3d0e9259f5fb1aba",
-     "relationship": "stage_progress",
-     "to": "story-eca57efc3c3e84d2"
+     "relationship": "same_matter",
+     "to": "story-e730ac1298490463"
     }
    ],
    "moved_to": "",
@@ -48747,6 +49099,19 @@
      "reason": "이번 판정에서 같은 스토리로 보지 않았다",
      "thread_id": "thread-5e949b28e7e6ac2a",
      "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-e730ac1298490463",
+     "evidence": [
+      "story-3d0e9259f5fb1aba",
+      "story-e730ac1298490463"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-5e949b28e7e6ac2a",
+     "version": "thread-judge-v1"
     }
    ],
    "scope": {
@@ -48757,10 +49122,12 @@
     "includes": {
      "actions": [],
      "entity_ids": [
+      "dukovany",
       "khnp"
      ],
      "event_families": [
-      "policy_decision"
+      "policy_decision",
+      "corporate_move"
      ],
      "units": []
     }
@@ -49084,16 +49451,6 @@
    ],
    "moved_to": "",
    "relations": [
-    {
-     "decided_at": "2026-11-20T06:07:58+09:00",
-     "decision": "detach",
-     "event_id": "story-c437e5bbe337d46e",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-60d5814c68118798",
-     "version": "thread-judge-v1"
-    },
     {
      "decided_at": "2026-11-21T05:37:25+09:00",
      "decision": "detach",
@@ -49483,6 +49840,16 @@
      "reason": "이번 판정에서 같은 스토리로 보지 않았다",
      "thread_id": "thread-60d5814c68118798",
      "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "story-c437e5bbe337d46e",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-60d5814c68118798",
+     "version": "thread-judge-v1"
     }
    ],
    "scope": {
@@ -49761,38 +50128,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-05T10:13:40+09:00",
-     "decision": "attach",
-     "event_id": "story-5f68b58b2fb338e3",
-     "evidence": [
-      "issue-77d8daff243063a0",
-      "issue-d080a8fb0f8f4da1",
-      "story-5f68b58b2fb338e3",
-      "story-81e2617ab946402b",
-      "story-d94e9ac00f32e619"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-61ff5cf49cb1ad3c",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-05T10:13:40+09:00",
-     "decision": "merge",
-     "event_id": "thread-f4862628fa0ff35e",
-     "evidence": [
-      "issue-77d8daff243063a0",
-      "issue-d080a8fb0f8f4da1",
-      "story-5f68b58b2fb338e3",
-      "story-81e2617ab946402b",
-      "story-d94e9ac00f32e619"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-61ff5cf49cb1ad3c",
-     "version": "thread-identity-v1"
-    },
-    {
      "decided_at": "2026-12-05T12:12:19+09:00",
      "decision": "attach",
      "event_id": "story-5f68b58b2fb338e3",
@@ -50386,6 +50721,38 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "merge",
+     "event_id": "thread-f4862628fa0ff35e",
+     "evidence": [
+      "issue-77d8daff243063a0",
+      "issue-d080a8fb0f8f4da1",
+      "story-5f68b58b2fb338e3",
+      "story-81e2617ab946402b",
+      "story-d94e9ac00f32e619"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-61ff5cf49cb1ad3c",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-5f68b58b2fb338e3",
+     "evidence": [
+      "issue-77d8daff243063a0",
+      "issue-d080a8fb0f8f4da1",
+      "story-5f68b58b2fb338e3",
+      "story-81e2617ab946402b",
+      "story-d94e9ac00f32e619"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-61ff5cf49cb1ad3c",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "merge",
      "event_id": "thread-f4862628fa0ff35e",
      "evidence": [
@@ -51462,6 +51829,19 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "attach",
+     "event_id": "story-0f591b7ea1223b31",
+     "evidence": [
+      "story-0d0a3aa2c95561c2",
+      "story-0f591b7ea1223b31"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-6687d2be5d699a4a",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "attach",
      "event_id": "story-0f591b7ea1223b31",
      "evidence": [
@@ -54943,9 +55323,10 @@
    ],
    "first_seen": "2026-08-24",
    "identity_evidence": [
-    "issue-17910c0d4b3680c7"
+    "issue-17910c0d4b3680c7",
+    "issue-86c1aede76ec3cc6"
    ],
-   "identity_origin": "minted",
+   "identity_origin": "inherited",
    "last_seen": "2026-12-22",
    "links": [
     {
@@ -55304,6 +55685,16 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "story-83244884e53b5562",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-709272e914d62163",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "story-83244884e53b5562",
      "evidence": [],
@@ -59237,26 +59628,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "issue-527b59fbfa3806a7",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-785519e4d0b0081e",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "issue-cad8f7d2c2d3c640",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-785519e4d0b0081e",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-05T12:12:19+09:00",
      "decision": "detach",
      "event_id": "issue-527b59fbfa3806a7",
@@ -59628,6 +59999,26 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "issue-cad8f7d2c2d3c640",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-785519e4d0b0081e",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "issue-527b59fbfa3806a7",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-785519e4d0b0081e",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "issue-cad8f7d2c2d3c640",
      "evidence": [],
@@ -59714,36 +60105,6 @@
    ],
    "moved_to": "",
    "relations": [
-    {
-     "decided_at": "2026-11-23T04:56:56+09:00",
-     "decision": "merge",
-     "event_id": "thread-7a1e2df8b6cd5fc8",
-     "evidence": [
-      "issue-42c963e3c0ee7aa3",
-      "issue-5976e83faefed3d5",
-      "story-139400d3cfa3db9f",
-      "story-eab1acc56964ea11"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-785d1b255034fa90",
-     "version": "thread-identity-v1"
-    },
-    {
-     "decided_at": "2026-11-24T05:16:11+09:00",
-     "decision": "attach",
-     "event_id": "story-139400d3cfa3db9f",
-     "evidence": [
-      "issue-42c963e3c0ee7aa3",
-      "issue-5976e83faefed3d5",
-      "story-139400d3cfa3db9f",
-      "story-eab1acc56964ea11"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-785d1b255034fa90",
-     "version": "thread-judge-v1"
-    },
     {
      "decided_at": "2026-11-24T05:16:11+09:00",
      "decision": "merge",
@@ -60370,6 +60731,42 @@
      "reason": "first_seen 이 이른 쪽이 주소를 가진다",
      "thread_id": "thread-785d1b255034fa90",
      "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-6000eb6a34efba72",
+     "evidence": [
+      "story-242ac2ad82f1fa62",
+      "story-546ff1104f5728a1",
+      "story-6000eb6a34efba72",
+      "story-817e78759f6c2a84",
+      "story-ea3cd0e3c5ec410e",
+      "story-eab1acc56964ea11",
+      "story-fd25e45439412aeb"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-785d1b255034fa90",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "merge",
+     "event_id": "thread-c34e79c4034a9529",
+     "evidence": [
+      "story-242ac2ad82f1fa62",
+      "story-546ff1104f5728a1",
+      "story-6000eb6a34efba72",
+      "story-817e78759f6c2a84",
+      "story-ea3cd0e3c5ec410e",
+      "story-eab1acc56964ea11",
+      "story-fd25e45439412aeb"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-785d1b255034fa90",
+     "version": "thread-identity-v1"
     }
    ],
    "scope": {
@@ -60588,6 +60985,16 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "story-695f6dbbf28db5df",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-78ea078815c5e119",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "story-695f6dbbf28db5df",
      "evidence": [],
@@ -61554,26 +61961,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "story-dbc2743e407e894e",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-7bf036608b52d057",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "story-349fee0c20bfbf28",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-7bf036608b52d057",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-05T12:12:19+09:00",
      "decision": "detach",
      "event_id": "story-dbc2743e407e894e",
@@ -61945,6 +62332,26 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "story-349fee0c20bfbf28",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-7bf036608b52d057",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "story-dbc2743e407e894e",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-7bf036608b52d057",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "story-349fee0c20bfbf28",
      "evidence": [],
@@ -62789,34 +63196,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-05T10:13:40+09:00",
-     "decision": "attach",
-     "event_id": "story-661b1150fb0281ea",
-     "evidence": [
-      "issue-3b2beac3f62235b6",
-      "story-1e3ed167a54e1e9b",
-      "story-661b1150fb0281ea"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-7ed9c938d1bd5449",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-05T10:13:40+09:00",
-     "decision": "merge",
-     "event_id": "thread-bfba492e9edbd4fc",
-     "evidence": [
-      "issue-3b2beac3f62235b6",
-      "story-1e3ed167a54e1e9b",
-      "story-661b1150fb0281ea"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-7ed9c938d1bd5449",
-     "version": "thread-identity-v1"
-    },
-    {
      "decided_at": "2026-12-05T12:12:19+09:00",
      "decision": "attach",
      "event_id": "story-661b1150fb0281ea",
@@ -63336,6 +63715,34 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "merge",
+     "event_id": "thread-bfba492e9edbd4fc",
+     "evidence": [
+      "issue-3b2beac3f62235b6",
+      "story-1e3ed167a54e1e9b",
+      "story-661b1150fb0281ea"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-7ed9c938d1bd5449",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-661b1150fb0281ea",
+     "evidence": [
+      "issue-3b2beac3f62235b6",
+      "story-1e3ed167a54e1e9b",
+      "story-661b1150fb0281ea"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-7ed9c938d1bd5449",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "merge",
      "event_id": "thread-bfba492e9edbd4fc",
      "evidence": [
@@ -64339,102 +64746,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-16T10:11:56+09:00",
-     "decision": "attach",
-     "event_id": "issue-d5c99163163d6cfe",
-     "evidence": [
-      "issue-d5c99163163d6cfe",
-      "story-14abbebf6bb0a431",
-      "story-198277cd2a64d1ea",
-      "story-8670d0ff62f2c4a6",
-      "story-af8af4bdd8b01640"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-81f404f1be9ed8e8",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-16T10:11:56+09:00",
-     "decision": "attach",
-     "event_id": "story-af8af4bdd8b01640",
-     "evidence": [
-      "issue-d5c99163163d6cfe",
-      "story-14abbebf6bb0a431",
-      "story-198277cd2a64d1ea",
-      "story-8670d0ff62f2c4a6",
-      "story-af8af4bdd8b01640"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-81f404f1be9ed8e8",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-16T10:11:56+09:00",
-     "decision": "merge",
-     "event_id": "thread-a7c783e9f0d034bb",
-     "evidence": [
-      "issue-d5c99163163d6cfe",
-      "story-14abbebf6bb0a431",
-      "story-198277cd2a64d1ea",
-      "story-8670d0ff62f2c4a6",
-      "story-af8af4bdd8b01640"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-81f404f1be9ed8e8",
-     "version": "thread-identity-v1"
-    },
-    {
-     "decided_at": "2026-12-16T10:11:56+09:00",
-     "decision": "merge",
-     "event_id": "thread-e993e46637bc1b47",
-     "evidence": [
-      "issue-d5c99163163d6cfe",
-      "story-14abbebf6bb0a431",
-      "story-198277cd2a64d1ea",
-      "story-8670d0ff62f2c4a6",
-      "story-af8af4bdd8b01640"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-81f404f1be9ed8e8",
-     "version": "thread-identity-v1"
-    },
-    {
-     "decided_at": "2026-12-17T07:28:40+09:00",
-     "decision": "attach",
-     "event_id": "story-14abbebf6bb0a431",
-     "evidence": [
-      "issue-d5c99163163d6cfe",
-      "story-14abbebf6bb0a431",
-      "story-198277cd2a64d1ea",
-      "story-8670d0ff62f2c4a6",
-      "story-af8af4bdd8b01640"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-81f404f1be9ed8e8",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-17T07:28:40+09:00",
-     "decision": "attach",
-     "event_id": "story-8670d0ff62f2c4a6",
-     "evidence": [
-      "issue-d5c99163163d6cfe",
-      "story-14abbebf6bb0a431",
-      "story-198277cd2a64d1ea",
-      "story-8670d0ff62f2c4a6",
-      "story-af8af4bdd8b01640"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-81f404f1be9ed8e8",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-17T07:28:40+09:00",
      "decision": "attach",
      "event_id": "issue-d5c99163163d6cfe",
@@ -64964,6 +65275,102 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "merge",
+     "event_id": "thread-e993e46637bc1b47",
+     "evidence": [
+      "issue-d5c99163163d6cfe",
+      "story-14abbebf6bb0a431",
+      "story-198277cd2a64d1ea",
+      "story-8670d0ff62f2c4a6",
+      "story-af8af4bdd8b01640"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-81f404f1be9ed8e8",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-14abbebf6bb0a431",
+     "evidence": [
+      "issue-d5c99163163d6cfe",
+      "story-14abbebf6bb0a431",
+      "story-198277cd2a64d1ea",
+      "story-8670d0ff62f2c4a6",
+      "story-af8af4bdd8b01640"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-81f404f1be9ed8e8",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-8670d0ff62f2c4a6",
+     "evidence": [
+      "issue-d5c99163163d6cfe",
+      "story-14abbebf6bb0a431",
+      "story-198277cd2a64d1ea",
+      "story-8670d0ff62f2c4a6",
+      "story-af8af4bdd8b01640"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-81f404f1be9ed8e8",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "issue-d5c99163163d6cfe",
+     "evidence": [
+      "issue-d5c99163163d6cfe",
+      "story-14abbebf6bb0a431",
+      "story-198277cd2a64d1ea",
+      "story-8670d0ff62f2c4a6",
+      "story-af8af4bdd8b01640"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-81f404f1be9ed8e8",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-af8af4bdd8b01640",
+     "evidence": [
+      "issue-d5c99163163d6cfe",
+      "story-14abbebf6bb0a431",
+      "story-198277cd2a64d1ea",
+      "story-8670d0ff62f2c4a6",
+      "story-af8af4bdd8b01640"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-81f404f1be9ed8e8",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "merge",
+     "event_id": "thread-a7c783e9f0d034bb",
+     "evidence": [
+      "issue-d5c99163163d6cfe",
+      "story-14abbebf6bb0a431",
+      "story-198277cd2a64d1ea",
+      "story-8670d0ff62f2c4a6",
+      "story-af8af4bdd8b01640"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-81f404f1be9ed8e8",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "merge",
      "event_id": "thread-e993e46637bc1b47",
      "evidence": [
@@ -66900,54 +67307,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-10T04:37:35+09:00",
-     "decision": "merge",
-     "event_id": "thread-b7e5146694cc0b4c",
-     "evidence": [
-      "issue-1182253279c464e4",
-      "issue-15e2626e3102dcd5",
-      "issue-457aa2e1b508d72c",
-      "issue-562a6126b2b20d7b",
-      "story-01acc8eed83096ec"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-87aeb0c721547d83",
-     "version": "thread-identity-v1"
-    },
-    {
-     "decided_at": "2026-12-11T04:49:05+09:00",
-     "decision": "attach",
-     "event_id": "issue-1182253279c464e4",
-     "evidence": [
-      "issue-1182253279c464e4",
-      "issue-15e2626e3102dcd5",
-      "issue-457aa2e1b508d72c",
-      "issue-562a6126b2b20d7b",
-      "story-01acc8eed83096ec"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-87aeb0c721547d83",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-11T04:49:05+09:00",
-     "decision": "attach",
-     "event_id": "issue-562a6126b2b20d7b",
-     "evidence": [
-      "issue-1182253279c464e4",
-      "issue-15e2626e3102dcd5",
-      "issue-457aa2e1b508d72c",
-      "issue-562a6126b2b20d7b",
-      "story-01acc8eed83096ec"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-87aeb0c721547d83",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-11T04:49:05+09:00",
      "decision": "merge",
      "event_id": "thread-b7e5146694cc0b4c",
@@ -67525,6 +67884,54 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "merge",
+     "event_id": "thread-b7e5146694cc0b4c",
+     "evidence": [
+      "issue-1182253279c464e4",
+      "issue-15e2626e3102dcd5",
+      "issue-457aa2e1b508d72c",
+      "issue-562a6126b2b20d7b",
+      "story-01acc8eed83096ec"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-87aeb0c721547d83",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "issue-1182253279c464e4",
+     "evidence": [
+      "issue-1182253279c464e4",
+      "issue-15e2626e3102dcd5",
+      "issue-457aa2e1b508d72c",
+      "issue-562a6126b2b20d7b",
+      "story-01acc8eed83096ec"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-87aeb0c721547d83",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "issue-562a6126b2b20d7b",
+     "evidence": [
+      "issue-1182253279c464e4",
+      "issue-15e2626e3102dcd5",
+      "issue-457aa2e1b508d72c",
+      "issue-562a6126b2b20d7b",
+      "story-01acc8eed83096ec"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-87aeb0c721547d83",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "merge",
      "event_id": "thread-b7e5146694cc0b4c",
      "evidence": [
@@ -70157,6 +70564,16 @@
      "reason": "이번 판정에서 같은 스토리로 보지 않았다",
      "thread_id": "thread-8aaf92eaa8a7b946",
      "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "story-cdafcc8ca14b489b",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-8aaf92eaa8a7b946",
+     "version": "thread-judge-v1"
     }
    ],
    "scope": {
@@ -70653,16 +71070,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-11-21T07:07:25+09:00",
-     "decision": "detach",
-     "event_id": "story-27fee8f8b36222cf",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-8af19edd71ae748c",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-11-22T04:36:16+09:00",
      "decision": "detach",
      "event_id": "story-27fee8f8b36222cf",
@@ -71044,6 +71451,16 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "story-27fee8f8b36222cf",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-8af19edd71ae748c",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "story-27fee8f8b36222cf",
      "evidence": [],
@@ -71917,25 +72334,6 @@
     {
      "decided_at": "2026-11-27T08:28:53+09:00",
      "decision": "attach",
-     "event_id": "issue-05da702fed62250a",
-     "evidence": [
-      "issue-0412d08712c9a60e",
-      "issue-05da702fed62250a",
-      "issue-074e1d56020a919b",
-      "issue-a3e13685ce3cf3f9",
-      "issue-ad1dfc1516ce97b7",
-      "issue-bd1c124b246d63a9",
-      "issue-f7fb3d73512b4f68",
-      "story-0427146f06883f7f"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-8d5cf200c8530d8b",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-11-27T08:28:53+09:00",
-     "decision": "attach",
      "event_id": "story-9a5b1e174d0f721a",
      "evidence": [
       "issue-0412d08712c9a60e",
@@ -72601,6 +72999,16 @@
      "reason": "이번 판정에서 같은 스토리로 보지 않았다",
      "thread_id": "thread-8d5cf200c8530d8b",
      "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "story-0427146f06883f7f",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-8d5cf200c8530d8b",
+     "version": "thread-judge-v1"
     }
    ],
    "scope": {
@@ -73180,6 +73588,20 @@
      "reason": "스토리가 합쳐졌다",
      "thread_id": "thread-8f19cb28e3e82b30",
      "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-b3579f3700fb48c6",
+     "evidence": [
+      "issue-84a5608d9f94d86e",
+      "story-5c50898b0b0760b2",
+      "story-b3579f3700fb48c6"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-8f19cb28e3e82b30",
+     "version": "thread-judge-v1"
     }
    ],
    "scope": {
@@ -73236,36 +73658,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-10T04:37:35+09:00",
-     "decision": "detach",
-     "event_id": "story-fbd73d44c5f2d4f3",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-8fe8b2a82a430fd4",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-11T04:49:05+09:00",
-     "decision": "detach",
-     "event_id": "issue-d5f14a4cd0093d3c",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-8fe8b2a82a430fd4",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-11T04:49:05+09:00",
-     "decision": "detach",
-     "event_id": "issue-847628d41db4bfcc",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-8fe8b2a82a430fd4",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-11T04:49:05+09:00",
      "decision": "detach",
      "event_id": "story-fbd73d44c5f2d4f3",
@@ -73627,6 +74019,36 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "story-fbd73d44c5f2d4f3",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-8fe8b2a82a430fd4",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "issue-d5f14a4cd0093d3c",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-8fe8b2a82a430fd4",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "issue-847628d41db4bfcc",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-8fe8b2a82a430fd4",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "story-fbd73d44c5f2d4f3",
      "evidence": [],
@@ -74072,25 +74494,6 @@
    ],
    "moved_to": "",
    "relations": [
-    {
-     "decided_at": "2026-11-24T05:16:11+09:00",
-     "decision": "attach",
-     "event_id": "issue-147ece88607645c4",
-     "evidence": [
-      "issue-147ece88607645c4",
-      "issue-40c55eaaa3e1c6e4",
-      "issue-747d0b07ad5d7e48",
-      "issue-89c42f8dd386dc31",
-      "issue-e0c2d46c6a2b5c2a",
-      "story-210a47ec520bb0a6",
-      "story-2eba66f067fdc974",
-      "story-3e186048416f071c"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-9218375ad64119a8",
-     "version": "thread-judge-v1"
-    },
     {
      "decided_at": "2026-11-24T05:16:11+09:00",
      "decision": "attach",
@@ -74716,6 +75119,20 @@
      "reason": "스토리가 합쳐졌다",
      "thread_id": "thread-9218375ad64119a8",
      "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-9af72c1f7069a074",
+     "evidence": [
+      "story-2eba66f067fdc974",
+      "story-9af72c1f7069a074",
+      "story-afa0cf52daa8ec64"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-9218375ad64119a8",
+     "version": "thread-judge-v1"
     }
    ],
    "scope": {
@@ -75022,26 +75439,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "issue-a587d096a9a94b15",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-93f0c2e63d2f32cb",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "issue-c0f630a0bffe6168",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-93f0c2e63d2f32cb",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-05T12:12:19+09:00",
      "decision": "detach",
      "event_id": "issue-a587d096a9a94b15",
@@ -75413,6 +75810,26 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "issue-c0f630a0bffe6168",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-93f0c2e63d2f32cb",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "issue-a587d096a9a94b15",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-93f0c2e63d2f32cb",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "issue-c0f630a0bffe6168",
      "evidence": [],
@@ -76465,6 +76882,32 @@
      "reason": "first_seen 이 이른 쪽이 주소를 가진다",
      "thread_id": "thread-954484c1a44413ee",
      "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-973cc162e4eef8de",
+     "evidence": [
+      "story-8e9d5796992b6b5d",
+      "story-973cc162e4eef8de"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-954484c1a44413ee",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "merge",
+     "event_id": "thread-d6b2164f9b2ff466",
+     "evidence": [
+      "story-8e9d5796992b6b5d",
+      "story-973cc162e4eef8de"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-954484c1a44413ee",
+     "version": "thread-identity-v1"
     }
    ],
    "scope": {
@@ -76568,156 +77011,6 @@
    ],
    "moved_to": "",
    "relations": [
-    {
-     "decided_at": "2026-12-13T07:17:02+09:00",
-     "decision": "merge",
-     "event_id": "thread-fee3c2f6f306914c",
-     "evidence": [
-      "issue-148e5eeace655917",
-      "issue-756c2e6e80bbd36e",
-      "issue-8087dd0c3497cc5f",
-      "issue-9a7b23e4ae5be6f3",
-      "issue-da9a4893cdd4761d",
-      "story-1d74182367b0750c",
-      "story-274511da46688793",
-      "story-caef49e6fcaeb916"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-95ca554f1054d9fe",
-     "version": "thread-identity-v1"
-    },
-    {
-     "decided_at": "2026-12-14T07:03:24+09:00",
-     "decision": "attach",
-     "event_id": "story-ebb0ac6f0e821152",
-     "evidence": [
-      "issue-148e5eeace655917",
-      "issue-756c2e6e80bbd36e",
-      "issue-8087dd0c3497cc5f",
-      "issue-9a7b23e4ae5be6f3",
-      "issue-da9a4893cdd4761d",
-      "story-1d74182367b0750c",
-      "story-274511da46688793",
-      "story-caef49e6fcaeb916"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-95ca554f1054d9fe",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-14T07:03:24+09:00",
-     "decision": "merge",
-     "event_id": "thread-fee3c2f6f306914c",
-     "evidence": [
-      "issue-148e5eeace655917",
-      "issue-756c2e6e80bbd36e",
-      "issue-8087dd0c3497cc5f",
-      "issue-9a7b23e4ae5be6f3",
-      "issue-da9a4893cdd4761d",
-      "story-1d74182367b0750c",
-      "story-274511da46688793",
-      "story-caef49e6fcaeb916"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-95ca554f1054d9fe",
-     "version": "thread-identity-v1"
-    },
-    {
-     "decided_at": "2026-12-15T07:26:23+09:00",
-     "decision": "attach",
-     "event_id": "story-ebb0ac6f0e821152",
-     "evidence": [
-      "issue-148e5eeace655917",
-      "issue-756c2e6e80bbd36e",
-      "issue-8087dd0c3497cc5f",
-      "issue-9a7b23e4ae5be6f3",
-      "issue-da9a4893cdd4761d",
-      "story-1d74182367b0750c",
-      "story-274511da46688793",
-      "story-caef49e6fcaeb916"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-95ca554f1054d9fe",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-15T07:26:23+09:00",
-     "decision": "merge",
-     "event_id": "thread-fee3c2f6f306914c",
-     "evidence": [
-      "issue-148e5eeace655917",
-      "issue-756c2e6e80bbd36e",
-      "issue-8087dd0c3497cc5f",
-      "issue-9a7b23e4ae5be6f3",
-      "issue-da9a4893cdd4761d",
-      "story-1d74182367b0750c",
-      "story-274511da46688793",
-      "story-caef49e6fcaeb916"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-95ca554f1054d9fe",
-     "version": "thread-identity-v1"
-    },
-    {
-     "decided_at": "2026-12-16T07:52:44+09:00",
-     "decision": "attach",
-     "event_id": "issue-7025587664fd73f5",
-     "evidence": [
-      "issue-148e5eeace655917",
-      "issue-7025587664fd73f5",
-      "issue-756c2e6e80bbd36e",
-      "issue-8087dd0c3497cc5f",
-      "issue-9a7b23e4ae5be6f3",
-      "issue-da9a4893cdd4761d",
-      "story-caef49e6fcaeb916"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-95ca554f1054d9fe",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-16T07:52:44+09:00",
-     "decision": "merge",
-     "event_id": "thread-5e2b62feefa0b1c1",
-     "evidence": [
-      "issue-148e5eeace655917",
-      "issue-7025587664fd73f5",
-      "issue-756c2e6e80bbd36e",
-      "issue-8087dd0c3497cc5f",
-      "issue-9a7b23e4ae5be6f3",
-      "issue-da9a4893cdd4761d",
-      "story-caef49e6fcaeb916"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-95ca554f1054d9fe",
-     "version": "thread-identity-v1"
-    },
-    {
-     "decided_at": "2026-12-17T07:28:40+09:00",
-     "decision": "attach",
-     "event_id": "story-1d74182367b0750c",
-     "evidence": [
-      "issue-148e5eeace655917",
-      "issue-756c2e6e80bbd36e",
-      "issue-8087dd0c3497cc5f",
-      "issue-9a7b23e4ae5be6f3",
-      "issue-da9a4893cdd4761d",
-      "story-1d74182367b0750c",
-      "story-caef49e6fcaeb916",
-      "story-ebb0ac6f0e821152"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-95ca554f1054d9fe",
-     "version": "thread-judge-v1"
-    },
     {
      "decided_at": "2026-12-17T07:28:40+09:00",
      "decision": "attach",
@@ -77325,6 +77618,158 @@
      "reason": "first_seen 이 이른 쪽이 주소를 가진다",
      "thread_id": "thread-95ca554f1054d9fe",
      "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "issue-6a25f94bf83612cd",
+     "evidence": [
+      "issue-6a25f94bf83612cd",
+      "issue-737df86cf04543b5",
+      "issue-8087dd0c3497cc5f",
+      "issue-da9a4893cdd4761d",
+      "issue-dc1e6a30e09ccefd",
+      "story-6abecf0e1542a9e5",
+      "story-8aef586f4736bf27",
+      "story-b97c22bb9cfd168d"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-95ca554f1054d9fe",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "issue-737df86cf04543b5",
+     "evidence": [
+      "issue-6a25f94bf83612cd",
+      "issue-737df86cf04543b5",
+      "issue-8087dd0c3497cc5f",
+      "issue-da9a4893cdd4761d",
+      "issue-dc1e6a30e09ccefd",
+      "story-6abecf0e1542a9e5",
+      "story-8aef586f4736bf27",
+      "story-b97c22bb9cfd168d"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-95ca554f1054d9fe",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "issue-dc1e6a30e09ccefd",
+     "evidence": [
+      "issue-6a25f94bf83612cd",
+      "issue-737df86cf04543b5",
+      "issue-8087dd0c3497cc5f",
+      "issue-da9a4893cdd4761d",
+      "issue-dc1e6a30e09ccefd",
+      "story-6abecf0e1542a9e5",
+      "story-8aef586f4736bf27",
+      "story-b97c22bb9cfd168d"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-95ca554f1054d9fe",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-e3337315de9c0677",
+     "evidence": [
+      "issue-6a25f94bf83612cd",
+      "issue-737df86cf04543b5",
+      "issue-8087dd0c3497cc5f",
+      "issue-da9a4893cdd4761d",
+      "issue-dc1e6a30e09ccefd",
+      "story-6abecf0e1542a9e5",
+      "story-8aef586f4736bf27",
+      "story-b97c22bb9cfd168d"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-95ca554f1054d9fe",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-6abecf0e1542a9e5",
+     "evidence": [
+      "issue-6a25f94bf83612cd",
+      "issue-737df86cf04543b5",
+      "issue-8087dd0c3497cc5f",
+      "issue-da9a4893cdd4761d",
+      "issue-dc1e6a30e09ccefd",
+      "story-6abecf0e1542a9e5",
+      "story-8aef586f4736bf27",
+      "story-b97c22bb9cfd168d"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-95ca554f1054d9fe",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-c3385d89bd3acd6d",
+     "evidence": [
+      "issue-6a25f94bf83612cd",
+      "issue-737df86cf04543b5",
+      "issue-8087dd0c3497cc5f",
+      "issue-da9a4893cdd4761d",
+      "issue-dc1e6a30e09ccefd",
+      "story-6abecf0e1542a9e5",
+      "story-8aef586f4736bf27",
+      "story-b97c22bb9cfd168d"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-95ca554f1054d9fe",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-8aef586f4736bf27",
+     "evidence": [
+      "issue-6a25f94bf83612cd",
+      "issue-737df86cf04543b5",
+      "issue-8087dd0c3497cc5f",
+      "issue-da9a4893cdd4761d",
+      "issue-dc1e6a30e09ccefd",
+      "story-6abecf0e1542a9e5",
+      "story-8aef586f4736bf27",
+      "story-b97c22bb9cfd168d"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-95ca554f1054d9fe",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "merge",
+     "event_id": "thread-f1807034380e0867",
+     "evidence": [
+      "issue-6a25f94bf83612cd",
+      "issue-737df86cf04543b5",
+      "issue-8087dd0c3497cc5f",
+      "issue-da9a4893cdd4761d",
+      "issue-dc1e6a30e09ccefd",
+      "story-6abecf0e1542a9e5",
+      "story-8aef586f4736bf27",
+      "story-b97c22bb9cfd168d"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-95ca554f1054d9fe",
+     "version": "thread-identity-v1"
     }
    ],
    "scope": {
@@ -77721,6 +78166,26 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "story-8a867a169bd1c597",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-97b68c4d2ea06813",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "story-ed0a6f14d1662d18",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-97b68c4d2ea06813",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "story-8a867a169bd1c597",
      "evidence": [],
@@ -78424,19 +78889,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-11-21T05:37:25+09:00",
-     "decision": "attach",
-     "event_id": "story-f69c839a824cf47d",
-     "evidence": [
-      "story-4604ab5a46cccc5e",
-      "story-f69c839a824cf47d"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-984365c59bf23159",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-11-22T04:36:16+09:00",
      "decision": "detach",
      "event_id": "story-4604ab5a46cccc5e",
@@ -78818,6 +79270,16 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "story-4604ab5a46cccc5e",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-984365c59bf23159",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "story-4604ab5a46cccc5e",
      "evidence": [],
@@ -79246,51 +79708,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-10T04:37:35+09:00",
-     "decision": "merge",
-     "event_id": "thread-ba7c4962cfce86ed",
-     "evidence": [
-      "issue-17feaa64491a40f8",
-      "issue-267f758041b9a4ca",
-      "issue-b55e201374267ece",
-      "story-17feaa64491a40f8"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-9a6c34f5160f26bc",
-     "version": "thread-identity-v1"
-    },
-    {
-     "decided_at": "2026-12-11T04:49:05+09:00",
-     "decision": "attach",
-     "event_id": "issue-17feaa64491a40f8",
-     "evidence": [
-      "issue-17feaa64491a40f8",
-      "issue-267f758041b9a4ca",
-      "issue-b55e201374267ece",
-      "story-17feaa64491a40f8"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-9a6c34f5160f26bc",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-11T04:49:05+09:00",
-     "decision": "attach",
-     "event_id": "story-17feaa64491a40f8",
-     "evidence": [
-      "issue-17feaa64491a40f8",
-      "issue-267f758041b9a4ca",
-      "issue-b55e201374267ece",
-      "story-17feaa64491a40f8"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-9a6c34f5160f26bc",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-11T04:49:05+09:00",
      "decision": "merge",
      "event_id": "thread-ba7c4962cfce86ed",
@@ -79832,6 +80249,51 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "merge",
+     "event_id": "thread-ba7c4962cfce86ed",
+     "evidence": [
+      "issue-17feaa64491a40f8",
+      "issue-267f758041b9a4ca",
+      "issue-b55e201374267ece",
+      "story-17feaa64491a40f8"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-9a6c34f5160f26bc",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "issue-17feaa64491a40f8",
+     "evidence": [
+      "issue-17feaa64491a40f8",
+      "issue-267f758041b9a4ca",
+      "issue-b55e201374267ece",
+      "story-17feaa64491a40f8"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-9a6c34f5160f26bc",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-17feaa64491a40f8",
+     "evidence": [
+      "issue-17feaa64491a40f8",
+      "issue-267f758041b9a4ca",
+      "issue-b55e201374267ece",
+      "story-17feaa64491a40f8"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-9a6c34f5160f26bc",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "merge",
      "event_id": "thread-ba7c4962cfce86ed",
      "evidence": [
@@ -79939,107 +80401,6 @@
    ],
    "moved_to": "",
    "relations": [
-    {
-     "decided_at": "2026-11-05T07:15:14+09:00",
-     "decision": "detach",
-     "event_id": "story-99ab97555b65e3c6",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-9ab04d354d6a5b7a",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-11-06T04:31:48+09:00",
-     "decision": "detach",
-     "event_id": "story-99ab97555b65e3c6",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-9ab04d354d6a5b7a",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-11-07T07:22:22+09:00",
-     "decision": "attach",
-     "event_id": "story-1cc6b947ca792a7f",
-     "evidence": [
-      "story-1cc6b947ca792a7f",
-      "story-99ab97555b65e3c6"
-     ],
-     "method": "thread_judge",
-     "reason": "판정이 같은 스토리로 보았다",
-     "thread_id": "thread-9ab04d354d6a5b7a",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-11-20T06:07:58+09:00",
-     "decision": "attach",
-     "event_id": "story-bd2498541be4605f",
-     "evidence": [
-      "story-99ab97555b65e3c6",
-      "story-bd2498541be4605f"
-     ],
-     "method": "thread_judge",
-     "reason": "판정이 같은 스토리로 보았다",
-     "thread_id": "thread-9ab04d354d6a5b7a",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-11-21T05:37:25+09:00",
-     "decision": "detach",
-     "event_id": "story-99ab97555b65e3c6",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-9ab04d354d6a5b7a",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-11-21T07:07:25+09:00",
-     "decision": "attach",
-     "event_id": "story-cc3d72dc836c7750",
-     "evidence": [
-      "story-614dcae9e8cd7ed9",
-      "story-99ab97555b65e3c6",
-      "story-cc3d72dc836c7750",
-      "story-d969d850e7f67797"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-9ab04d354d6a5b7a",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-11-21T07:07:25+09:00",
-     "decision": "attach",
-     "event_id": "story-d969d850e7f67797",
-     "evidence": [
-      "story-614dcae9e8cd7ed9",
-      "story-99ab97555b65e3c6",
-      "story-cc3d72dc836c7750",
-      "story-d969d850e7f67797"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-9ab04d354d6a5b7a",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-11-21T07:07:25+09:00",
-     "decision": "attach",
-     "event_id": "story-614dcae9e8cd7ed9",
-     "evidence": [
-      "story-614dcae9e8cd7ed9",
-      "story-99ab97555b65e3c6",
-      "story-cc3d72dc836c7750",
-      "story-d969d850e7f67797"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-9ab04d354d6a5b7a",
-     "version": "thread-judge-v1"
-    },
     {
      "decided_at": "2026-11-21T07:07:25+09:00",
      "decision": "merge",
@@ -80565,6 +80926,158 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "merge",
+     "event_id": "thread-f033c52f85bd8be2",
+     "evidence": [
+      "story-41033e13a41d325f",
+      "story-683924cb9e18f5bb",
+      "story-6d6f7b59bc8bf19e",
+      "story-99ab97555b65e3c6",
+      "story-b2040ca721749870",
+      "story-bd2498541be4605f",
+      "story-db76354d77501438",
+      "story-e3ad2d1fb57ec0e5"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-9ab04d354d6a5b7a",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-683924cb9e18f5bb",
+     "evidence": [
+      "story-41033e13a41d325f",
+      "story-683924cb9e18f5bb",
+      "story-6d6f7b59bc8bf19e",
+      "story-99ab97555b65e3c6",
+      "story-b2040ca721749870",
+      "story-bd2498541be4605f",
+      "story-db76354d77501438",
+      "story-e3ad2d1fb57ec0e5"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-9ab04d354d6a5b7a",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-e3ad2d1fb57ec0e5",
+     "evidence": [
+      "story-41033e13a41d325f",
+      "story-683924cb9e18f5bb",
+      "story-6d6f7b59bc8bf19e",
+      "story-99ab97555b65e3c6",
+      "story-b2040ca721749870",
+      "story-bd2498541be4605f",
+      "story-db76354d77501438",
+      "story-e3ad2d1fb57ec0e5"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-9ab04d354d6a5b7a",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-6d6f7b59bc8bf19e",
+     "evidence": [
+      "story-41033e13a41d325f",
+      "story-683924cb9e18f5bb",
+      "story-6d6f7b59bc8bf19e",
+      "story-99ab97555b65e3c6",
+      "story-b2040ca721749870",
+      "story-bd2498541be4605f",
+      "story-db76354d77501438",
+      "story-e3ad2d1fb57ec0e5"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-9ab04d354d6a5b7a",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-41033e13a41d325f",
+     "evidence": [
+      "story-41033e13a41d325f",
+      "story-683924cb9e18f5bb",
+      "story-6d6f7b59bc8bf19e",
+      "story-99ab97555b65e3c6",
+      "story-b2040ca721749870",
+      "story-bd2498541be4605f",
+      "story-db76354d77501438",
+      "story-e3ad2d1fb57ec0e5"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-9ab04d354d6a5b7a",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-99ab97555b65e3c6",
+     "evidence": [
+      "story-41033e13a41d325f",
+      "story-683924cb9e18f5bb",
+      "story-6d6f7b59bc8bf19e",
+      "story-99ab97555b65e3c6",
+      "story-b2040ca721749870",
+      "story-bd2498541be4605f",
+      "story-db76354d77501438",
+      "story-e3ad2d1fb57ec0e5"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-9ab04d354d6a5b7a",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-ed60fd35e0cb682a",
+     "evidence": [
+      "story-41033e13a41d325f",
+      "story-683924cb9e18f5bb",
+      "story-6d6f7b59bc8bf19e",
+      "story-99ab97555b65e3c6",
+      "story-b2040ca721749870",
+      "story-bd2498541be4605f",
+      "story-db76354d77501438",
+      "story-e3ad2d1fb57ec0e5"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-9ab04d354d6a5b7a",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "merge",
+     "event_id": "thread-ab00402adcb586ea",
+     "evidence": [
+      "story-41033e13a41d325f",
+      "story-683924cb9e18f5bb",
+      "story-6d6f7b59bc8bf19e",
+      "story-99ab97555b65e3c6",
+      "story-b2040ca721749870",
+      "story-bd2498541be4605f",
+      "story-db76354d77501438",
+      "story-e3ad2d1fb57ec0e5"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-9ab04d354d6a5b7a",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "merge",
      "event_id": "thread-f033c52f85bd8be2",
      "evidence": [
@@ -81743,16 +82256,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-05T06:15:48+09:00",
-     "decision": "detach",
-     "event_id": "story-377fe68271be4d4f",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-9cb27397953cada7",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-05T07:08:29+09:00",
      "decision": "detach",
      "event_id": "story-d546ff33e810ffb9",
@@ -82134,6 +82637,16 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "story-d546ff33e810ffb9",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-9cb27397953cada7",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "story-d546ff33e810ffb9",
      "evidence": [],
@@ -82426,6 +82939,26 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "story-82ef4ec2066f58c8",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-9ccb51029ab981be",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "story-6bacc9324e6fe365",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-9ccb51029ab981be",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "story-82ef4ec2066f58c8",
      "evidence": [],
@@ -83549,63 +84082,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-11-24T10:12:53+09:00",
-     "decision": "merge",
-     "event_id": "thread-e5df86bbf96e07e2",
-     "evidence": [
-      "issue-dd8ca4a208e8745c",
-      "story-015ebdcde220bd7e",
-      "story-540d0db6d7f27ed7",
-      "story-676079a6309ac357",
-      "story-6941d977e91ff43b",
-      "story-7a2f767931f11036",
-      "story-a44c4d2703e324a1",
-      "story-afac0f147faf133c"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-a1214bf8ac033dd6",
-     "version": "thread-identity-v1"
-    },
-    {
-     "decided_at": "2026-11-25T04:49:42+09:00",
-     "decision": "attach",
-     "event_id": "story-540d0db6d7f27ed7",
-     "evidence": [
-      "story-7a2f767931f11036"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-a1214bf8ac033dd6",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-11-26T05:04:31+09:00",
-     "decision": "attach",
-     "event_id": "story-540d0db6d7f27ed7",
-     "evidence": [
-      "story-540d0db6d7f27ed7",
-      "story-7a2f767931f11036"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-a1214bf8ac033dd6",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-11-27T08:28:53+09:00",
-     "decision": "attach",
-     "event_id": "story-540d0db6d7f27ed7",
-     "evidence": [
-      "story-540d0db6d7f27ed7",
-      "story-7a2f767931f11036"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-a1214bf8ac033dd6",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-11-28T06:56:56+09:00",
      "decision": "attach",
      "event_id": "story-540d0db6d7f27ed7",
@@ -84238,6 +84714,82 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "merge",
+     "event_id": "thread-e5df86bbf96e07e2",
+     "evidence": [
+      "issue-ae1881fd98d4b999",
+      "issue-dd8ca4a208e8745c",
+      "story-015ebdcde220bd7e",
+      "story-4601273053d2e580",
+      "story-540d0db6d7f27ed7",
+      "story-6941d977e91ff43b",
+      "story-a44c4d2703e324a1",
+      "story-afac0f147faf133c"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-a1214bf8ac033dd6",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "issue-ae1881fd98d4b999",
+     "evidence": [
+      "issue-ae1881fd98d4b999",
+      "issue-dd8ca4a208e8745c",
+      "story-015ebdcde220bd7e",
+      "story-4601273053d2e580",
+      "story-540d0db6d7f27ed7",
+      "story-6941d977e91ff43b",
+      "story-a44c4d2703e324a1",
+      "story-afac0f147faf133c"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-a1214bf8ac033dd6",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-540d0db6d7f27ed7",
+     "evidence": [
+      "issue-ae1881fd98d4b999",
+      "issue-dd8ca4a208e8745c",
+      "story-015ebdcde220bd7e",
+      "story-4601273053d2e580",
+      "story-540d0db6d7f27ed7",
+      "story-6941d977e91ff43b",
+      "story-a44c4d2703e324a1",
+      "story-afac0f147faf133c"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-a1214bf8ac033dd6",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-4601273053d2e580",
+     "evidence": [
+      "issue-ae1881fd98d4b999",
+      "issue-dd8ca4a208e8745c",
+      "story-015ebdcde220bd7e",
+      "story-4601273053d2e580",
+      "story-540d0db6d7f27ed7",
+      "story-6941d977e91ff43b",
+      "story-a44c4d2703e324a1",
+      "story-afac0f147faf133c"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-a1214bf8ac033dd6",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "merge",
      "event_id": "thread-e5df86bbf96e07e2",
      "evidence": [
@@ -85109,6 +85661,21 @@
      "reason": "스토리가 합쳐졌다",
      "thread_id": "thread-a1f6bba0262f575b",
      "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-d793c1b7b8c06295",
+     "evidence": [
+      "story-498180393c058995",
+      "story-4c72df21fde87f87",
+      "story-53bce9fe9fcb6487",
+      "story-d793c1b7b8c06295"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-a1f6bba0262f575b",
+     "version": "thread-judge-v1"
     }
    ],
    "scope": {
@@ -85477,6 +86044,36 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "attach",
+     "event_id": "story-c2ad535f490ec665",
+     "evidence": [
+      "issue-99ab97555b65e3c6",
+      "story-1cc6b947ca792a7f",
+      "story-493c617e1ba8d70c",
+      "story-c2ad535f490ec665"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-a2a084b4b47a303b",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-493c617e1ba8d70c",
+     "evidence": [
+      "issue-99ab97555b65e3c6",
+      "story-1cc6b947ca792a7f",
+      "story-493c617e1ba8d70c",
+      "story-c2ad535f490ec665"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-a2a084b4b47a303b",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "attach",
      "event_id": "story-c2ad535f490ec665",
      "evidence": [
@@ -86614,26 +87211,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "issue-4e6a1d2c0301a4d0",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-a4e6d6c8e459da3d",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "issue-89a559f17ff440e3",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-a4e6d6c8e459da3d",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-05T12:12:19+09:00",
      "decision": "detach",
      "event_id": "issue-4e6a1d2c0301a4d0",
@@ -87005,6 +87582,26 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "issue-89a559f17ff440e3",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-a4e6d6c8e459da3d",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "issue-4e6a1d2c0301a4d0",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-a4e6d6c8e459da3d",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "issue-89a559f17ff440e3",
      "evidence": [],
@@ -87081,6 +87678,16 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "story-7d604ab595035fb4",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-a4f62cd395c51af9",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "story-7d604ab595035fb4",
      "evidence": [],
@@ -87250,26 +87857,6 @@
    ],
    "moved_to": "",
    "relations": [
-    {
-     "decided_at": "2026-12-07T05:55:06+09:00",
-     "decision": "detach",
-     "event_id": "story-4bf343a0fd9c3d08",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-a619eabbe12f33c2",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-07T05:55:06+09:00",
-     "decision": "detach",
-     "event_id": "story-6e5a74da875c14ed",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-a619eabbe12f33c2",
-     "version": "thread-judge-v1"
-    },
     {
      "decided_at": "2026-12-08T07:24:10+09:00",
      "decision": "detach",
@@ -87858,6 +88445,40 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "merge",
+     "event_id": "thread-eaaf5c301494a28c",
+     "evidence": [
+      "story-686dd56a0788308d",
+      "story-6e5a74da875c14ed",
+      "story-7c9c771d323666cc",
+      "story-91e8184be74ce6a6",
+      "story-928476255ca47852",
+      "story-f3213d555f9b9f44"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-a619eabbe12f33c2",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-91e8184be74ce6a6",
+     "evidence": [
+      "story-686dd56a0788308d",
+      "story-6e5a74da875c14ed",
+      "story-7c9c771d323666cc",
+      "story-91e8184be74ce6a6",
+      "story-928476255ca47852",
+      "story-f3213d555f9b9f44"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-a619eabbe12f33c2",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "merge",
      "event_id": "thread-eaaf5c301494a28c",
      "evidence": [
@@ -91578,26 +92199,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "story-8a4787f6f9b21f3b",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-af20a2f707713963",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "story-064c34cfad2c8142",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-af20a2f707713963",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-05T12:12:19+09:00",
      "decision": "detach",
      "event_id": "story-8a4787f6f9b21f3b",
@@ -91969,6 +92570,26 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "story-064c34cfad2c8142",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-af20a2f707713963",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "story-8a4787f6f9b21f3b",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-af20a2f707713963",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "story-064c34cfad2c8142",
      "evidence": [],
@@ -93757,59 +94378,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-11T04:49:05+09:00",
-     "decision": "merge",
-     "event_id": "thread-d5dedde18b3f4af1",
-     "evidence": [
-      "story-0f591b7ea1223b31",
-      "story-3438314039050dee",
-      "story-35cdc875abed895f",
-      "story-493c617e1ba8d70c",
-      "story-570c9a25e0825e54",
-      "story-973cc162e4eef8de"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-b0f72af3e715f5c0",
-     "version": "thread-identity-v1"
-    },
-    {
-     "decided_at": "2026-12-11T04:49:05+09:00",
-     "decision": "merge",
-     "event_id": "thread-d6b2164f9b2ff466",
-     "evidence": [
-      "story-0f591b7ea1223b31",
-      "story-3438314039050dee",
-      "story-35cdc875abed895f",
-      "story-493c617e1ba8d70c",
-      "story-570c9a25e0825e54",
-      "story-973cc162e4eef8de"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-b0f72af3e715f5c0",
-     "version": "thread-identity-v1"
-    },
-    {
-     "decided_at": "2026-12-12T07:30:00+09:00",
-     "decision": "attach",
-     "event_id": "story-2969954994be36e3",
-     "evidence": [
-      "story-0c0fa5337c8bf144",
-      "story-0f16b8dd47c2d4fa",
-      "story-2969954994be36e3",
-      "story-3438314039050dee",
-      "story-35cdc875abed895f",
-      "story-554d7d851904288c",
-      "story-570c9a25e0825e54",
-      "story-5b6800e87ec40aa0"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-b0f72af3e715f5c0",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-12T07:30:00+09:00",
      "decision": "attach",
      "event_id": "story-35cdc875abed895f",
@@ -94486,6 +95054,63 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "merge",
+     "event_id": "thread-d5dedde18b3f4af1",
+     "evidence": [
+      "story-0c0fa5337c8bf144",
+      "story-0f16b8dd47c2d4fa",
+      "story-2969954994be36e3",
+      "story-3438314039050dee",
+      "story-35cdc875abed895f",
+      "story-554d7d851904288c",
+      "story-570c9a25e0825e54",
+      "story-5b6800e87ec40aa0"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-b0f72af3e715f5c0",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-35cdc875abed895f",
+     "evidence": [
+      "story-0c0fa5337c8bf144",
+      "story-0f16b8dd47c2d4fa",
+      "story-2969954994be36e3",
+      "story-3438314039050dee",
+      "story-35cdc875abed895f",
+      "story-554d7d851904288c",
+      "story-570c9a25e0825e54",
+      "story-5b6800e87ec40aa0"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-b0f72af3e715f5c0",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-570c9a25e0825e54",
+     "evidence": [
+      "story-0c0fa5337c8bf144",
+      "story-0f16b8dd47c2d4fa",
+      "story-2969954994be36e3",
+      "story-3438314039050dee",
+      "story-35cdc875abed895f",
+      "story-554d7d851904288c",
+      "story-570c9a25e0825e54",
+      "story-5b6800e87ec40aa0"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-b0f72af3e715f5c0",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "merge",
      "event_id": "thread-d5dedde18b3f4af1",
      "evidence": [
@@ -96280,25 +96905,6 @@
     {
      "decided_at": "2026-12-13T07:17:02+09:00",
      "decision": "attach",
-     "event_id": "story-110514064e83212b",
-     "evidence": [
-      "issue-02a4ae90b447d0fb",
-      "issue-5b0c7f1f9010565a",
-      "issue-89c42f8dd386dc31",
-      "issue-aafd59741b95cafa",
-      "issue-e40a9585f266cf82",
-      "story-110514064e83212b",
-      "story-224aef821c084125",
-      "story-722ed86936a79077"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-b31f9a9f37a6e3ec",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-13T07:17:02+09:00",
-     "decision": "attach",
      "event_id": "issue-5b0c7f1f9010565a",
      "evidence": [
       "issue-02a4ae90b447d0fb",
@@ -96984,6 +97590,16 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "story-b060dc8eee7a9c24",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-b31f9a9f37a6e3ec",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "story-b060dc8eee7a9c24",
      "evidence": [],
@@ -99949,16 +100565,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-11-21T07:07:25+09:00",
-     "decision": "detach",
-     "event_id": "issue-f6af92cf5882fd6d",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-bfba492e9edbd4fc",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-11-22T04:36:16+09:00",
      "decision": "detach",
      "event_id": "issue-f6af92cf5882fd6d",
@@ -100340,6 +100946,16 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "issue-f6af92cf5882fd6d",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-bfba492e9edbd4fc",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "issue-f6af92cf5882fd6d",
      "evidence": [],
@@ -101068,6 +101684,16 @@
      "reason": "이번 판정에서 같은 스토리로 보지 않았다",
      "thread_id": "thread-c255848e087bc755",
      "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "story-2afbe141bb18600e",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-c255848e087bc755",
+     "version": "thread-judge-v1"
     }
    ],
    "scope": {
@@ -101336,6 +101962,16 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "story-4fa710f2cc9bf142",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-c34e79c4034a9529",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "story-4fa710f2cc9bf142",
      "evidence": [],
@@ -101619,6 +102255,26 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "story-21c1d22a24cd2130",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-c39dd407394d457c",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "story-ff819064262f4b7d",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-c39dd407394d457c",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "story-21c1d22a24cd2130",
      "evidence": [],
@@ -101958,26 +102614,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "story-7842c412d267fd49",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-c41f3601fa181ff6",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "story-6e004c963673b311",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-c41f3601fa181ff6",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-05T12:12:19+09:00",
      "decision": "detach",
      "event_id": "story-7842c412d267fd49",
@@ -102349,6 +102985,26 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "story-6e004c963673b311",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-c41f3601fa181ff6",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "story-7842c412d267fd49",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-c41f3601fa181ff6",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "story-6e004c963673b311",
      "evidence": [],
@@ -102594,9 +103250,10 @@
    ],
    "first_seen": "2026-08-04",
    "identity_evidence": [
-    "issue-1083651fbe12c37b"
+    "issue-1083651fbe12c37b",
+    "story-ca6e1b2ee581d590"
    ],
-   "identity_origin": "minted",
+   "identity_origin": "inherited",
    "last_seen": "2026-10-31",
    "links": [
     {
@@ -102821,26 +103478,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "issue-78926903156f16fa",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-c5762c665b04391c",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "issue-176b1c2fe840d724",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-c5762c665b04391c",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-05T12:12:19+09:00",
      "decision": "detach",
      "event_id": "issue-78926903156f16fa",
@@ -103212,6 +103849,26 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "issue-176b1c2fe840d724",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-c5762c665b04391c",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "issue-78926903156f16fa",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-c5762c665b04391c",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "issue-176b1c2fe840d724",
      "evidence": [],
@@ -103262,26 +103919,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "story-44aee445afd6ac8f",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-c5aa470f61d8445b",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "story-01930a372cb46c36",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-c5aa470f61d8445b",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-05T12:12:19+09:00",
      "decision": "detach",
      "event_id": "story-44aee445afd6ac8f",
@@ -103653,6 +104290,26 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "story-01930a372cb46c36",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-c5aa470f61d8445b",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "story-44aee445afd6ac8f",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-c5aa470f61d8445b",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "story-01930a372cb46c36",
      "evidence": [],
@@ -105189,44 +105846,6 @@
    "relations": [
     {
      "decided_at": "2026-12-07T05:55:06+09:00",
-     "decision": "attach",
-     "event_id": "issue-076036e9576007bc",
-     "evidence": [
-      "issue-076036e9576007bc",
-      "issue-3c3357d444dad489",
-      "issue-4d4464de943be9a8",
-      "issue-726ce5e20cdd473d",
-      "issue-86025b5da7ff3e53",
-      "issue-b445f28b575da231",
-      "story-4c9acb05e565646d",
-      "story-bbc7b1d19ffb0c94"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-c9d314260c44013f",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-07T05:55:06+09:00",
-     "decision": "attach",
-     "event_id": "issue-86025b5da7ff3e53",
-     "evidence": [
-      "issue-076036e9576007bc",
-      "issue-3c3357d444dad489",
-      "issue-4d4464de943be9a8",
-      "issue-726ce5e20cdd473d",
-      "issue-86025b5da7ff3e53",
-      "issue-b445f28b575da231",
-      "story-4c9acb05e565646d",
-      "story-bbc7b1d19ffb0c94"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-c9d314260c44013f",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-07T05:55:06+09:00",
      "decision": "merge",
      "event_id": "thread-e7c52bbe3ff4ae51",
      "evidence": [
@@ -105906,6 +106525,40 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "merge",
+     "event_id": "thread-e7c52bbe3ff4ae51",
+     "evidence": [
+      "issue-076036e9576007bc",
+      "issue-4d4464de943be9a8",
+      "issue-726ce5e20cdd473d",
+      "issue-b445f28b575da231",
+      "story-4c9acb05e565646d",
+      "story-bbc7b1d19ffb0c94"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-c9d314260c44013f",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "issue-076036e9576007bc",
+     "evidence": [
+      "issue-076036e9576007bc",
+      "issue-4d4464de943be9a8",
+      "issue-726ce5e20cdd473d",
+      "issue-b445f28b575da231",
+      "story-4c9acb05e565646d",
+      "story-bbc7b1d19ffb0c94"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-c9d314260c44013f",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "merge",
      "event_id": "thread-e7c52bbe3ff4ae51",
      "evidence": [
@@ -106799,19 +107452,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-11-25T04:49:42+09:00",
-     "decision": "attach",
-     "event_id": "story-03e750bdec0ed533",
-     "evidence": [
-      "story-03e750bdec0ed533",
-      "story-87c6c33c04c22365"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-cd4a5fe6880b25d7",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-11-26T05:04:31+09:00",
      "decision": "attach",
      "event_id": "story-03e750bdec0ed533",
@@ -107355,6 +107995,22 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "attach",
+     "event_id": "story-03e750bdec0ed533",
+     "evidence": [
+      "story-03e750bdec0ed533",
+      "story-042fc0e7413798cc",
+      "story-0b3947cb1515b5d8",
+      "story-1e1e399e2ed85445",
+      "story-87c6c33c04c22365"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-cd4a5fe6880b25d7",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "attach",
      "event_id": "story-03e750bdec0ed533",
      "evidence": [
@@ -108791,20 +109447,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-11-21T07:07:25+09:00",
-     "decision": "attach",
-     "event_id": "issue-70d1f81f9e374d0f",
-     "evidence": [
-      "issue-70d1f81f9e374d0f",
-      "issue-7dbf106fb2b38b3f",
-      "issue-ebf7dd57b9741653"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-ce0d08e95c95bf8e",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-11-22T04:36:16+09:00",
      "decision": "attach",
      "event_id": "issue-70d1f81f9e374d0f",
@@ -109338,6 +109980,20 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "attach",
+     "event_id": "issue-70d1f81f9e374d0f",
+     "evidence": [
+      "issue-70d1f81f9e374d0f",
+      "issue-7dbf106fb2b38b3f",
+      "issue-ebf7dd57b9741653"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-ce0d08e95c95bf8e",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "attach",
      "event_id": "issue-70d1f81f9e374d0f",
      "evidence": [
@@ -110458,19 +111114,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-11-21T07:07:25+09:00",
-     "decision": "attach",
-     "event_id": "story-14bed64cf0baf3f5",
-     "evidence": [
-      "story-14bed64cf0baf3f5",
-      "story-362f6541c79b3cf7"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-d0d45debfeba15a2",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-11-22T04:36:16+09:00",
      "decision": "attach",
      "event_id": "story-14bed64cf0baf3f5",
@@ -110966,6 +111609,19 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "attach",
+     "event_id": "story-14bed64cf0baf3f5",
+     "evidence": [
+      "story-14bed64cf0baf3f5",
+      "story-362f6541c79b3cf7"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-d0d45debfeba15a2",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "attach",
      "event_id": "story-14bed64cf0baf3f5",
      "evidence": [
@@ -112305,16 +112961,6 @@
     {
      "decided_at": "2026-11-01T04:37:29+09:00",
      "decision": "detach",
-     "event_id": "issue-cad7ad5a754410fe",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-d3e440290036d62c",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-11-01T04:37:29+09:00",
-     "decision": "detach",
      "event_id": "story-77f943b6f74f4e27",
      "evidence": [],
      "method": "thread_judge",
@@ -112797,6 +113443,16 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "story-4d843455c05d868f",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-d3e440290036d62c",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "story-4d843455c05d868f",
      "evidence": [],
@@ -114351,34 +115007,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-05T10:13:40+09:00",
-     "decision": "attach",
-     "event_id": "story-5074c0196cff452b",
-     "evidence": [
-      "issue-462922938027d990",
-      "story-5074c0196cff452b",
-      "story-ee825d5d16e29df3"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-d761fab184a4b97d",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-05T10:13:40+09:00",
-     "decision": "merge",
-     "event_id": "thread-e88f5e3c4dacb70a",
-     "evidence": [
-      "issue-462922938027d990",
-      "story-5074c0196cff452b",
-      "story-ee825d5d16e29df3"
-     ],
-     "method": "thread_identity",
-     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
-     "thread_id": "thread-d761fab184a4b97d",
-     "version": "thread-identity-v1"
-    },
-    {
      "decided_at": "2026-12-05T12:12:19+09:00",
      "decision": "attach",
      "event_id": "story-5074c0196cff452b",
@@ -114898,6 +115526,34 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "merge",
+     "event_id": "thread-e88f5e3c4dacb70a",
+     "evidence": [
+      "issue-462922938027d990",
+      "story-5074c0196cff452b",
+      "story-ee825d5d16e29df3"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-d761fab184a4b97d",
+     "version": "thread-identity-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-5074c0196cff452b",
+     "evidence": [
+      "issue-462922938027d990",
+      "story-5074c0196cff452b",
+      "story-ee825d5d16e29df3"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-d761fab184a4b97d",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "merge",
      "event_id": "thread-e88f5e3c4dacb70a",
      "evidence": [
@@ -116539,26 +117195,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "issue-53c3e58995054339",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-dafe117565f2980a",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "issue-f20992e2e97d00e7",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-dafe117565f2980a",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-05T12:12:19+09:00",
      "decision": "detach",
      "event_id": "issue-53c3e58995054339",
@@ -116930,6 +117566,26 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "issue-f20992e2e97d00e7",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-dafe117565f2980a",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "issue-53c3e58995054339",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-dafe117565f2980a",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "issue-f20992e2e97d00e7",
      "evidence": [],
@@ -117483,6 +118139,42 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "attach",
+     "event_id": "story-6911565f71fb8446",
+     "evidence": [
+      "story-3f5d78931fa31362"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-dd2d465fcff08a75",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-3f5d78931fa31362",
+     "evidence": [
+      "story-3f5d78931fa31362"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-dd2d465fcff08a75",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-c1cd2ea97a8c8bbd",
+     "evidence": [
+      "story-3f5d78931fa31362"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-dd2d465fcff08a75",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "attach",
      "event_id": "story-6911565f71fb8446",
      "evidence": [
@@ -121823,27 +122515,64 @@
   "thread-e47dad25d286758c": {
    "anchor_event_id": "issue-8223afcb92f21518",
    "entity_ids": [
+    "doosan",
     "dukovany",
     "iaea",
     "khnp",
-    "nssc"
+    "nssc",
+    "team-korea"
    ],
    "event_ids": [
     "issue-8223afcb92f21518",
-    "story-89c1ce7ebf89478f"
+    "story-89c1ce7ebf89478f",
+    "story-6cb7fa154c8c53f7",
+    "story-bb5be47ba3fd8a11",
+    "story-e78317b0b3d11e27",
+    "story-51cbbbc46deae70d",
+    "story-508b8524eb822150"
    ],
    "first_seen": "2026-08-09",
    "identity_evidence": [
     "issue-8223afcb92f21518",
-    "story-89c1ce7ebf89478f"
+    "story-508b8524eb822150",
+    "story-51cbbbc46deae70d",
+    "story-6cb7fa154c8c53f7",
+    "story-89c1ce7ebf89478f",
+    "story-bb5be47ba3fd8a11",
+    "story-e78317b0b3d11e27"
    ],
-   "identity_origin": "inherited",
-   "last_seen": "2026-10-02",
+   "identity_origin": "merged",
+   "last_seen": "2026-11-18",
    "links": [
     {
      "from": "issue-8223afcb92f21518",
      "relationship": "cause_effect",
      "to": "story-89c1ce7ebf89478f"
+    },
+    {
+     "from": "story-89c1ce7ebf89478f",
+     "relationship": "same_matter",
+     "to": "story-6cb7fa154c8c53f7"
+    },
+    {
+     "from": "story-6cb7fa154c8c53f7",
+     "relationship": "stage_progress",
+     "to": "story-bb5be47ba3fd8a11"
+    },
+    {
+     "from": "story-bb5be47ba3fd8a11",
+     "relationship": "same_matter",
+     "to": "story-e78317b0b3d11e27"
+    },
+    {
+     "from": "story-e78317b0b3d11e27",
+     "relationship": "same_matter",
+     "to": "story-51cbbbc46deae70d"
+    },
+    {
+     "from": "story-51cbbbc46deae70d",
+     "relationship": "stage_progress",
+     "to": "story-508b8524eb822150"
     }
    ],
    "moved_to": "",
@@ -122002,6 +122731,114 @@
      "reason": "판정이 같은 스토리로 보았다",
      "thread_id": "thread-e47dad25d286758c",
      "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-6cb7fa154c8c53f7",
+     "evidence": [
+      "issue-8223afcb92f21518",
+      "story-508b8524eb822150",
+      "story-51cbbbc46deae70d",
+      "story-6cb7fa154c8c53f7",
+      "story-89c1ce7ebf89478f",
+      "story-bb5be47ba3fd8a11",
+      "story-e78317b0b3d11e27"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-e47dad25d286758c",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-bb5be47ba3fd8a11",
+     "evidence": [
+      "issue-8223afcb92f21518",
+      "story-508b8524eb822150",
+      "story-51cbbbc46deae70d",
+      "story-6cb7fa154c8c53f7",
+      "story-89c1ce7ebf89478f",
+      "story-bb5be47ba3fd8a11",
+      "story-e78317b0b3d11e27"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-e47dad25d286758c",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-e78317b0b3d11e27",
+     "evidence": [
+      "issue-8223afcb92f21518",
+      "story-508b8524eb822150",
+      "story-51cbbbc46deae70d",
+      "story-6cb7fa154c8c53f7",
+      "story-89c1ce7ebf89478f",
+      "story-bb5be47ba3fd8a11",
+      "story-e78317b0b3d11e27"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-e47dad25d286758c",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-51cbbbc46deae70d",
+     "evidence": [
+      "issue-8223afcb92f21518",
+      "story-508b8524eb822150",
+      "story-51cbbbc46deae70d",
+      "story-6cb7fa154c8c53f7",
+      "story-89c1ce7ebf89478f",
+      "story-bb5be47ba3fd8a11",
+      "story-e78317b0b3d11e27"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-e47dad25d286758c",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-508b8524eb822150",
+     "evidence": [
+      "issue-8223afcb92f21518",
+      "story-508b8524eb822150",
+      "story-51cbbbc46deae70d",
+      "story-6cb7fa154c8c53f7",
+      "story-89c1ce7ebf89478f",
+      "story-bb5be47ba3fd8a11",
+      "story-e78317b0b3d11e27"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-e47dad25d286758c",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "merge",
+     "event_id": "thread-377faf9ef257dfed",
+     "evidence": [
+      "issue-8223afcb92f21518",
+      "story-508b8524eb822150",
+      "story-51cbbbc46deae70d",
+      "story-6cb7fa154c8c53f7",
+      "story-89c1ce7ebf89478f",
+      "story-bb5be47ba3fd8a11",
+      "story-e78317b0b3d11e27"
+     ],
+     "method": "thread_identity",
+     "reason": "first_seen 이 이른 쪽이 주소를 가진다",
+     "thread_id": "thread-e47dad25d286758c",
+     "version": "thread-identity-v1"
     }
    ],
    "scope": {
@@ -122012,13 +122849,17 @@
     "includes": {
      "actions": [],
      "entity_ids": [
+      "doosan",
       "dukovany",
       "iaea",
       "khnp",
-      "nssc"
+      "nssc",
+      "team-korea"
      ],
      "event_families": [
-      "policy_decision"
+      "corporate_move",
+      "policy_decision",
+      "contract_award"
      ],
      "units": []
     }
@@ -124485,6 +125326,36 @@
      "reason": "스토리가 합쳐졌다",
      "thread_id": "thread-e8a0f224254c05e2",
      "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-28698bc49ab35ba5",
+     "evidence": [
+      "story-28698bc49ab35ba5",
+      "story-4f2c661bbe16dbff",
+      "story-603a7c13853cd80b",
+      "story-6d7d62658a0a9715"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-e8a0f224254c05e2",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "attach",
+     "event_id": "story-4f2c661bbe16dbff",
+     "evidence": [
+      "story-28698bc49ab35ba5",
+      "story-4f2c661bbe16dbff",
+      "story-603a7c13853cd80b",
+      "story-6d7d62658a0a9715"
+     ],
+     "method": "thread_judge",
+     "reason": "스토리가 합쳐졌다",
+     "thread_id": "thread-e8a0f224254c05e2",
+     "version": "thread-judge-v1"
     }
    ],
    "scope": {
@@ -125060,6 +125931,16 @@
      "reason": "이번 판정에서 같은 스토리로 보지 않았다",
      "thread_id": "thread-eaaf5c301494a28c",
      "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "story-2c88a2ce1d9951c7",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-eaaf5c301494a28c",
+     "version": "thread-judge-v1"
     }
    ],
    "scope": {
@@ -125246,26 +126127,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "story-3a1c685e8e8036ef",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-ec5c6d21c50aeb25",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-05T10:13:41+09:00",
-     "decision": "detach",
-     "event_id": "issue-9b707d5bc0e90593",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-ec5c6d21c50aeb25",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-12-05T12:12:19+09:00",
      "decision": "detach",
      "event_id": "story-3a1c685e8e8036ef",
@@ -125637,6 +126498,26 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "issue-9b707d5bc0e90593",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-ec5c6d21c50aeb25",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "story-3a1c685e8e8036ef",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-ec5c6d21c50aeb25",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "issue-9b707d5bc0e90593",
      "evidence": [],
@@ -127764,25 +128645,6 @@
     {
      "decided_at": "2026-12-04T05:56:27+09:00",
      "decision": "attach",
-     "event_id": "story-b102c0c44bc0f2ba",
-     "evidence": [
-      "issue-341fae7beffafdcb",
-      "issue-6a25f94bf83612cd",
-      "issue-737df86cf04543b5",
-      "issue-a4fec121e2c54527",
-      "issue-b3551ab721636184",
-      "issue-d1e966b5772613fd",
-      "issue-dc1e6a30e09ccefd",
-      "issue-f9836d3cb1423104"
-     ],
-     "method": "thread_judge",
-     "reason": "스토리가 합쳐졌다",
-     "thread_id": "thread-f1807034380e0867",
-     "version": "thread-judge-v1"
-    },
-    {
-     "decided_at": "2026-12-04T05:56:27+09:00",
-     "decision": "attach",
      "event_id": "story-83ce32aa4739c8e8",
      "evidence": [
       "issue-341fae7beffafdcb",
@@ -128493,6 +129355,16 @@
      "reason": "이번 판정에서 같은 스토리로 보지 않았다",
      "thread_id": "thread-f1807034380e0867",
      "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
+     "decision": "detach",
+     "event_id": "issue-baf86b26077f0bc1",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-f1807034380e0867",
+     "version": "thread-judge-v1"
     }
    ],
    "scope": {
@@ -129112,16 +129984,6 @@
    "moved_to": "",
    "relations": [
     {
-     "decided_at": "2026-11-21T07:07:25+09:00",
-     "decision": "detach",
-     "event_id": "story-553e1be597c2755f",
-     "evidence": [],
-     "method": "thread_judge",
-     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
-     "thread_id": "thread-f4862628fa0ff35e",
-     "version": "thread-judge-v1"
-    },
-    {
      "decided_at": "2026-11-22T04:36:16+09:00",
      "decision": "detach",
      "event_id": "story-553e1be597c2755f",
@@ -129503,6 +130365,16 @@
     },
     {
      "decided_at": "2026-12-22T04:54:10+09:00",
+     "decision": "detach",
+     "event_id": "story-553e1be597c2755f",
+     "evidence": [],
+     "method": "thread_judge",
+     "reason": "이번 판정에서 같은 스토리로 보지 않았다",
+     "thread_id": "thread-f4862628fa0ff35e",
+     "version": "thread-judge-v1"
+    },
+    {
+     "decided_at": "2026-12-22T07:18:11+09:00",
      "decision": "detach",
      "event_id": "story-553e1be597c2755f",
      "evidence": [],
@@ -131563,7 +132435,7 @@
     "story-62d2740e287f467a",
     "story-7dd6c9630dd330e7"
    ],
-   "identity_origin": "merged",
+   "identity_origin": "inherited",
    "last_seen": "2026-12-12",
    "links": [
     {
@@ -136036,7 +136908,7 @@
     "story-b3faed7a2fd66eec",
     "story-fc8c73b80e9cc8b0"
    ],
-   "identity_origin": "merged",
+   "identity_origin": "inherited",
    "last_seen": "2026-12-01",
    "links": [
     {
