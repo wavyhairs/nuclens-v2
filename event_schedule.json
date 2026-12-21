@@ -1,27 +1,6 @@
 {
- "generated_at": "2026-12-21T00:49:55+09:00",
+ "generated_at": "2026-12-22T00:15:41+09:00",
  "events": [
-  {
-   "id": "of-c6c18d595206",
-   "date": "2026-12-07",
-   "end_date": "2026-12-07",
-   "kind": "point",
-   "time": "10:00~12:00",
-   "label": "하도급분쟁의 효율적 해결을 위한 제도개선 세미나",
-   "host": "민병덕·김남근·송재봉·이강일·이훈기 의원실, 대한전문건설협회, 대한상사중재원",
-   "organizer": "민병덕·김남근·송재봉·이강일·이훈기 의원실, 대한전문건설협회, 대한상사중재원",
-   "place": "의원회관 제2소회의실",
-   "url": "https://ampos.nanet.go.kr:7443/seminarList.do",
-   "source_id": "assembly_events",
-   "publisher": "국회",
-   "notice_title": "하도급분쟁의 효율적 해결을 위한 제도개선 세미나",
-   "first_seen": "2026-12-07",
-   "topics": [
-    "power_market"
-   ],
-   "relevance": "한전",
-   "significance": "세미나"
-  },
   {
    "id": "of-7408c1c0129a",
    "date": "2026-12-08",
@@ -169,7 +148,7 @@
  ],
  "last_checked": {
   "kns_notice": {
-   "at": "2026-12-21T00:49:55+09:00",
+   "at": "2026-12-22T00:15:41+09:00",
    "ok": true,
    "parsed": 1,
    "kept": 1,
@@ -177,7 +156,7 @@
    "dropped": {}
   },
   "kaif_notice": {
-   "at": "2026-12-21T00:49:55+09:00",
+   "at": "2026-12-22T00:15:41+09:00",
    "ok": true,
    "parsed": 7,
    "kept": 1,
@@ -188,7 +167,7 @@
    }
   },
   "kaif_calendar": {
-   "at": "2026-12-21T00:49:55+09:00",
+   "at": "2026-12-22T00:15:41+09:00",
    "ok": true,
    "parsed": 60,
    "kept": 36,
@@ -201,7 +180,7 @@
    }
   },
   "niftep_notice": {
-   "at": "2026-12-21T00:49:55+09:00",
+   "at": "2026-12-22T00:15:41+09:00",
    "ok": true,
    "parsed": 0,
    "kept": 0,
@@ -209,20 +188,20 @@
    "dropped": {}
   },
   "assembly_events": {
-   "at": "2026-12-21T00:49:55+09:00",
+   "at": "2026-12-22T00:15:41+09:00",
    "ok": false,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.assembly.go.kr', port=443): Max retries exceeded with url: /portal/noti/seminar/scheduleSmn.do?menuNo=600102 (Caused by ConnectTimeoutError(<HTTPSConnecti"
   },
   "kpx_notice": {
-   "at": "2026-12-21T00:49:55+09:00",
+   "at": "2026-12-22T00:15:41+09:00",
    "ok": true,
    "parsed": 20,
    "kept": 2,
    "new": 2,
    "dropped": {
+    "no_interest_match": 8,
     "not_an_event": 5,
-    "no_event_date": 4,
-    "no_interest_match": 7,
+    "no_event_date": 3,
     "unreadable_event_date": 1,
     "low_significance": 1
    }
