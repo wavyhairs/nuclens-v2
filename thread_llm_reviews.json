@@ -5408,6 +5408,17 @@
       "right_title": "LS마린솔루션, 신안우이 해상풍력 해저케이블 시공권 확보",
       "verdict": "different_thread"
     },
+    "issue-05da702fed62250a--story-b4438c51b24d5083": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제주도, 제12차 전력수급기본계획에 해상풍력 5GW 반영 건의",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "국내 제주도 해상풍력 건의와 덴마크 제도로 대상이 다름",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "덴마크 에너지청, 해상풍력 통합 행정 시스템 '원스톱 숍' 운영",
+      "verdict": "different_thread"
+    },
     "issue-05da702fed62250a--story-bd2518971f310bc9": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "제주도, 제12차 전력수급기본계획에 해상풍력 5GW 반영 건의",
@@ -8633,6 +8644,23 @@
       "right_title": "헝가리 총리, 팍스 원전 일요일 가동 중단 발표",
       "verdict": "same_thread"
     },
+    "issue-09ac4f943ed7ad61--issue-4cda2ddfbef9ef4c": {
+      "gate": {
+        "at": "2026-12-21T19:54:09+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "헝가리 총리, 다뉴브강 수위 저하로 원전 가동 중단 가능성 경고",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "다뉴브강 저수위 경고와 루마니아 비상사태는 인과관계",
+      "relationship": "cause_effect",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "루마니아, 다뉴브강 수위 저하로 전력 생산 차질 발생해 비상사태 선포",
+      "verdict": "same_thread"
+    },
     "issue-09ac4f943ed7ad61--issue-5190f5f0f0d050de": {
       "gate": {
         "at": "2026-09-23T21:48:05+00:00",
@@ -8660,6 +8688,23 @@
       "reviewed_at": "2026-09-12T18:00:40.727296+00:00",
       "right_title": "루마니아, 다뉴브강 수위 저하로 원전 가동 중단 후 전력 절약 요청",
       "verdict": "different_thread"
+    },
+    "issue-09ac4f943ed7ad61--issue-a267fd2b0c6cf19b": {
+      "gate": {
+        "at": "2026-12-21T19:54:09+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "헝가리 총리, 다뉴브강 수위 저하로 원전 가동 중단 가능성 경고",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "다뉴브강 저수위 경고가 체르나보다 2호기 정지의 원인임",
+      "relationship": "cause_effect",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "루마니아 체르나보다 원전 2호기, 저수위로 정지",
+      "verdict": "same_thread"
     },
     "issue-09ac4f943ed7ad61--issue-bf5ea0f3606646e1": {
       "gate": {
@@ -8706,6 +8751,23 @@
       "right_title": "헝가리 총리, 임박한 원전 폐쇄로 \"중대한\" 시기 경고",
       "verdict": "same_thread"
     },
+    "issue-09ac4f943ed7ad61--issue-e6cef644d033b341": {
+      "gate": {
+        "at": "2026-12-21T19:54:09+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "헝가리 총리, 다뉴브강 수위 저하로 원전 가동 중단 가능성 경고",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "다뉴브강 저수위로 인한 체르나보다 2호기 정지 사안",
+      "relationship": "cause_effect",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "루마니아 체르나보다 원전 2호기, 저수위로 정지",
+      "verdict": "same_thread"
+    },
     "issue-09ac4f943ed7ad61--issue-e86ceaef07092ccd": {
       "gate": {
         "at": "2026-09-23T21:48:05+00:00",
@@ -8721,6 +8783,40 @@
       "relationship": "cause_effect",
       "reviewed_at": "2026-09-12T18:00:40.727296+00:00",
       "right_title": "헝가리 팍스 원전, 다뉴브강 수위 하락으로 3기 가동 중단",
+      "verdict": "same_thread"
+    },
+    "issue-09ac4f943ed7ad61--issue-ea0df5595c1f469d": {
+      "gate": {
+        "at": "2026-12-21T19:54:09+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "헝가리 총리, 다뉴브강 수위 저하로 원전 가동 중단 가능성 경고",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "다뉴브강 수위 저하 경고와 유럽 원전 출력 감소의 인과관계",
+      "relationship": "cause_effect",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "라인강·다뉴브강 수위 저하로 유럽 원전 출력 감소",
+      "verdict": "same_thread"
+    },
+    "issue-09ac4f943ed7ad61--issue-f1b7e28af992975c": {
+      "gate": {
+        "at": "2026-12-21T19:54:09+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "헝가리 총리, 다뉴브강 수위 저하로 원전 가동 중단 가능성 경고",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "다뉴브강 저수위 경고가 체르나보다 2호기 정지의 원인임",
+      "relationship": "cause_effect",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "루마니아 체르나보다 원전 2호기, 저수위로 정지",
       "verdict": "same_thread"
     },
     "issue-09ac4f943ed7ad61--issue-f2d43a7242adb5b7": {
@@ -8799,6 +8895,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-11-08T22:22:40.892388+00:00",
       "right_title": "루마니아 체르나보다 원전 2호기, 저수위로 정지",
+      "verdict": "different_thread"
+    },
+    "issue-09bf8e63f8773688--story-3378b2ae28edb71f": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "중국 베일롱 원전 2호기 원자로 건물 콘크리트 타설 시작",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "중국의 서로 다른 원전 호기 건설 단계임",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "중국 산먼 원전 3호기, 운영허가 취득 후 연료 장전 착수",
       "verdict": "different_thread"
     },
     "issue-09bf8e63f8773688--story-891f3444878aae3f": {
@@ -17282,6 +17389,144 @@
       "right_title": "원안위, 운전 중 정기검사 도입 등 안전규제 체계 개편",
       "verdict": "different_thread"
     },
+    "issue-1498aff1e73930bb--issue-719103e4dd4fefb1": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한국수출입은행 공급망기금 10조원 돌파…두산에너빌리티 SMR 공장 지원",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "두산에너빌리티 SMR 관련 지원과 계약",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "두산에너빌리티, 美 테라파워 차세대 SMR 핵심 기자재 공급 계약 체결",
+      "verdict": "same_thread"
+    },
+    "issue-1498aff1e73930bb--issue-86c1aede76ec3cc6": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한국수출입은행 공급망기금 10조원 돌파…두산에너빌리티 SMR 공장 지원",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "두산에너빌리티의 수주 및 설비 지원 사안",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "두산에너빌리티, 美 프로젝트 스타 및 원전 기자재 수주 기대",
+      "verdict": "same_thread"
+    },
+    "issue-1498aff1e73930bb--issue-8ccbba2a3e6f3bd8": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한국수출입은행 공급망기금 10조원 돌파…두산에너빌리티 SMR 공장 지원",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "공장 지원 기금과 체코 시공사 재선정은 별개임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "두산에너빌리티, 체코 원전 시공사 재선정 및 공급망 재편 대응",
+      "verdict": "different_thread"
+    },
+    "issue-1498aff1e73930bb--issue-8db4836106efc88d": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한국수출입은행 공급망기금 10조원 돌파…두산에너빌리티 SMR 공장 지원",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "두산에너빌리티 SMR 공장과 기자재 계약",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "두산에너빌리티, 美 테라파워 SMR 핵심 기자재 공급 계약 체결",
+      "verdict": "same_thread"
+    },
+    "issue-1498aff1e73930bb--issue-a5a1ef68231b4e51": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한국수출입은행 공급망기금 10조원 돌파…두산에너빌리티 SMR 공장 지원",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "두산에너빌리티 SMR 관련 사업임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "두산에너빌리티, 테라파워 SMR 1호기 핵심기기 제작 참여",
+      "verdict": "same_thread"
+    },
+    "issue-1498aff1e73930bb--issue-f796c0b6619106a8": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한국수출입은행 공급망기금 10조원 돌파…두산에너빌리티 SMR 공장 지원",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "두산에너빌리티의 SMR 사업 관련",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "두산에너빌리티, 테라파워 SMR 1호기 핵심기기 제작 참여",
+      "verdict": "same_thread"
+    },
+    "issue-1498aff1e73930bb--story-3c8ac90639a80e9e": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한국수출입은행 공급망기금 10조원 돌파…두산에너빌리티 SMR 공장 지원",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "공장 지원 기금과 체코 시공계약 협상 결렬은 별개",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한수원, 체코 원전 시공계약 협상 결렬…신규 시공사 선정 추진",
+      "verdict": "different_thread"
+    },
+    "issue-1498aff1e73930bb--story-50afdea503d2b90c": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한국수출입은행 공급망기금 10조원 돌파…두산에너빌리티 SMR 공장 지원",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "기금 지원과 정부 녹색대전환 계획은 별개임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "정부, 1000조 규모 한국형 녹색대전환 계획 발표…SMR·해상풍력 집중 육성",
+      "verdict": "different_thread"
+    },
+    "issue-1498aff1e73930bb--story-bb5be47ba3fd8a11": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한국수출입은행 공급망기금 10조원 돌파…두산에너빌리티 SMR 공장 지원",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "공장 지원 기금과 체코 시공사 교체는 별개 사안",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한수원, 체코 원전 시공사 교체 착수…공사비 갈등 심화",
+      "verdict": "different_thread"
+    },
+    "issue-1498aff1e73930bb--story-c437e5bbe337d46e": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한국수출입은행 공급망기금 10조원 돌파…두산에너빌리티 SMR 공장 지원",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "기금 지원 사례와 미국 시장 진출 협상은 다름",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "두산에너빌리티 미국 원전시장 진출 눈앞…'추가 협상' 불확실성",
+      "verdict": "different_thread"
+    },
+    "issue-1498aff1e73930bb--story-d108bebdc972c8f2": {
+      "gate": {
+        "at": "2026-12-21T19:54:09+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한국수출입은행 공급망기금 10조원 돌파…두산에너빌리티 SMR 공장 지원",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "두산에너빌리티 SMR 생산거점 조성 및 자금 지원",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "경남도-두산에너빌리티, SMR 생산거점 조성 협력 강화",
+      "verdict": "same_thread"
+    },
+    "issue-1498aff1e73930bb--story-e78317b0b3d11e27": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한국수출입은행 공급망기금 10조원 돌파…두산에너빌리티 SMR 공장 지원",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "공장 지원 기금과 체코 시공사 교체는 별개 사안",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한수원, 체코 원전 시공사 교체 착수…공사비 갈등 심화",
+      "verdict": "different_thread"
+    },
     "issue-15e2626e3102dcd5--issue-457aa2e1b508d72c": {
       "gate": {
         "at": "2026-09-23T21:48:05+00:00",
@@ -18618,6 +18863,23 @@
       "reviewed_at": "2026-09-12T18:00:40.727296+00:00",
       "right_title": "네팔 대홍수로 한국 기업 건설 수력발전소 피해 및 인명 사고 발생",
       "verdict": "different_thread"
+    },
+    "issue-17910c0d4b3680c7--issue-86c1aede76ec3cc6": {
+      "gate": {
+        "at": "2026-12-21T19:54:09+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "두산에너빌리티, 9300억 규모 오만 미스파 가스복합발전소 건설 수주",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "두산에너빌리티의 발전 및 원전 기자재 수주 동향",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "두산에너빌리티, 美 프로젝트 스타 및 원전 기자재 수주 기대",
+      "verdict": "same_thread"
     },
     "issue-17910c0d4b3680c7--issue-895b471e7f2e1d4c": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
@@ -26553,6 +26815,23 @@
       "right_title": "현대건설, 호주 오스넷과 전력망 연계 사업 협력 확대",
       "verdict": "different_thread"
     },
+    "issue-2bdc5f2fb94508de--story-4601273053d2e580": {
+      "gate": {
+        "at": "2026-12-21T19:54:09+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "미국 버지니아주, 데이터센터 등 대규모 전력 수요 대응 위한 규제 전략 강화",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "미국 지역 및 연방 차원의 전력망 규제 정비 흐름",
+      "relationship": "cause_effect",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "美 FERC, 데이터센터-발전소 연계 전력망 규정 개정안 승인",
+      "verdict": "same_thread"
+    },
     "issue-2bdc5f2fb94508de--story-4762adf8f144ad93": {
       "gate": {
         "at": "2026-09-23T21:48:05+00:00",
@@ -34388,6 +34667,17 @@
       "right_title": "현대엔지니어링, 8700억 규모 군산 SGC AI 데이터센터 수주",
       "verdict": "different_thread"
     },
+    "issue-3b2beac3f62235b6--story-7482339152ced97c": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "中 '동수서산' 전략 확대…AI 데이터센터 인프라 집중 투자",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "중국의 동수서산 전략과 GMI클라우드의 아시아 사업 확대는 별개",
+      "relationship": "",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "GMI클라우드 CEO, AI 데이터센터 전력난 해소를 위해 아시아 사업 확대",
+      "verdict": "different_thread"
+    },
     "issue-3b2beac3f62235b6--story-76c41ec37e103826": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "中 '동수서산' 전략 확대…AI 데이터센터 인프라 집중 투자",
@@ -34594,6 +34884,17 @@
       "reason": "중국 인프라 전략과 민간 클라우드 아시아 확장은 별개",
       "relationship": "",
       "reviewed_at": "2026-10-22T22:18:53.048293+00:00",
+      "right_title": "GMI클라우드 CEO, AI 데이터센터 전력난 해소를 위해 아시아 사업 확대",
+      "verdict": "different_thread"
+    },
+    "issue-3b2beac3f62235b6--story-f6bc38f8c3e83779": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "中 '동수서산' 전략 확대…AI 데이터센터 인프라 집중 투자",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "중국과 아시아 지역의 데이터센터 일반 동향",
+      "relationship": "null",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
       "right_title": "GMI클라우드 CEO, AI 데이터센터 전력난 해소를 위해 아시아 사업 확대",
       "verdict": "different_thread"
     },
@@ -40159,6 +40460,17 @@
       "relationship": "uncertain",
       "reviewed_at": "2026-11-10T19:42:41.195477+00:00",
       "right_title": "대전 시민단체, 신계룡∼신천안 송전선로 노선 확정 백지화 촉구",
+      "verdict": "different_thread"
+    },
+    "issue-4113d294aea75ee0--story-d791c540b4214eac": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "12년 묶였던 군공항 부지 해소…전남광주시, 전력·용수·인력 3축 정비",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "광주 군공항 부지 정비와 동서울변환소 인허가는 다른 프로젝트",
+      "relationship": "",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한전, 동서울변환소 증설 인허가 절차 착수…용인 반도체 전력 공급 핵심",
       "verdict": "different_thread"
     },
     "issue-4113d294aea75ee0--story-dad000f44333a347": {
@@ -53146,6 +53458,17 @@
       "right_title": "국민경제자문회의, 3대 메가프로젝트 전력망 확충 위해 '전력망 차르' 도입 제안",
       "verdict": "different_thread"
     },
+    "issue-5acc5e77897a84d4--story-2036fcfcdf284132": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "AI 데이터센터 전력 수요 급증에 따른 전력수급기본계획 재조정",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "전력수급계획 재조정과 컨테이너형 데이터센터 확산은 별개다.",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "AI 전력 수요 급증에 컨테이너형 데이터센터 확산",
+      "verdict": "different_thread"
+    },
     "issue-5acc5e77897a84d4--story-23d0d57484d5aae2": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "AI 데이터센터 전력 수요 급증에 따른 전력수급기본계획 재조정",
@@ -56897,6 +57220,17 @@
       "right_title": "미 하원, 신규 원전 건설 및 인허가 개혁 법안 논의",
       "verdict": "different_thread"
     },
+    "issue-6260c0799db78ac9--story-2036fcfcdf284132": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "AI 데이터센터 전력 수요 급증에 따른 전력수급기본계획 재조정",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "대상이 다르고 다른 사안임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "AI 전력 수요 급증에 컨테이너형 데이터센터 확산",
+      "verdict": "different_thread"
+    },
     "issue-6260c0799db78ac9--story-23d0d57484d5aae2": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "AI 데이터센터 전력 수요 급증에 따른 전력수급기본계획 재조정",
@@ -60465,6 +60799,28 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-10-02T22:29:48.709022+00:00",
       "right_title": "미국 USCIS, 캔암 테라파워 프로젝트 I-956F 승인",
+      "verdict": "different_thread"
+    },
+    "issue-66d8933507f8bf75--story-4da6c51fec05a8ea": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "SK이노베이션-테라파워, 나트륨 SMR 사업 공조 및 글로벌 진출 합의",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "기업 간 SMR 사업 제휴와 정부의 수출 지원 정책은 다름",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "외교부-해외건설협회, 원전·SMR 등 해외 수주 지원 협력 강화",
+      "verdict": "different_thread"
+    },
+    "issue-66d8933507f8bf75--story-62d2740e287f467a": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "SK이노베이션-테라파워, 나트륨 SMR 사업 공조 및 글로벌 진출 합의",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "기업 간 SMR 사업 제휴와 정부의 수출 지원 정책은 다름",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "외교부-해외건설협회, 원전·SMR 등 해외 수주 지원 협력 강화",
       "verdict": "different_thread"
     },
     "issue-66d8933507f8bf75--story-71883b2fb6c5a953": {
@@ -67870,6 +68226,17 @@
       "right_title": "벤처 글로벌, 가스 발전 설비 최대 16기 공급 기본 계약 체결",
       "verdict": "different_thread"
     },
+    "issue-743ea92d59b8e9fe--issue-86c1aede76ec3cc6": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "네팔 대홍수로 한국 기업 건설 수력발전소 피해 및 인명 사고 발생",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "수력발전소 홍수 피해와 미국 원전 기자재 수주는 무관",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "두산에너빌리티, 美 프로젝트 스타 및 원전 기자재 수주 기대",
+      "verdict": "different_thread"
+    },
     "issue-743ea92d59b8e9fe--issue-895b471e7f2e1d4c": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "네팔 대홍수로 한국 기업 건설 수력발전소 피해 및 인명 사고 발생",
@@ -69428,6 +69795,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-09-19T21:20:37.113659+00:00",
       "right_title": "미 하원, 신규 원전 건설 및 인허가 개혁 법안 논의",
+      "verdict": "different_thread"
+    },
+    "issue-76e475ad2520cd4f--story-2036fcfcdf284132": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "AI 데이터센터 전력 수요 급증에 따른 전력수급기본계획 재조정",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "대상이 다르고 다른 사안임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "AI 전력 수요 급증에 컨테이너형 데이터센터 확산",
       "verdict": "different_thread"
     },
     "issue-76e475ad2520cd4f--story-23d0d57484d5aae2": {
@@ -74787,6 +75165,17 @@
       "right_title": "유럽 원전 냉각수 리스크 부각, 한수원 두코바니 냉각탑 방식 주목",
       "verdict": "different_thread"
     },
+    "issue-7fbf45e0f47e3880--issue-86c1aede76ec3cc6": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "대우건설, 하반기 신규 수주 목표 20조원…체코 두코바니 원전 포함",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "대우건설 체코 원전 수주 기대와 두산에너빌리티 미국 프로젝트는 다름",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "두산에너빌리티, 美 프로젝트 스타 및 원전 기자재 수주 기대",
+      "verdict": "different_thread"
+    },
     "issue-7fbf45e0f47e3880--issue-8ccbba2a3e6f3bd8": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "대우건설, 하반기 신규 수주 목표 20조원…체코 두코바니 원전 포함",
@@ -77078,6 +77467,28 @@
       "right_title": "두산에너빌리티, 체코 원전 시공사 재선정 및 공급망 재편 대응",
       "verdict": "different_thread"
     },
+    "issue-86c1aede76ec3cc6--issue-8db4836106efc88d": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "두산에너빌리티, 美 프로젝트 스타 및 원전 기자재 수주 기대",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "미국 수주 기대와 테라파워 SMR 공급 계약 체결",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "두산에너빌리티, 美 테라파워 SMR 핵심 기자재 공급 계약 체결",
+      "verdict": "different_thread"
+    },
+    "issue-86c1aede76ec3cc6--issue-9177c575aca6c154": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "두산에너빌리티, 美 프로젝트 스타 및 원전 기자재 수주 기대",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "두산에너빌리티의 서로 다른 프로젝트 수주",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "두산에너빌리티, 테라파워 나트륨 냉각 고속로 핵심 기자재 공급 계약",
+      "verdict": "different_thread"
+    },
     "issue-86c1aede76ec3cc6--issue-a5a1ef68231b4e51": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "수출입은행, 두산에너빌리티 SMR 생산시설 구축에 7천억 원 지원",
@@ -77111,6 +77522,17 @@
       "right_title": "두산에너빌리티, 테라파워 SMR 1호기 핵심기기 제작 참여",
       "verdict": "same_thread"
     },
+    "issue-86c1aede76ec3cc6--story-1dbc74f6d76d191d": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "두산에너빌리티, 美 프로젝트 스타 및 원전 기자재 수주 기대",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "미국 내 프로젝트 수주 기대와 아마존 SMR 사업은 별개다.",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "아마존 SMR 12기 건설 추진에 따른 국내 기업 참여 기대",
+      "verdict": "different_thread"
+    },
     "issue-86c1aede76ec3cc6--story-50afdea503d2b90c": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "수출입은행, 두산에너빌리티 SMR 생산시설 구축에 7천억 원 지원",
@@ -77120,6 +77542,34 @@
       "relationship": "stage_progress",
       "reviewed_at": "2026-11-30T22:19:07.678645+00:00",
       "right_title": "정부, 1000조 규모 한국형 녹색대전환 계획 발표…SMR·해상풍력 집중 육성",
+      "verdict": "same_thread"
+    },
+    "issue-86c1aede76ec3cc6--story-58121d1a594f7de8": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "두산에너빌리티, 美 프로젝트 스타 및 원전 기자재 수주 기대",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "미국 기자재 수주 기대와 인도네시아 협력 논의",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "두산에너빌리티, 인도네시아 국가에너지위원회와 원전 협력 논의",
+      "verdict": "different_thread"
+    },
+    "issue-86c1aede76ec3cc6--story-a3e57010d24635a7": {
+      "gate": {
+        "at": "2026-12-21T19:54:09+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "두산에너빌리티, 美 프로젝트 스타 및 원전 기자재 수주 기대",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "한미 원전 협력 구체화와 두산에너빌리티 수주 기대",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한미 원전 프레임워크 합의, 미국 내 대형 원전 8기 건설 프로젝트 구체화",
       "verdict": "same_thread"
     },
     "issue-86c1aede76ec3cc6--story-bb5be47ba3fd8a11": {
@@ -99589,6 +100039,17 @@
       "right_title": "정부, 내년 1분기 전기요금 동결 방침…한전 부채 부담 지속",
       "verdict": "same_thread"
     },
+    "issue-b8940c87a75f8a42--story-d791c540b4214eac": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한전·가스공사 상반기 이자비용 2.7조원…하반기 재무 부담 가중",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "재무 부담 보도와 특정 변환소 인허가는 별개",
+      "relationship": "null",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한전, 동서울변환소 증설 인허가 절차 착수…용인 반도체 전력 공급 핵심",
+      "verdict": "different_thread"
+    },
     "issue-b8940c87a75f8a42--story-dfa6d9a12ae86223": {
       "gate": {
         "at": "2026-11-14T22:29:54+00:00",
@@ -102494,6 +102955,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-09-13T19:37:56.120401+00:00",
       "right_title": "원전수소 생산 위한 전력거래 제도 정비 필요성 제기",
+      "verdict": "different_thread"
+    },
+    "issue-bdf0fa9bc581aaa0--story-3378b2ae28edb71f": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "새울원전 3호기, 재가동 이틀 만에 증기 배관 누설로 수동 정지",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "한국의 가동 원전 정지와 중국 원전 연료 장전이다.",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "중국 산먼 원전 3호기, 운영허가 취득 후 연료 장전 착수",
       "verdict": "different_thread"
     },
     "issue-bdf0fa9bc581aaa0--story-397b1aee83c48e35": {
@@ -110652,6 +111124,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-09-15T19:41:17.611810+00:00",
       "right_title": "미 하원, 신규 원전 건설 및 인허가 개혁 법안 논의",
+      "verdict": "different_thread"
+    },
+    "issue-d1e54858467d9da4--story-2036fcfcdf284132": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "AI 데이터센터 전력 수요 급증에 따른 전력수급기본계획 재조정",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "대상이 다르고 다른 사안임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "AI 전력 수요 급증에 컨테이너형 데이터센터 확산",
       "verdict": "different_thread"
     },
     "issue-d1e54858467d9da4--story-242ac2ad82f1fa62": {
@@ -126673,6 +127156,23 @@
       "right_title": "미·중, 내년 1월 만료되는 무역휴전 합의 연장 협의 중",
       "verdict": "different_thread"
     },
+    "issue-f73a97b0f28780fb--story-4d5cf714d0112b21": {
+      "gate": {
+        "at": "2026-12-21T19:54:09+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "엔비디아, AI 인프라 강화를 위해 전력 기업 랜시엄에 4조원 투자",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "엔비디아의 전력 인프라 투자 전략 변화 과정",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "엔비디아, AI 인프라 금융 지원을 전력·부지 확보 중심으로 전환",
+      "verdict": "same_thread"
+    },
     "issue-f73a97b0f28780fb--story-d134018dabe89dad": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "엔비디아, AI 인프라 강화를 위해 전력 기업 랜시엄에 4조원 투자",
@@ -138589,6 +139089,17 @@
       "right_title": "한수원, 체코서 원자력 청정수소 연구 성과 공유회 개최",
       "verdict": "different_thread"
     },
+    "story-075df05f0dd60cbf--story-ad722af61b72df55": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한수원, 체코 두코바니 원전 시운전 정비 계약 체결 및 시공사 선정 착수",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "해외 원전 계약과 국내 기업 소송임",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한수원 인턴 출신 2490명, 임금 차별 소송 패소",
+      "verdict": "different_thread"
+    },
     "story-075df05f0dd60cbf--story-b93bc1c07787539b": {
       "gate": {
         "at": "2026-12-12T22:17:02+00:00",
@@ -139517,6 +140028,34 @@
       "right_title": "정부, 호남 반도체 클러스터 위해 광주 군 공항 이전 가속화 검토",
       "verdict": "same_thread"
     },
+    "story-07936af1601c97dc--story-19d3ccfbb17265c5": {
+      "gate": {
+        "at": "2026-12-21T19:54:09+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "호남 반도체 산단 내년 1월 입주협약…신규 원전 확대 필요성 제기",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "호남 반도체 클러스터 투자 및 인프라 확정 단계",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "전남·광주 통합 반도체 클러스터, 800조 투자 및 전력 인프라 확정",
+      "verdict": "same_thread"
+    },
+    "story-07936af1601c97dc--story-30917f1b6f14fabf": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "호남 반도체 산단 내년 1월 입주협약…신규 원전 확대 필요성 제기",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "국내 산단 입주와 빅테크 장기공급계약은 다른 사안",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "빅테크, AI 데이터센터 속도전에 부품 장기공급계약 확대",
+      "verdict": "different_thread"
+    },
     "story-07936af1601c97dc--story-30f008f022265447": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "호남 반도체 산단, 2028년 1단계 3.1GW 전력 공급 추진",
@@ -139526,6 +140065,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-12-06T20:53:48.040542+00:00",
       "right_title": "삼성, 네덜란드 AI 반도체 스타트업 '유클리드'에 투자",
+      "verdict": "different_thread"
+    },
+    "story-07936af1601c97dc--story-320e08d6a9e17fac": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "호남 반도체 산단 내년 1월 입주협약…신규 원전 확대 필요성 제기",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "산단 입주 협약과 AI 스타트업 투자 건임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "퓨리오사AI, 8000억 규모 시리즈D 투자 마무리 단계",
       "verdict": "different_thread"
     },
     "story-07936af1601c97dc--story-3d102867c5eda2e8": {
@@ -139584,6 +140134,23 @@
       "right_title": "광양만권경제자유구역청, 초광역 복합경제 허브 도약 및 전력 인프라 확충 추진",
       "verdict": "same_thread"
     },
+    "story-07936af1601c97dc--story-72d5b9cead4bd9ec": {
+      "gate": {
+        "at": "2026-12-21T19:54:09+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "호남 반도체 산단 내년 1월 입주협약…신규 원전 확대 필요성 제기",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "호남 반도체 산단 및 전력망 확충 관련 정책적 흐름",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "이재명 대통령, 호남 반도체 클러스터 지원 및 전력망 확충 강조",
+      "verdict": "same_thread"
+    },
     "story-07936af1601c97dc--story-8c37a11e782810d8": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "정부, 호남권 반도체 국가산단 면적 438만평으로 1.7배 확대 의결",
@@ -139593,6 +140160,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-12-15T22:50:26.231562+00:00",
       "right_title": "경남도-창원시, 방위·원자력 융합 국가산단 조성 등 공동 대응 강화",
+      "verdict": "different_thread"
+    },
+    "story-07936af1601c97dc--story-9fc4f7c368d0b655": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "호남 반도체 산단 내년 1월 입주협약…신규 원전 확대 필요성 제기",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "산단 입주 협약과 대통령 정주여건 점검 회의는 별개",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "이재명 대통령, 29일 3차 민관합동 점검회의서 메가프로젝트 정주여건 논의",
       "verdict": "different_thread"
     },
     "story-07936af1601c97dc--story-a34b61416e0b052c": {
@@ -142813,6 +143391,17 @@
       "right_title": "월성 2호기 11월 1일 설계수명 만료로 가동 중단…계속운전 심사 지연",
       "verdict": "different_thread"
     },
+    "story-0c0fa5337c8bf144--story-cf9c89f1e30a04e2": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "국회 국감서 SMR 규제 인력 부족 지적…심사 지연 손실 1.9조 우려",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "국감 지적과 법안 발의는 다른 사안임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "김위상 의원 등, 원자력안전법 개정안 발의…면허시험 부정행위 응시제한 5년으로 연장",
+      "verdict": "different_thread"
+    },
     "story-0c0fa5337c8bf144--story-e5dd914c17bd60cc": {
       "gate": {
         "at": "2026-10-28T19:31:07+00:00",
@@ -143105,6 +143694,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-12-15T22:50:26.231562+00:00",
       "right_title": "한국, 타지키스탄에 MW급 태양광 및 ESS 발전시설 준공",
+      "verdict": "different_thread"
+    },
+    "story-0d61b56b047528be--story-4d5cf714d0112b21": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한수원, SGC그린파워 지분 5% 투자…AI 데이터센터 사업 협력",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "한수원의 지분 투자와 엔비디아의 전략 수정임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "엔비디아, AI 인프라 금융 지원을 전력·부지 확보 중심으로 전환",
       "verdict": "different_thread"
     },
     "story-0d61b56b047528be--story-54a52b596a1678e2": {
@@ -144097,6 +144697,17 @@
       "reviewed_at": "2026-11-07T19:48:59.735803+00:00",
       "right_title": "한국, SMR 인허가 절차 가속화 추진",
       "verdict": "same_thread"
+    },
+    "story-0f591b7ea1223b31--story-127801dad11644b0": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "국회 국감서 한미전략투자공사 대미투자 리스크 및 사업성 논란 제기",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "국감 지적과 수은 일반 여신 계획은 다른 사안",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "수출입은행, 2027년 80조원 여신 공급 및 미래 산업 직접투자 66% 확대",
+      "verdict": "different_thread"
     },
     "story-0f591b7ea1223b31--story-2b35e540aa5c9cf6": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
@@ -148156,6 +148767,17 @@
       "right_title": "정부, 내년 1분기 전기요금 동결 방침…한전 부채 부담 지속",
       "verdict": "different_thread"
     },
+    "story-11d61be626864322--story-d791c540b4214eac": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한전, 해남 솔라시도 변전소 조기건설 특혜 의혹 국감서 제기",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "서로 다른 변전소(해남 vs 동서울) 건설 및 인허가 건",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한전, 동서울변환소 증설 인허가 절차 착수…용인 반도체 전력 공급 핵심",
+      "verdict": "different_thread"
+    },
     "story-11d61be626864322--story-dfa6d9a12ae86223": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "한전, 해남 솔라시도 변전소 조기건설 특혜 의혹 국감서 제기",
@@ -148718,6 +149340,39 @@
       "reviewed_at": "2026-12-08T22:33:52.770990+00:00",
       "right_title": "정부, 3대 메가프로젝트 인프라 지원 위한 2.2조원 특별보증 신설 추진",
       "verdict": "same_thread"
+    },
+    "story-127801dad11644b0--story-bf41cf85209e89bf": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "수출입은행, 2027년 80조원 여신 공급 및 미래 산업 직접투자 66% 확대",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "수은 여신 계획과 무보의 슬로바키아 원전 MOU는 별개",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한국무역보험공사, 슬로바키아 수출입은행과 원전 금융 MOU 체결",
+      "verdict": "different_thread"
+    },
+    "story-127801dad11644b0--story-d108bebdc972c8f2": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "수출입은행, 2027년 80조원 여신 공급 및 미래 산업 직접투자 66% 확대",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "수은 여신 계획과 두산에너빌리티 SMR 협력은 별개",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "경남도-두산에너빌리티, SMR 생산거점 조성 협력 강화",
+      "verdict": "different_thread"
+    },
+    "story-127801dad11644b0--story-f98db5cacde6b74a": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "수출입은행, 2027년 80조원 여신 공급 및 미래 산업 직접투자 66% 확대",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "수은 일반 계획과 개별 기업 투자는 별개",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "수출입은행, 美 아모지에 2000만 달러 직접투자",
+      "verdict": "different_thread"
     },
     "story-12d02361330d389b--story-2848acfdf2e7091d": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
@@ -151922,6 +152577,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-09-21T19:56:41.668162+00:00",
       "right_title": "헥사곤 에너지-웨이어하우저, 미국 태평양 북서부 지열 발전 개발 협약",
+      "verdict": "different_thread"
+    },
+    "story-15e2626e3102dcd5--story-b4438c51b24d5083": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "정부, 2040년까지 석탄발전 60기 폐지 및 해상풍력 45GW 확대 추진",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "국내 전력계획과 덴마크 해상풍력 제도로 대상이 다름",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "덴마크 에너지청, 해상풍력 통합 행정 시스템 '원스톱 숍' 운영",
       "verdict": "different_thread"
     },
     "story-15e2626e3102dcd5--story-bd2518971f310bc9": {
@@ -156880,6 +157546,17 @@
       "right_title": "미국 루이지애나주, 메타 데이터센터 유치 위해 20년간 판매세 면제 및 전력망 투자 지원",
       "verdict": "different_thread"
     },
+    "story-1b079ec311939519--story-4d5cf714d0112b21": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "센트러스-오클로, 메타 데이터센터용 SMR 연료 공급 계약 체결",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "SMR 연료 공급 계약과 엔비디아 투자 전략은 별개 사안",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "엔비디아, AI 인프라 금융 지원을 전력·부지 확보 중심으로 전환",
+      "verdict": "different_thread"
+    },
     "story-1b079ec311939519--story-540d0db6d7f27ed7": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "센트러스-오클로, 메타 데이터센터용 SMR 연료 공급 계약 체결",
@@ -160393,6 +161070,17 @@
       "right_title": "대전 시민단체, 신계룡∼신천안 송전선로 노선 확정 백지화 촉구",
       "verdict": "different_thread"
     },
+    "story-1f460828f29363d3--story-d791c540b4214eac": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한전, 345kV 신고흥-신임실 송전선로 설명회 주민 반발로 진통",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "서로 다른 송전선로 및 변환소 건설 사업",
+      "relationship": "null",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한전, 동서울변환소 증설 인허가 절차 착수…용인 반도체 전력 공급 핵심",
+      "verdict": "different_thread"
+    },
     "story-1f460828f29363d3--story-dad000f44333a347": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "한전, 345kV 신고흥-신임실 송전선로 설명회 주민 반발로 진통",
@@ -162053,6 +162741,23 @@
       "reviewed_at": "2026-12-20T19:43:26.080177+00:00",
       "right_title": "정부, 대미 전략투자 연간 200억 달러 제한 재확인",
       "verdict": "different_thread"
+    },
+    "story-2036fcfcdf284132--story-45fe7f9b1b8948f8": {
+      "gate": {
+        "at": "2026-12-21T19:54:09+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "AI 전력 수요 급증에 컨테이너형 데이터센터 확산",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "AI 데이터센터 인프라 및 비용 문제의 동일 측면",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "AI 인프라 투자 급증에 따른 구조적 비용 인플레이션 우려 확산",
+      "verdict": "same_thread"
     },
     "story-20958d39f18737b2--story-4359f4dadee15f6b": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
@@ -166551,6 +167256,17 @@
       "right_title": "국내 송변전사업 104건 중 18%만 기한 내 준공…주민 민원·인허가 지연",
       "verdict": "different_thread"
     },
+    "story-242ac2ad82f1fa62--story-b730d2ca00928912": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "국회, AI 데이터센터 전력망 기준 정비 및 산업용 전기요금 개선 촉구",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "국내 데이터센터 전기요금 개편과 스페인 규제 완화는 다름",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "스페인, 데이터센터 재생에너지 조달 규제 완화 개정안 제출",
+      "verdict": "different_thread"
+    },
     "story-242ac2ad82f1fa62--story-b97c22bb9cfd168d": {
       "gate": {
         "at": "2026-10-19T19:32:02+00:00",
@@ -170174,6 +170890,17 @@
       "right_title": "한국원자력연구원, 14개국 대상 'IAEA SMR 스쿨' 개최",
       "verdict": "different_thread"
     },
+    "story-2876d17f13a2b3f0--story-62d2740e287f467a": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "원자력연, 육군 차세대 에너지 정책 지원 위한 5자 간 MOU 체결",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "군부 협력과 해외 수주 지원은 다른 사안임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "외교부-해외건설협회, 원전·SMR 등 해외 수주 지원 협력 강화",
+      "verdict": "different_thread"
+    },
     "story-2876d17f13a2b3f0--story-68f918539c1502f7": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "원자력연, 육군 차세대 에너지 정책 지원 위한 5자 간 MOU 체결",
@@ -171360,6 +172087,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-12-06T20:53:48.040542+00:00",
       "right_title": "전남광주 서남권 반도체 클러스터, 전력·용수 공급 계획 확정 및 2030년 양산 목표",
+      "verdict": "different_thread"
+    },
+    "story-2953d6631a2c867f--story-cf9c89f1e30a04e2": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "안도걸 의원, AI반도체 육성법 발의…국산 NPU 개발·양산 지원",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "발의된 법안의 내용과 대상 분야가 다름",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "김위상 의원 등, 원자력안전법 개정안 발의…면허시험 부정행위 응시제한 5년으로 연장",
       "verdict": "different_thread"
     },
     "story-2953d6631a2c867f--story-e3337315de9c0677": {
@@ -172643,6 +173381,23 @@
       "right_title": "대전 시민단체, 신계룡∼신천안 송전선로 노선 확정 백지화 촉구",
       "verdict": "different_thread"
     },
+    "story-2b1fbe7e2594cce0--story-d791c540b4214eac": {
+      "gate": {
+        "at": "2026-12-21T19:54:09+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "하남시, 동서울변환소 증설 강행 방침에 유감 표명",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "반발 유감 표명 후 인허가 절차 착수",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한전, 동서울변환소 증설 인허가 절차 착수…용인 반도체 전력 공급 핵심",
+      "verdict": "same_thread"
+    },
     "story-2b1fbe7e2594cce0--story-dfa6d9a12ae86223": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "동해안~수도권 HVDC 사업, 주민투표 부결로 후속 절차 난항",
@@ -173662,6 +174417,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-11-26T23:27:35.511171+00:00",
       "right_title": "한미일, SMR 공동 사업 추진 논의…내년 초 후속 협의 예정",
+      "verdict": "different_thread"
+    },
+    "story-2b4f9978b82df08f--story-62d2740e287f467a": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "외교부, 튀르키예와 국장급 협의…SMR 등 원전 협력 확대 논의",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "튀르키예 양자 협의와 해외건설협회 수주 지원",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "외교부-해외건설협회, 원전·SMR 등 해외 수주 지원 협력 강화",
       "verdict": "different_thread"
     },
     "story-2b4f9978b82df08f--story-683924cb9e18f5bb": {
@@ -174826,6 +175592,17 @@
       "relationship": "stage_progress",
       "reviewed_at": "2026-11-25T19:59:48.886504+00:00",
       "right_title": "트럼프, 민주당의 AI 규제 입법 움직임에 반대 입장 표명",
+      "verdict": "different_thread"
+    },
+    "story-2c8c37e2574cf314--story-b9f32af163dec81a": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "LS일렉트릭, 美 빅테크와 1689억원 규모 데이터센터 배전반 장기공급계약 체결",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "서로 다른 기업의 별개 계약임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "우진엔텍, 원전 해체용 방사선 측정 영상장치 개발 및 미국 수출",
       "verdict": "different_thread"
     },
     "story-2c8c37e2574cf314--story-bbbc9be4705fff01": {
@@ -177031,6 +177808,17 @@
       "right_title": "트럼프, 민주당의 AI 규제 입법 움직임에 반대 입장 표명",
       "verdict": "different_thread"
     },
+    "story-30917f1b6f14fabf--story-b2aab3abb215889e": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "빅테크, AI 데이터센터 속도전에 부품 장기공급계약 확대",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "빅테크 부품 계약과 정부의 산단 확정·해외 투자는 별개다.",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "정부, 호남 반도체 국가산단 438만평 확정…삼성 美 130조 투자",
+      "verdict": "different_thread"
+    },
     "story-30917f1b6f14fabf--story-b8b92de9b5a487e2": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "빅테크, AI 데이터센터 속도전에 부품 장기공급계약 확대",
@@ -178568,6 +179356,105 @@
       "reviewed_at": "2026-10-21T22:39:03.800095+00:00",
       "right_title": "Centrus와 Antares, 다년간 HALEU 공급 계약 체결",
       "verdict": "same_thread"
+    },
+    "story-3378b2ae28edb71f--story-6bacc9324e6fe365": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "중국 산먼 원전 3호기, 운영허가 취득 후 연료 장전 착수",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "서로 다른 국가의 서로 다른 원전 프로젝트임",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "방글라데시 루푸르 원전 1호기, 계통 병입 성공",
+      "verdict": "different_thread"
+    },
+    "story-3378b2ae28edb71f--story-82ef4ec2066f58c8": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "중국 산먼 원전 3호기, 운영허가 취득 후 연료 장전 착수",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "서로 다른 국가의 서로 다른 원전 프로젝트임",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "방글라데시 루푸르 원전 1호기, 계통 병입 성공",
+      "verdict": "different_thread"
+    },
+    "story-3378b2ae28edb71f--story-891f3444878aae3f": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "중국 산먼 원전 3호기, 운영허가 취득 후 연료 장전 착수",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "중국 산먼 원전과 인도 라자스탄 원전으로 대상이 다름",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "인도 라자스탄 원전 8호기 연료 장전 개시",
+      "verdict": "different_thread"
+    },
+    "story-3378b2ae28edb71f--story-8e42b238724bb92e": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "중국 산먼 원전 3호기, 운영허가 취득 후 연료 장전 착수",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "산먼 3호기와 산아오 2호기는 서로 다른 원전 호기임",
+      "relationship": "",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "중국 산아오 원전 2호기, 계통 연결 성공",
+      "verdict": "different_thread"
+    },
+    "story-3378b2ae28edb71f--story-94fdcc7942534a25": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "중국 산먼 원전 3호기, 운영허가 취득 후 연료 장전 착수",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "중국의 서로 다른 원전 프로젝트임",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "중국 쉬다바오 1호기, 원자로 격납건물 외벽 돔 설치 완료",
+      "verdict": "different_thread"
+    },
+    "story-3378b2ae28edb71f--story-c5d5f8b698c5d685": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "중국 산먼 원전 3호기, 운영허가 취득 후 연료 장전 착수",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "서로 다른 원전 호기(산먼 3호기, 타이산 3호기)",
+      "relationship": "null",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "중국 광둥성 타이산 원전 3호기 건설 착공…HPR1000 노형 적용",
+      "verdict": "different_thread"
+    },
+    "story-3378b2ae28edb71f--story-d391e6017581b98a": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "중국 산먼 원전 3호기, 운영허가 취득 후 연료 장전 착수",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "중국의 서로 다른 원전 호기 프로젝트임",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "중국 톈완 7호기, 임계 후 1주일 만에 계통 병입…시운전 공기 단축",
+      "verdict": "different_thread"
+    },
+    "story-3378b2ae28edb71f--story-eb158dfa6ce0660f": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "중국 산먼 원전 3호기, 운영허가 취득 후 연료 장전 착수",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "서로 다른 원전 호기 건설 단계임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "중국 베일롱 원전 2호기 원자로 건물 콘크리트 타설 시작",
+      "verdict": "different_thread"
+    },
+    "story-3378b2ae28edb71f--story-fcea7f3dcc20905e": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "중국 산먼 원전 3호기, 운영허가 취득 후 연료 장전 착수",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "서로 다른 국가의 다른 원전 프로젝트임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "중국 톈완 원전 8호기 초기 핵연료 반입…세계 최대 원전 도약 추진",
+      "verdict": "different_thread"
     },
     "story-33983fe5b7d97043--story-362c511c2701fab3": {
       "gate": {
@@ -180229,6 +181116,23 @@
       "right_title": "기후부, AI 데이터센터 전용 전기요금제 설계 추진",
       "verdict": "different_thread"
     },
+    "story-354d6a8766c37d84--story-d791c540b4214eac": {
+      "gate": {
+        "at": "2026-12-21T19:54:09+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "정부, 동서울변환소 증설 합의 불발 시 특별법 적용 시사",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "정부의 강제 절차 시사 후 한전 인허가 착수",
+      "relationship": "cause_effect",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한전, 동서울변환소 증설 인허가 절차 착수…용인 반도체 전력 공급 핵심",
+      "verdict": "same_thread"
+    },
     "story-354d6a8766c37d84--story-e68db7837910a70c": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "정부, 동서울변환소 증설 합의 불발 시 특별법 적용 시사",
@@ -180746,6 +181650,17 @@
       "relationship": " same_matter",
       "reviewed_at": "2026-12-01T22:24:28.160322+00:00",
       "right_title": "LS마린솔루션, 신안우이 해상풍력 해저케이블 시공권 확보",
+      "verdict": "different_thread"
+    },
+    "story-358e930428e029f5--story-b4438c51b24d5083": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "추자해상풍력 사업자 공모 추진…전력수급계획 반영 불확실",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "제주 추자해상풍력과 덴마크의 행정 제도 운영은 별개다.",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "덴마크 에너지청, 해상풍력 통합 행정 시스템 '원스톱 숍' 운영",
       "verdict": "different_thread"
     },
     "story-358e930428e029f5--story-bd2518971f310bc9": {
@@ -182292,6 +183207,23 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-12-01T22:24:28.160322+00:00",
       "right_title": "미국 데이터센터 건설, 전력망 승인 지연 및 인허가 난항으로 차질",
+      "verdict": "same_thread"
+    },
+    "story-374a0710f843fd7c--story-54feb98242483f8e": {
+      "gate": {
+        "at": "2026-12-21T19:54:09+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "미국 민주당 상·하원 장악에 따른 에너지 정책 변화 전망",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "선거 결과 전망에서 구체적 정책 추진으로 발전",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "美 중간선거 이후 민주당 의회 주도…AI 인프라 및 전력망 인허가 개혁 전망",
       "verdict": "same_thread"
     },
     "story-374a0710f843fd7c--story-5912265ba9aa8cfe": {
@@ -187892,6 +188824,17 @@
       "right_title": "이형일 재경부 장관, 대미 원전 투자금 송금은 국내법 절차 완료 후 가능",
       "verdict": "same_thread"
     },
+    "story-3f2df935d0158def--story-8b250e83392b0fc3": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "이형일 재경부 장관, 대미 원전 투자금 송금은 국내법 절차 완료 후 가능",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "시점과 대상 프로젝트 범위가 다른 별개 사안",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "김정관 산업부 장관, 15일 방미…대미 전략투자 이행 협의",
+      "verdict": "different_thread"
+    },
     "story-3f2df935d0158def--story-8e205925596e9fd2": {
       "gate": {
         "at": "2026-10-02T22:30:17+00:00",
@@ -189911,6 +190854,23 @@
       "reviewed_at": "2026-11-12T22:22:59.846428+00:00",
       "right_title": "SK하이닉스, TSMC와 AI 메모리 동맹 강화…HBM 넘어 SSD까지 확대",
       "verdict": "different_thread"
+    },
+    "story-40ea133cc22e3773--story-b2aab3abb215889e": {
+      "gate": {
+        "at": "2026-12-21T19:54:09+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "삼성전자, 충청권 HBM 팹 가동 1년 앞당겨…정부 인프라 지원 약속",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "지방 팹 인프라 지원 약속이 산단 확정 및 추가 투자로 이어짐",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "정부, 호남 반도체 국가산단 438만평 확정…삼성 美 130조 투자",
+      "verdict": "same_thread"
     },
     "story-40ec19a4127d3147--story-44aee445afd6ac8f": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
@@ -192763,6 +193723,17 @@
       "right_title": "정부, 내년 1분기 전기요금 동결 방침…한전 부채 부담 지속",
       "verdict": "different_thread"
     },
+    "story-44ebf66ad79f317f--story-d791c540b4214eac": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "이종배 의원, 지역별 차등요금제 추진에 따른 한전 재무 악화 우려 제기",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "차등요금제 논란과 동서울변환소 인허가는 별개",
+      "relationship": "null",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한전, 동서울변환소 증설 인허가 절차 착수…용인 반도체 전력 공급 핵심",
+      "verdict": "different_thread"
+    },
     "story-44ebf66ad79f317f--story-dfa6d9a12ae86223": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "이종배 의원, 지역별 차등요금제 추진에 따른 한전 재무 악화 우려 제기",
@@ -194059,6 +195030,17 @@
       "right_title": "미 연준, AI 인프라 투자가 경제 및 물가에 미치는 영향 논의 본격화",
       "verdict": "same_thread"
     },
+    "story-4601273053d2e580--story-4fa710f2cc9bf142": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "美 FERC, 데이터센터-발전소 연계 전력망 규정 개정안 승인",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "미국 FERC와 국내 민주당의 서로 다른 정책",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "민주당, 메가특구법 및 전력 인프라 예산 연내 통과 추진",
+      "verdict": "different_thread"
+    },
     "story-4601273053d2e580--story-540d0db6d7f27ed7": {
       "gate": {
         "at": "2026-11-30T00:30:46+00:00",
@@ -194074,6 +195056,23 @@
       "relationship": "stage_progress",
       "reviewed_at": "2026-11-30T00:30:36.931867+00:00",
       "right_title": "미 상원, 데이터센터 전력망 증설비 부담 의무화 법안 통과",
+      "verdict": "same_thread"
+    },
+    "story-4601273053d2e580--story-54feb98242483f8e": {
+      "gate": {
+        "at": "2026-12-21T19:54:09+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "美 FERC, 데이터센터-발전소 연계 전력망 규정 개정안 승인",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "미국 전력망 및 인프라 인허가 규정 관련 동향",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "美 중간선거 이후 민주당 의회 주도…AI 인프라 및 전력망 인허가 개혁 전망",
       "verdict": "same_thread"
     },
     "story-4601273053d2e580--story-5534094b8bbb386e": {
@@ -194124,6 +195123,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-12-13T22:02:16.704166+00:00",
       "right_title": "강원도의회, 강릉 AI 데이터센터 유치 관련 행정사무조사 특위 가동",
+      "verdict": "different_thread"
+    },
+    "story-4601273053d2e580--story-5d9206b36ec486b5": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "美 FERC, 데이터센터-발전소 연계 전력망 규정 개정안 승인",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "미국 규정과 캐나다 에너지 전략으로 별개",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "캐나다, 2050 넷제로 달성을 위한 '트리플-더블' 에너지 전략 발표",
       "verdict": "different_thread"
     },
     "story-4601273053d2e580--story-6000eb6a34efba72": {
@@ -194213,6 +195223,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-12-05T20:45:35.897110+00:00",
       "right_title": "트럼프 행정부, 핵심 전력망 외국산 기기 제한 행정명령 서명",
+      "verdict": "different_thread"
+    },
+    "story-4601273053d2e580--story-86187e92a200835c": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "美 FERC, 데이터센터-발전소 연계 전력망 규정 개정안 승인",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "미국 규제와 정치권 동향으로 주체가 다름",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "美 중간선거 이후 민주당 의회 주도…AI 인프라 및 전력망 인허가 개혁 전망",
       "verdict": "different_thread"
     },
     "story-4601273053d2e580--story-9139fd0916b49ade": {
@@ -194315,6 +195336,17 @@
       "right_title": "미국 하원, AI 데이터센터 전력 비용 부담 의무화 법안 본회의 상정",
       "verdict": "same_thread"
     },
+    "story-4601273053d2e580--story-af99f2c05cce2e60": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "美 FERC, 데이터센터-발전소 연계 전력망 규정 개정안 승인",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "미국 FERC 규정과 영국 전력망 심사 기준은 별개",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "영국, 2030년 이후 전력망 접속 대기열 재편 및 심사 기준 강화",
+      "verdict": "different_thread"
+    },
     "story-4601273053d2e580--story-b48b10277724a425": {
       "gate": {
         "at": "2026-11-30T00:30:46+00:00",
@@ -194369,6 +195401,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-11-30T00:30:36.931867+00:00",
       "right_title": "유럽 내 데이터센터 신규 건설 반대 시위 확산",
+      "verdict": "different_thread"
+    },
+    "story-4601273053d2e580--story-ccee58448a8743f4": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "美 FERC, 데이터센터-발전소 연계 전력망 규정 개정안 승인",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "미국 규제와 한국 규제 정책임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "정부, 송전선로 신설 시 송전탑 공동 이용 우선 검토 규정 신설",
       "verdict": "different_thread"
     },
     "story-4601273053d2e580--story-cdafcc8ca14b489b": {
@@ -199868,6 +200911,17 @@
       "right_title": "원안위, SMR 규제담당과 정식 조직화 및 내년 예산 3,030억 편성",
       "verdict": "different_thread"
     },
+    "story-4d181084fd09b33f--story-881bbfbe307e3e89": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "원안위, 고리 3·4호기 계속운전 허가 의결…2034년까지 가동",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "계속운전 허가 의결과 관리자 임명 요건 개정은 별개",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "원안위, 원자력발전소 고급관리자 임명 요건 개정안 의결",
+      "verdict": "different_thread"
+    },
     "story-4d181084fd09b33f--story-891f3444878aae3f": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "한빛 2호기 운영허가 만료로 가동 정지…내년 계속운전 심의 예정",
@@ -200011,6 +201065,28 @@
       "right_title": "한수원, 한빛원전 부지 내 사용후핵연료 저장시설 설명회 개최",
       "verdict": "different_thread"
     },
+    "story-4d181084fd09b33f--story-b3b63b37c5a97e5e": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "원안위, 고리 3·4호기 계속운전 허가 의결…2034년까지 가동",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "계속운전 허가와 방폐물 시설 변경허가는 다른 사안",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "원안위, 중저준위 방폐물 표층처분시설 건설·운영 변경허가 의결",
+      "verdict": "different_thread"
+    },
+    "story-4d181084fd09b33f--story-b3faed7a2fd66eec": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "원안위, 고리 3·4호기 계속운전 허가 의결…2034년까지 가동",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "개별 원전 계속운전과 원자력시설 물리적방호 규정 개정은 다름",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "원안위, 원자력시설 물리적방호 규제 전주기 관리체계로 개편",
+      "verdict": "different_thread"
+    },
     "story-4d181084fd09b33f--story-b97c22bb9cfd168d": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "한빛 2호기 운영허가 만료로 가동 정지…내년 계속운전 심의 예정",
@@ -200119,6 +201195,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-10-12T21:55:20.372872+00:00",
       "right_title": "국회 국정감사 2주차, 원자력안전위원회 등 주요 상임위 감사",
+      "verdict": "different_thread"
+    },
+    "story-4d181084fd09b33f--story-c9fdba8c087ca6e3": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "원안위, 고리 3·4호기 계속운전 허가 의결…2034년까지 가동",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "고리 3·4호기 계속운전과 한울원전 지하수 조사는 무관",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "원안위, 한울원전 지하수 삼중수소 검출 관련 조사 착수",
       "verdict": "different_thread"
     },
     "story-4d181084fd09b33f--story-ca6e1b2ee581d590": {
@@ -200851,6 +201938,62 @@
       "right_title": "한미, 핵추진잠수함 및 핵연료 재처리 협의 신속 재개 합의",
       "verdict": "different_thread"
     },
+    "story-4d4703c582f7e144--story-7b61f0822835fdc6": {
+      "gate": {
+        "at": "2026-12-21T19:54:09+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "트럼프 대통령, 필리핀 항만 재벌과 골프 회동…원전 사업 협력 논의",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "필리핀 원전 협력 논의의 연장선",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "트럼프 미 대통령, 필리핀에 원전 기술 협력 제안",
+      "verdict": "same_thread"
+    },
+    "story-4d4703c582f7e144--story-8084e0cea8baced9": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "트럼프 대통령, 필리핀 항만 재벌과 골프 회동…원전 사업 협력 논의",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "비공식 회동과 한미정상회담은 서로 다른 외교 일정이다.",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "이재명 대통령, 19일 트럼프와 한미정상회담…대미 투자 및 안보 현안 논의",
+      "verdict": "different_thread"
+    },
+    "story-4d4703c582f7e144--story-baf11bf8b214942a": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "트럼프 대통령, 필리핀 항만 재벌과 골프 회동…원전 사업 협력 논의",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "서로 다른 인물과의 개별 회동이다.",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "이재명 대통령, APEC 계기 푸틴 러시아 대통령과 첫 회동",
+      "verdict": "different_thread"
+    },
+    "story-4d4703c582f7e144--story-d608ac40a72aad2c": {
+      "gate": {
+        "at": "2026-12-21T19:54:09+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "트럼프 대통령, 필리핀 항만 재벌과 골프 회동…원전 사업 협력 논의",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "미국의 필리핀 원전 협력 제안 및 관련 논의의 연장선이다.",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "트럼프 미 대통령, 필리핀에 원전 기술 협력 제안",
+      "verdict": "same_thread"
+    },
     "story-4d5bf6f05d2db61b--story-591e1596c506abe7": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "정부, 추석 연휴 낮 시간대 전기차 충전요금 50% 할인 시행",
@@ -200961,6 +202104,28 @@
       "right_title": "동해안~수도권 HVDC 사업, 주민투표 부결로 후속 절차 난항",
       "verdict": "different_thread"
     },
+    "story-4d5cf714d0112b21--story-4fa710f2cc9bf142": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "엔비디아, AI 인프라 금융 지원을 전력·부지 확보 중심으로 전환",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "기업 전략 수정과 국내 입법 추진으로 별개 사안이다.",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "민주당, 메가특구법 및 전력 인프라 예산 연내 통과 추진",
+      "verdict": "different_thread"
+    },
+    "story-4d5cf714d0112b21--story-5d1872117b954656": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "엔비디아, AI 인프라 금융 지원을 전력·부지 확보 중심으로 전환",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "엔비디아 전략 변화와 강원도의회 특위는 다른 사안",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "강원도의회, 강릉 AI 데이터센터 유치 관련 행정사무조사 특위 가동",
+      "verdict": "different_thread"
+    },
     "story-4d5cf714d0112b21--story-6958421adb3eed2a": {
       "gate": {
         "at": "2026-10-21T22:41:08+00:00",
@@ -201031,6 +202196,28 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-12-10T19:46:57.496958+00:00",
       "right_title": "엔비디아, 재무보고서 통해 AI 인프라 재정 위험 및 수출 통제 경고",
+      "verdict": "different_thread"
+    },
+    "story-4d5cf714d0112b21--story-9167d4d4911ec75e": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "엔비디아, AI 인프라 금융 지원을 전력·부지 확보 중심으로 전환",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "엔비디아 투자 전략과 영국 데이터센터 정책은 별개",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "영국 정부, 녹색당의 AI 데이터센터 건설 중단 요구 거부",
+      "verdict": "different_thread"
+    },
+    "story-4d5cf714d0112b21--story-e1f4639a9ae3f2b6": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "엔비디아, AI 인프라 금융 지원을 전력·부지 확보 중심으로 전환",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "엔비디아와 스페이스X의 개별 기업 동향",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "스페이스X, 3분기 AI 매출 9배 급증하며 흑자 전환",
       "verdict": "different_thread"
     },
     "story-4d5cf714d0112b21--story-e82fc380d3625db7": {
@@ -201278,6 +202465,23 @@
       "right_title": "국회입법조사처, 전기요금 정상화 계획 및 한전 부채 해결 방안 촉구",
       "verdict": "different_thread"
     },
+    "story-4da6c51fec05a8ea--story-62d2740e287f467a": {
+      "gate": {
+        "at": "2026-12-21T19:54:09+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "외교부-해외건설협회, 원전·SMR 등 해외 수주 지원 협력 강화",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "동일한 내용의 중복 기사",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "외교부-해외건설협회, 원전·SMR 등 해외 수주 지원 협력 강화",
+      "verdict": "same_thread"
+    },
     "story-4da6c51fec05a8ea--story-66f216663c3f0437": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "외교부-해외건설협회, 원전·SMR 등 해외 수주 지원 협력 강화",
@@ -201370,6 +202574,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-11-27T21:55:42.755737+00:00",
       "right_title": "한일, 에너지 안보 강화 위해 LNG 공동구매 및 SMR 협력 논의",
+      "verdict": "different_thread"
+    },
+    "story-4da6c51fec05a8ea--story-f8ba7787a0786e80": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "외교부-해외건설협회, 원전·SMR 등 해외 수주 지원 협력 강화",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "해외 수주 지원 정책과 국가 간 협력 회의",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "외교부, 튀르키예와 국장급 협의…SMR 등 원전 협력 확대 논의",
       "verdict": "different_thread"
     },
     "story-4da6c51fec05a8ea--story-fb5d83881f113de0": {
@@ -202490,6 +203705,17 @@
       "right_title": "한수원-공군 미사일방어사령부, 원전 방호 협력 업무협약 체결",
       "verdict": "different_thread"
     },
+    "story-4e770166508c1f66--story-558f06d8c58949e2": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한수원, 원전 30기 대상 '정부승인 차액계약(VC)' 12월 체결 추진",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "차액계약 체결 추진과 수출통제 간담회는 다른 사안이다.",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "원안위, 원전 수출 기업 대상 수출통제 간담회 개최",
+      "verdict": "different_thread"
+    },
     "story-4e770166508c1f66--story-5664df98141a60e0": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "한수원, 원전 30기 대상 '정부승인 차액계약(VC)' 12월 체결 추진",
@@ -203236,6 +204462,17 @@
       "right_title": "폴란드 투자자그룹, 삼성물산 참여 SGE 유럽 SMR 사업에 1720억 투자",
       "verdict": "same_thread"
     },
+    "story-4f2c661bbe16dbff--story-f5387c673522c244": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "폴란드 투자자그룹, 삼성물산 참여 SGE 유럽 SMR 사업에 1720억 투자",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "유럽 SMR 투자와 미국 오하이오 SMR 사업은 별개",
+      "relationship": "null",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "엘리멘틀파워, 오하이오주 1.5GW SMR 사업에 BWRX-300 활용 추진",
+      "verdict": "different_thread"
+    },
     "story-4f2c661bbe16dbff--story-f69c839a824cf47d": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "폴란드 투자자그룹, 삼성물산 참여 SGE 유럽 SMR 사업에 1720억 투자",
@@ -203289,6 +204526,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-12-11T22:28:42.001455+00:00",
       "right_title": "에티오피아, 1200MW급 원전 2기 건설 추진…러시아와 협력",
+      "verdict": "different_thread"
+    },
+    "story-4f7d0139d81c99ae--story-665feb54dfbd879f": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "네덜란드 정부, 신규 원전 2기 후보지로 테르뇌전 선정",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "네덜란드 신규 원전 부지 선정과 대드론특별법은 별개 사안",
+      "relationship": "",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "정부, 대드론특별법 추진…원전 등 국가중요시설 방호 체계 강화",
       "verdict": "different_thread"
     },
     "story-4f7d0139d81c99ae--story-90031490d7ae4f5c": {
@@ -205367,6 +206615,17 @@
       "right_title": "대전 시민단체, 신계룡∼신천안 송전선로 노선 확정 백지화 촉구",
       "verdict": "different_thread"
     },
+    "story-51b63530fdde39c4--story-d791c540b4214eac": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "공군 1호기 정보유출 의심 보안업체, 원자력·전력 공공기관 보안관제 수행",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "보안관제 문제와 변환소 인허가 사업임",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한전, 동서울변환소 증설 인허가 절차 착수…용인 반도체 전력 공급 핵심",
+      "verdict": "different_thread"
+    },
     "story-51b63530fdde39c4--story-dffe5181d554fc6d": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "공군 1호기 정보유출 의심 보안업체, 원자력·전력 공공기관 보안관제 수행",
@@ -207139,6 +208398,17 @@
       "right_title": "미 NRC, 웨스팅하우스 AP1000 표준설계인가 갱신 규칙 철회",
       "verdict": "different_thread"
     },
+    "story-53bce9fe9fcb6487--story-d108bebdc972c8f2": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "폴란드, 내년 초 웨스팅하우스와 제1원전 EPC 본계약 체결",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "폴란드 원전 본계약과 SMR 생산거점은 별개다",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "경남도-두산에너빌리티, SMR 생산거점 조성 협력 강화",
+      "verdict": "different_thread"
+    },
     "story-53bce9fe9fcb6487--story-d5217cd852b861bd": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "폴란드 원전 건설 컨소시엄, EPC 계약 주요 상업 조건 합의",
@@ -208678,6 +209948,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-10-13T19:36:11.671952+00:00",
       "right_title": "국내 원전 8기 해수온도 설계 상한 육박…한수원, 설비 개선 시급",
+      "verdict": "different_thread"
+    },
+    "story-54a52b596a1678e2--story-665feb54dfbd879f": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한수원-공군 미사일방어사령부, 원전 방호 협력 업무협약 체결",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "방호 협력 MOU와 대드론특별법 추진은 별개임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "정부, 대드론특별법 추진…원전 등 국가중요시설 방호 체계 강화",
       "verdict": "different_thread"
     },
     "story-54a52b596a1678e2--story-6d00f77384929425": {
@@ -212509,6 +213790,17 @@
       "right_title": "가스연맹, 중동발 LNG 공급 충격 대응 및 수급체계 재정비 논의",
       "verdict": "different_thread"
     },
+    "story-5b6800e87ec40aa0--story-cf9c89f1e30a04e2": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "국회 국감서 SMR 규제 인력 부족 지적…심사 지연 손실 1.9조 우려",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "국감 지적과 법안 발의는 다른 사안임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "김위상 의원 등, 원자력안전법 개정안 발의…면허시험 부정행위 응시제한 5년으로 연장",
+      "verdict": "different_thread"
+    },
     "story-5b6800e87ec40aa0--story-e5dd914c17bd60cc": {
       "gate": {
         "at": "2026-12-11T22:29:59+00:00",
@@ -213942,6 +215234,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-12-14T22:23:42.611150+00:00",
       "right_title": "미 DOE, PJM에 데이터센터 전력망 비용 부담 주체 명확화 촉구",
+      "verdict": "different_thread"
+    },
+    "story-5de031ee6b7a6aab--story-b9f32af163dec81a": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "미국 에너지부, 24일 외국산 전력망 장비 규제 이행 규정 발표 임박",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "미국 규제 동향과 개별 기업의 해체 장비 수출은 무관함",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "우진엔텍, 원전 해체용 방사선 측정 영상장치 개발 및 미국 수출",
       "verdict": "different_thread"
     },
     "story-5de031ee6b7a6aab--story-baca5170b9b93ee2": {
@@ -215739,6 +217042,17 @@
       "right_title": "LS마린솔루션, 신안우이 해상풍력 해저케이블 시공권 확보",
       "verdict": "different_thread"
     },
+    "story-5fe3eac18a020401--story-b4438c51b24d5083": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제주도, 추자해상풍력 제12차 전력수급기본계획 반영 건의",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "국내 추자해상풍력과 덴마크 제도는 무관함",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "덴마크 에너지청, 해상풍력 통합 행정 시스템 '원스톱 숍' 운영",
+      "verdict": "different_thread"
+    },
     "story-5fe3eac18a020401--story-b5d06ef84d955370": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "제주도, 추자해상풍력 제12차 전력수급기본계획 반영 건의",
@@ -216530,6 +217844,17 @@
       "right_title": "LS마린솔루션, 신안우이 해상풍력 해저케이블 시공권 확보",
       "verdict": "different_thread"
     },
+    "story-6002bbd9aac821c7--story-b4438c51b24d5083": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "정부, 2040년까지 석탄발전 60기 폐지 및 해상풍력 45GW 확대 추진",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "국내 정부 계획과 덴마크 에너지청 제도는 무관함",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "덴마크 에너지청, 해상풍력 통합 행정 시스템 '원스톱 숍' 운영",
+      "verdict": "different_thread"
+    },
     "story-6002bbd9aac821c7--story-bf5e53695dfea315": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "정부, 2040년까지 석탄발전 60기 폐지 및 해상풍력 45GW 확대 추진",
@@ -217218,6 +218543,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-11-07T19:48:59.735803+00:00",
       "right_title": "LS마린솔루션, 신안우이 해상풍력 해저케이블 시공권 확보",
+      "verdict": "different_thread"
+    },
+    "story-60b0002a231795d6--story-b4438c51b24d5083": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제주도, 추자해상풍력 제12차 전력수급기본계획 반영 건의",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "국내 제주도 사업과 덴마크 제도는 무관함",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "덴마크 에너지청, 해상풍력 통합 행정 시스템 '원스톱 숍' 운영",
       "verdict": "different_thread"
     },
     "story-60b0002a231795d6--story-b5d06ef84d955370": {
@@ -218072,6 +219408,17 @@
       "right_title": "LS마린솔루션, 신안우이 해상풍력 해저케이블 시공권 확보",
       "verdict": "different_thread"
     },
+    "story-61a5f60c93ec4e8e--story-b4438c51b24d5083": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "영국 송전망 현대화 사업 본격화…국내 전력기기 기업 수주 확대",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "영국 송전망 투자와 덴마크 해상풍력 시스템은 다름",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "덴마크 에너지청, 해상풍력 통합 행정 시스템 '원스톱 숍' 운영",
+      "verdict": "different_thread"
+    },
     "story-61a5f60c93ec4e8e--story-c5acbde6bff5c3ae": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "영국 송전망 현대화 사업 본격화…국내 전력기기 기업 수주 확대",
@@ -218866,6 +220213,17 @@
       "right_title": "현대건설, 미국 FANCO와 차세대 SMR 'EAGL-1' 기술자문 기본계약 체결",
       "verdict": "different_thread"
     },
+    "story-62d2740e287f467a--story-66f216663c3f0437": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "외교부-해외건설협회, 원전·SMR 등 해외 수주 지원 협력 강화",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "정부 수주 지원 정책과 국가 간 협정임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한-카자흐, 원전·SMR 공동 R&D 추진 등 포괄적 전략동반자 격상",
+      "verdict": "different_thread"
+    },
     "story-62d2740e287f467a--story-9cf410fefde41e7a": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "미국 SMR 시장, 한국 기업 EPC 파트너십 독점 체제 구축",
@@ -218987,6 +220345,28 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-11-25T19:59:48.886504+00:00",
       "right_title": "정부, 미국 대형 원전 8기 건설 협상 지속…한국형 원전 2기 진출 확보",
+      "verdict": "different_thread"
+    },
+    "story-62d2740e287f467a--story-f8ba7787a0786e80": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "외교부-해외건설협회, 원전·SMR 등 해외 수주 지원 협력 강화",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "외교부의 정책과 국가별 외교 협의는 별개 사안",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "외교부, 튀르키예와 국장급 협의…SMR 등 원전 협력 확대 논의",
+      "verdict": "different_thread"
+    },
+    "story-62d2740e287f467a--story-fb5d83881f113de0": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "외교부-해외건설협회, 원전·SMR 등 해외 수주 지원 협력 강화",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "주체와 국가별 프로젝트가 다름",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "미국, 동남아 원전 시장 공략 위해 123 협정 및 SMR 기술 지원 확대",
       "verdict": "different_thread"
     },
     "story-62f01ef451726d6d--story-8be9f189b73983db": {
@@ -219936,6 +221316,50 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-11-14T22:27:33.332286+00:00",
       "right_title": "일본 정부, 데이터센터 전력망 접속규율 강화 및 지방분산 추진",
+      "verdict": "different_thread"
+    },
+    "story-665feb54dfbd879f--story-881bbfbe307e3e89": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "정부, 대드론특별법 추진…원전 등 국가중요시설 방호 체계 강화",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "대드론법과 원안위 관리자 임명 요건은 다름",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "원안위, 원자력발전소 고급관리자 임명 요건 개정안 의결",
+      "verdict": "different_thread"
+    },
+    "story-665feb54dfbd879f--story-e4740babeaf131bf": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "정부, 대드론특별법 추진…원전 등 국가중요시설 방호 체계 강화",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "대드론법 추진과 사이버 보안 요구로 별개",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "국회, 국가 핵심 기반시설 사이버 보안체계 전면 재설계 요구",
+      "verdict": "different_thread"
+    },
+    "story-665feb54dfbd879f--story-e81e4a383bf8089f": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "정부, 대드론특별법 추진…원전 등 국가중요시설 방호 체계 강화",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "국내 대드론법과 미 에너지부 규정은 무관함",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "미 에너지부, 원전 종사자 방사선 방호 규정 폐지 제안",
+      "verdict": "different_thread"
+    },
+    "story-665feb54dfbd879f--story-ea3cd0e3c5ec410e": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "정부, 대드론특별법 추진…원전 등 국가중요시설 방호 체계 강화",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "원전 방호 법안과 LNG 발전 기준임",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "정부, 제12차 전기본 내 LNG 발전 탄소 배출 기준 검토",
       "verdict": "different_thread"
     },
     "story-66738c9585266a88--story-6a2b22b3dbf81a01": {
@@ -223327,6 +224751,17 @@
       "right_title": "LS마린솔루션, 신안우이 해상풍력 해저케이블 시공권 확보",
       "verdict": "different_thread"
     },
+    "story-6acafd49b7d229b3--story-b4438c51b24d5083": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "오스테드, 미국 로드아일랜드 해상풍력 704MW 상업운전 개시",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "미국 해상풍력 상업운전과 덴마크 행정 시스템은 무관하다.",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "덴마크 에너지청, 해상풍력 통합 행정 시스템 '원스톱 숍' 운영",
+      "verdict": "different_thread"
+    },
     "story-6acafd49b7d229b3--story-e83e576c4b640b0d": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "오스테드, 미국 로드아일랜드 해상풍력 704MW 상업운전 개시",
@@ -223783,6 +225218,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-11-26T23:27:35.511171+00:00",
       "right_title": "LS마린솔루션, 신안우이 해상풍력 해저케이블 시공권 확보",
+      "verdict": "different_thread"
+    },
+    "story-6bbdbbafc0424c8a--story-b4438c51b24d5083": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "국내 해상풍력, 착공 지연 해소 위한 인허가 일원화 필요성 제기",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "국내 해상풍력 인허가 지적과 덴마크 제도는 무관함",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "덴마크 에너지청, 해상풍력 통합 행정 시스템 '원스톱 숍' 운영",
       "verdict": "different_thread"
     },
     "story-6bbdbbafc0424c8a--story-b5d06ef84d955370": {
@@ -224967,6 +226413,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-11-18T21:00:49.951615+00:00",
       "right_title": "한미 원전 프레임워크 후속 협상 과제 산적",
+      "verdict": "different_thread"
+    },
+    "story-6d00f77384929425--story-d791c540b4214eac": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한수원-한전, 내년 1월부터 원전 정부승인차액계약(CfD) 5년간 적용",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "CfD 도입과 변환소 인허가는 다른 사업임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한전, 동서울변환소 증설 인허가 절차 착수…용인 반도체 전력 공급 핵심",
       "verdict": "different_thread"
     },
     "story-6d00f77384929425--story-dc6bafe4a98a9dfc": {
@@ -229437,6 +230894,17 @@
       "right_title": "트럼프 관세 위협에 국내 전력기기 업계, 미국 현지 생산 고심",
       "verdict": "different_thread"
     },
+    "story-72c781ab79d1fca5--story-b9f32af163dec81a": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "LS일렉트릭, 美 빅테크와 1689억원 규모 데이터센터 배전반 장기공급계약 체결",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "서로 다른 기업의 별개 수출 계약임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "우진엔텍, 원전 해체용 방사선 측정 영상장치 개발 및 미국 수출",
+      "verdict": "different_thread"
+    },
     "story-72c781ab79d1fca5--story-bbbc9be4705fff01": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "LS일렉트릭, 북미 AI 데이터센터향 1,800억원 규모 초고압 변압기 수주",
@@ -230209,6 +231677,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-10-23T21:52:14.662808+00:00",
       "right_title": "LS마린솔루션, 신안우이 해상풍력 해저케이블 시공권 확보",
+      "verdict": "different_thread"
+    },
+    "story-73014f2a0180bc52--story-b4438c51b24d5083": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "정부, 2040년까지 석탄발전 60기 폐지 및 해상풍력 45GW 확대 추진",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "국내 석탄발전 폐지와 덴마크 제도는 무관함",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "덴마크 에너지청, 해상풍력 통합 행정 시스템 '원스톱 숍' 운영",
       "verdict": "different_thread"
     },
     "story-73014f2a0180bc52--story-c2d8c771daf24eb2": {
@@ -232994,6 +234473,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-11-25T19:59:48.886504+00:00",
       "right_title": "IAEA, 슬로바키아 원자력 안전 규제 체계 강화 노력 평가",
+      "verdict": "different_thread"
+    },
+    "story-7705150454a9540b--story-8aea3a6283cfc4ce": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한수원, i-SMR 건설 기간 단축 위한 강판 콘크리트 구조 실증 완료",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "기술 실증과 해킹 사건은 다른 사안임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한수원, 유자격공급자관리시스템 해킹으로 임직원 개인정보 유출",
       "verdict": "different_thread"
     },
     "story-7705150454a9540b--story-c9481e853139fd0b": {
@@ -238891,6 +240381,17 @@
       "right_title": "대전 시민단체, 신계룡∼신천안 송전선로 노선 확정 백지화 촉구",
       "verdict": "different_thread"
     },
+    "story-812ba6100657c8fa--story-d791c540b4214eac": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한국전력기술, 외부 파견직원에 원전 핵심 설계 도면 5년간 노출 방치",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "설계 도면 노출 사건과 변환소 인허가는 별개",
+      "relationship": "null",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한전, 동서울변환소 증설 인허가 절차 착수…용인 반도체 전력 공급 핵심",
+      "verdict": "different_thread"
+    },
     "story-812ba6100657c8fa--story-dffe5181d554fc6d": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "한국전력기술, 외부 파견직원에 원전 핵심 설계 도면 5년간 노출 방치",
@@ -240391,6 +241892,17 @@
       "relationship": "stage_progress",
       "reviewed_at": "2026-10-02T22:29:48.709022+00:00",
       "right_title": "정부, SMR·ESS 등 포함 20년 장기 기후에너지 기술 청사진 마련",
+      "verdict": "different_thread"
+    },
+    "story-84aa95a96805fddf--story-8b250e83392b0fc3": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "이형일 재경부 장관, 대미 원전 투자금 송금은 국내법 절차 완료 후 가능",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "중복 입력된 항목으로 본문 0번과 동일한 사안임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "김정관 산업부 장관, 15일 방미…대미 전략투자 이행 협의",
       "verdict": "different_thread"
     },
     "story-84aa95a96805fddf--story-9731768607f17c64": {
@@ -242160,6 +243672,17 @@
       "right_title": "미 상원, 에너지 프로젝트 인허가 간소화 법안 합의",
       "verdict": "different_thread"
     },
+    "story-897214867491264f--story-a4cff403d7cd67f3": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "Lynxeo, 사이즈웰 C 원전 케이블 공급 계약 체결",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "서로 다른 원전 프로젝트의 공급 계약이다.",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "EDF, EPR2 원전 6기 건설을 위한 120억 유로 규모 토목 계약 체결",
+      "verdict": "different_thread"
+    },
     "story-897214867491264f--story-c3f7bd0e60d4e425": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "Lynxeo, 사이즈웰 C 원전 케이블 공급 계약 체결",
@@ -242987,6 +244510,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-12-20T19:43:26.080177+00:00",
       "right_title": "한수원, 체코 두코바니 원전 건설허가 내년 4월 신청 예정",
+      "verdict": "different_thread"
+    },
+    "story-8aea3a6283cfc4ce--story-bb5be47ba3fd8a11": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한수원, 유자격공급자관리시스템 해킹으로 임직원 개인정보 유출",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "해킹 사고와 체코 원전 시공사 교체는 무관함",
+      "relationship": "",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한수원, 체코 원전 시공사 교체 착수…공사비 갈등 심화",
       "verdict": "different_thread"
     },
     "story-8aea3a6283cfc4ce--story-ca6e1b2ee581d590": {
@@ -243873,6 +245407,17 @@
       "relationship": "",
       "reviewed_at": "2026-11-27T21:55:42.755737+00:00",
       "right_title": "아르헨티나 Nucleoeléctrica, 캐나다 Candu Energy와 원전 서비스 협약 체결",
+      "verdict": "different_thread"
+    },
+    "story-8d0bc3f61f83f51e--story-b9f32af163dec81a": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한국원자력환경공단, 원전 해체 대비 핵종분석 심포지엄 개최",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "국내 심포지엄 개최와 개별 기업의 미국 수출 계약은 별개",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "우진엔텍, 원전 해체용 방사선 측정 영상장치 개발 및 미국 수출",
       "verdict": "different_thread"
     },
     "story-8d0bc3f61f83f51e--story-da17fa6f7f9fd2f3": {
@@ -251968,6 +253513,17 @@
       "right_title": "한미 정상, 원자력 협정 및 핵잠수함 협력 심화 합의",
       "verdict": "same_thread"
     },
+    "story-9b8254df89532e88--story-cf9c89f1e30a04e2": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "유용원 의원, '핵추진잠수함 특별법' 발의…컨트롤타워 설치 추진",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "핵추진잠수함 법안과 원자력안전법 개정안은 별개 사안",
+      "relationship": "",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "김위상 의원 등, 원자력안전법 개정안 발의…면허시험 부정행위 응시제한 5년으로 연장",
+      "verdict": "different_thread"
+    },
     "story-9b8254df89532e88--story-d969d850e7f67797": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "유용원 의원, '핵추진잠수함 특별법' 발의…컨트롤타워 설치 추진",
@@ -252569,6 +254125,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-12-15T22:50:26.231562+00:00",
       "right_title": "LS마린솔루션, 신안우이 해상풍력 해저케이블 시공권 확보",
+      "verdict": "different_thread"
+    },
+    "story-9d64a92df270279e--story-b4438c51b24d5083": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한수원 컨소시엄, 전북 서남권 해상풍력 확산단지1 사업 실시협약 체결",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "한수원 해상풍력 협약과 덴마크 행정 시스템은 별개",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "덴마크 에너지청, 해상풍력 통합 행정 시스템 '원스톱 숍' 운영",
       "verdict": "different_thread"
     },
     "story-9d64a92df270279e--story-c40700f5efc73fe8": {
@@ -254140,6 +255707,17 @@
       "relationship": "",
       "reviewed_at": "2026-10-27T22:24:22.123185+00:00",
       "right_title": "미 행정명령 14421호, 중국산 전력망 장비 사용 제한 리스크 관리 필요",
+      "verdict": "different_thread"
+    },
+    "story-a1855300ec9e9673--story-b9f32af163dec81a": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "트럼프 관세 위협에 국내 전력기기 업계, 미국 현지 생산 고심",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "관세 관련 업계 고심과 특정 기업의 미국 수출은 별개",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "우진엔텍, 원전 해체용 방사선 측정 영상장치 개발 및 미국 수출",
       "verdict": "different_thread"
     },
     "story-a1855300ec9e9673--story-beea22bcd8d37dde": {
@@ -256574,6 +258152,23 @@
       "right_title": "전남광주 서남권 반도체 클러스터, 전력·용수 공급 계획 확정 및 2030년 양산 목표",
       "verdict": "different_thread"
     },
+    "story-a63e79f778969ca2--story-d791c540b4214eac": {
+      "gate": {
+        "at": "2026-12-21T19:54:09+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "정부, 용인 반도체 산단 전력망 확충 위해 특별법 적용 검토",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "변환소 증설 검토 후 인허가 절차 착수로 이어짐",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한전, 동서울변환소 증설 인허가 절차 착수…용인 반도체 전력 공급 핵심",
+      "verdict": "same_thread"
+    },
     "story-a63e79f778969ca2--story-dad000f44333a347": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "정부, 용인 반도체 산단 전력망 확충 위해 특별법 적용 검토",
@@ -256843,6 +258438,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-09-20T19:50:20.531512+00:00",
       "right_title": "LS마린솔루션, 신안우이 해상풍력 해저케이블 시공권 확보",
+      "verdict": "different_thread"
+    },
+    "story-a71ed0190b30aa57--story-b4438c51b24d5083": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "미국 기업 4곳, 한국에 20억 달러 규모 투자 신고",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "국내 외국인 투자 신고와 덴마크 행정 시스템은 무관",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "덴마크 에너지청, 해상풍력 통합 행정 시스템 '원스톱 숍' 운영",
       "verdict": "different_thread"
     },
     "story-a71ed0190b30aa57--story-be5a975b4513aea4": {
@@ -257180,6 +258786,17 @@
       "relationship": "none",
       "reviewed_at": "2026-12-18T22:24:03.255842+00:00",
       "right_title": "이주희 의원, 원자력안전법 개정안 발의…규제 전문성 및 독립성 강화",
+      "verdict": "different_thread"
+    },
+    "story-a7c66c7df1deef61--story-cf9c89f1e30a04e2": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "이진숙 의원, 원전 AI 개발 및 안전관리 통합 법안 발의",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "발의 주체와 법안의 목적이 상이함",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "김위상 의원 등, 원자력안전법 개정안 발의…면허시험 부정행위 응시제한 5년으로 연장",
       "verdict": "different_thread"
     },
     "story-a7c66c7df1deef61--story-e3337315de9c0677": {
@@ -258901,6 +260518,17 @@
       "right_title": "고리·한빛·한울 사용후핵연료 저장시설 포화 임박…건식저장 대책 시급",
       "verdict": "different_thread"
     },
+    "story-aec44fbc6dc629ce--story-b4438c51b24d5083": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "LS마린솔루션, 신안우이 해상풍력 해저케이블 시공권 확보",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "서로 다른 해상풍력 사업과 지역이다",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "덴마크 에너지청, 해상풍력 통합 행정 시스템 '원스톱 숍' 운영",
+      "verdict": "different_thread"
+    },
     "story-aec44fbc6dc629ce--story-e83e576c4b640b0d": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "LS마린솔루션, 신안우이 해상풍력 해저케이블 시공권 확보",
@@ -260449,6 +262077,17 @@
       "right_title": "트럼프 행정부, 대중국 반도체 규제 강화 및 데이터센터 인허가 신속 처리 추진",
       "verdict": "different_thread"
     },
+    "story-b354c3b51db5cc3f--story-e4a9e294ff2e3c58": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "미국 상무부, 전력 반도체 연구개발에 3억 8900만 달러 지원",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "전력 반도체 R&D 지원과 AI칩 수출통제는 다른 정책",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "미국, 제3국 데이터센터 AI칩 수출통제 강화…중국 반발",
+      "verdict": "different_thread"
+    },
     "story-b354c3b51db5cc3f--story-ebfc8b452964833f": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "미국 상무부, 전력 반도체 연구개발에 3억 8900만 달러 지원",
@@ -260685,6 +262324,17 @@
       "reviewed_at": "2026-11-13T22:15:02.825438+00:00",
       "right_title": "원안위, 운전 중 정기검사 도입 등 안전규제 체계 개편",
       "verdict": "same_thread"
+    },
+    "story-b4438c51b24d5083--story-e83e576c4b640b0d": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "덴마크 에너지청, 해상풍력 통합 행정 시스템 '원스톱 숍' 운영",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "덴마크 제도와 개별 기업의 프로젝트 보류임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "오스테드, 인천 해상풍력 1.4GW 사업 입찰 보류 및 재검토",
+      "verdict": "different_thread"
     },
     "story-b44acaf91249deb5--story-c91779c46888e8eb": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
@@ -261315,6 +262965,17 @@
       "relationship": "",
       "reviewed_at": "2026-11-07T19:48:59.735803+00:00",
       "right_title": "한국, SMR 인허가 절차 가속화 추진",
+      "verdict": "different_thread"
+    },
+    "story-b6b57c9d340f931a--story-cf9c89f1e30a04e2": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "이주희 의원, 원자력안전법 개정안 발의…규제 전문성 및 독립성 강화",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "발의 의원과 개정 내용이 다름",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "김위상 의원 등, 원자력안전법 개정안 발의…면허시험 부정행위 응시제한 5년으로 연장",
       "verdict": "different_thread"
     },
     "story-b6b57c9d340f931a--story-e95bbb3445c5f10a": {
@@ -262158,6 +263819,39 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-11-14T22:27:33.332286+00:00",
       "right_title": "Last Energy, 미 DOE로부터 원자로 안전분석(DSA) 승인 획득",
+      "verdict": "different_thread"
+    },
+    "story-b9f32af163dec81a--story-bbbc9be4705fff01": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "우진엔텍, 원전 해체용 방사선 측정 영상장치 개발 및 미국 수출",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "서로 다른 기업의 독립된 계약 사건",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "LS일렉트릭, 美 빅테크와 1689억원 규모 데이터센터 배전반 장기공급계약 체결",
+      "verdict": "different_thread"
+    },
+    "story-b9f32af163dec81a--story-beea22bcd8d37dde": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "우진엔텍, 원전 해체용 방사선 측정 영상장치 개발 및 미국 수출",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "원전 해체 장비 수출과 전력기기 수출 동향",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한국 전력기기 수출, AI 데이터센터 수요 힘입어 2020년 대비 2배 급증",
+      "verdict": "different_thread"
+    },
+    "story-b9f32af163dec81a--story-d6bb83d1f184fc66": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "우진엔텍, 원전 해체용 방사선 측정 영상장치 개발 및 미국 수출",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "우진엔텍 장비 수출과 트럼프의 해외 데이터센터 규제는 다름",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "트럼프 미국 대통령, 해외 데이터센터 투자 기업에 고액 세금 부과 경고",
       "verdict": "different_thread"
     },
     "story-ba30bfbda80c4607--story-bf14a79c448dfcc2": {
@@ -264413,6 +266107,17 @@
       "right_title": "일본, 안보 3문서에 ‘비핵 3원칙’ 예외 명기 보류",
       "verdict": "different_thread"
     },
+    "story-c2c344dca65e6392--story-cf9c89f1e30a04e2": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "국회, 공항·항만 방사선 감시기 운영기관 직접 위탁 근거 마련",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "개정 대상 법률과 내용이 다름",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "김위상 의원 등, 원자력안전법 개정안 발의…면허시험 부정행위 응시제한 5년으로 연장",
+      "verdict": "different_thread"
+    },
     "story-c2c344dca65e6392--story-fc8c73b80e9cc8b0": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "국회, 공항·항만 방사선 감시기 운영기관 직접 위탁 근거 마련",
@@ -264505,6 +266210,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-12-14T22:23:42.611150+00:00",
       "right_title": "정부, 내년 1분기 전기요금 동결 방침…한전 부채 부담 지속",
+      "verdict": "different_thread"
+    },
+    "story-c3385d89bd3acd6d--story-d791c540b4214eac": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "당정, 발전공기업 5사 통합 법안 발의…내년 10월 '한국발전' 출범 추진",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "발전공기업 통합 법안과 변환소 인허가는 다른 사안",
+      "relationship": "null",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한전, 동서울변환소 증설 인허가 절차 착수…용인 반도체 전력 공급 핵심",
       "verdict": "different_thread"
     },
     "story-c3385d89bd3acd6d--story-dfa6d9a12ae86223": {
@@ -267439,6 +269155,28 @@
       "right_title": "미 NRC, 뉴멕시코주 우라늄 채굴 프로젝트 환경평가 초안 공개",
       "verdict": "different_thread"
     },
+    "story-cf9c89f1e30a04e2--story-f9ebcfacf10894d9": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "김위상 의원 등, 원자력안전법 개정안 발의…면허시험 부정행위 응시제한 5년으로 연장",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "발의한 의원과 법안의 주제가 다름",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "이상휘 의원, 철강·수소 기업의 원전 전력 직접구매 허용 전기사업법 개정안 발의",
+      "verdict": "different_thread"
+    },
+    "story-cf9c89f1e30a04e2--story-fd246ee78756c932": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "김위상 의원 등, 원자력안전법 개정안 발의…면허시험 부정행위 응시제한 5년으로 연장",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "발의 의원과 개정 내용이 다른 별개의 법안임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "원자력안전법 개정안 발의…원전 사고 은폐 시 종업원도 처벌",
+      "verdict": "different_thread"
+    },
     "story-cfe2c2e14d4d0f66--story-e2ac6ebbf9de5d50": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "IEA, 수소 활용 에너지 안보 강화 강조…한국은 지원 축소 우려",
@@ -268593,6 +270331,72 @@
       "reviewed_at": "2026-11-02T22:39:44.763197+00:00",
       "right_title": "국회입법조사처, 전기요금 정상화 계획 및 한전 부채 해결 방안 촉구",
       "verdict": "different_thread"
+    },
+    "story-d791c540b4214eac--story-dfa6d9a12ae86223": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한전, 동서울변환소 증설 인허가 절차 착수…용인 반도체 전력 공급 핵심",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "전력망 인허가와 에너지 요금 인상 요구는 다른 사안",
+      "relationship": "null",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한전·가스공사 사장, 에너지 요금 현실화 필요성 공개 호소",
+      "verdict": "different_thread"
+    },
+    "story-d791c540b4214eac--story-dffe5181d554fc6d": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한전, 동서울변환소 증설 인허가 절차 착수…용인 반도체 전력 공급 핵심",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "동서울변환소 증설과 신고창 변전소 부지 확정은 서로 다른 송변전 설비",
+      "relationship": "",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한전, 전북 고창군 성송면 345kV 신고창 변전소 부지 확정",
+      "verdict": "different_thread"
+    },
+    "story-d791c540b4214eac--story-e7194df18af9a0fe": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한전, 동서울변환소 증설 인허가 절차 착수…용인 반도체 전력 공급 핵심",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "한전의 변전소 인허가와 배전선로 정전비용 산출임",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한전, 배전선로별 정전비용 산출 착수…투자 우선순위 활용",
+      "verdict": "different_thread"
+    },
+    "story-d791c540b4214eac--story-f029b67e03227c12": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한전, 동서울변환소 증설 인허가 절차 착수…용인 반도체 전력 공급 핵심",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "변환소 인허가와 한전 사채 한도 문제는 다른 사안",
+      "relationship": "null",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "한전, 사채 한도 특례 종료로 내년말 19조 초과 위기…전기요금 인상론 제기",
+      "verdict": "different_thread"
+    },
+    "story-d791c540b4214eac--story-f16eb06774ce7944": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한전, 동서울변환소 증설 인허가 절차 착수…용인 반도체 전력 공급 핵심",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "국내 변환소 인허가와 해외 지열 PPA임",
+      "relationship": "stage_progress",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "퍼보 에너지, 구글과 396MW 규모 강화지열 PPA 체결",
+      "verdict": "different_thread"
+    },
+    "story-d791c540b4214eac--story-f3713e2a06c978bd": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "한전, 동서울변환소 증설 인허가 절차 착수…용인 반도체 전력 공급 핵심",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "주민투표 부결 등 갈등이 인허가 및 후속 절차에 영향",
+      "relationship": "cause_effect",
+      "reviewed_at": "2026-12-21T19:53:06.757572+00:00",
+      "right_title": "동해안~수도권 HVDC 사업, 주민투표 부결로 후속 절차 난항",
+      "verdict": "same_thread"
     },
     "story-d793c1b7b8c06295--story-e6e494d12cf8f808": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
