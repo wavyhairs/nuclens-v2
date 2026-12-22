@@ -1,27 +1,6 @@
 {
- "generated_at": "2026-12-22T00:15:41+09:00",
+ "generated_at": "2026-12-23T00:52:49+09:00",
  "events": [
-  {
-   "id": "of-7408c1c0129a",
-   "date": "2026-12-08",
-   "end_date": "2026-12-08",
-   "kind": "point",
-   "time": "10:00",
-   "label": "재생에너지 이익공유제의 현주소와 과제 국회토론회",
-   "host": "용혜인 의원실",
-   "organizer": "용혜인 의원실",
-   "place": "의원회관 제4간담회의실(204호)",
-   "url": "https://ampos.nanet.go.kr:7443/seminarList.do",
-   "source_id": "assembly_events",
-   "publisher": "국회",
-   "notice_title": "재생에너지 이익공유제의 현주소와 과제 국회토론회",
-   "first_seen": "2026-12-04",
-   "topics": [
-    "renewable_grid"
-   ],
-   "relevance": "재생에너지",
-   "significance": "토론회"
-  },
   {
    "id": "of-17ee7a31368c",
    "date": "2026-12-15",
@@ -148,7 +127,7 @@
  ],
  "last_checked": {
   "kns_notice": {
-   "at": "2026-12-22T00:15:41+09:00",
+   "at": "2026-12-23T00:52:49+09:00",
    "ok": true,
    "parsed": 1,
    "kept": 1,
@@ -156,7 +135,7 @@
    "dropped": {}
   },
   "kaif_notice": {
-   "at": "2026-12-22T00:15:41+09:00",
+   "at": "2026-12-23T00:52:49+09:00",
    "ok": true,
    "parsed": 7,
    "kept": 1,
@@ -167,7 +146,7 @@
    }
   },
   "kaif_calendar": {
-   "at": "2026-12-22T00:15:41+09:00",
+   "at": "2026-12-23T00:52:49+09:00",
    "ok": true,
    "parsed": 60,
    "kept": 36,
@@ -180,7 +159,7 @@
    }
   },
   "niftep_notice": {
-   "at": "2026-12-22T00:15:41+09:00",
+   "at": "2026-12-23T00:52:49+09:00",
    "ok": true,
    "parsed": 0,
    "kept": 0,
@@ -188,20 +167,26 @@
    "dropped": {}
   },
   "assembly_events": {
-   "at": "2026-12-22T00:15:41+09:00",
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.assembly.go.kr', port=443): Max retries exceeded with url: /portal/noti/seminar/scheduleSmn.do?menuNo=600102 (Caused by ConnectTimeoutError(<HTTPSConnecti"
+   "at": "2026-12-23T00:52:49+09:00",
+   "ok": true,
+   "parsed": 18,
+   "kept": 0,
+   "new": 0,
+   "dropped": {
+    "no_interest_match": 17,
+    "not_an_event": 1
+   }
   },
   "kpx_notice": {
-   "at": "2026-12-22T00:15:41+09:00",
+   "at": "2026-12-23T00:52:49+09:00",
    "ok": true,
    "parsed": 20,
    "kept": 2,
    "new": 2,
    "dropped": {
-    "no_interest_match": 8,
+    "no_interest_match": 7,
     "not_an_event": 5,
-    "no_event_date": 3,
+    "no_event_date": 4,
     "unreadable_event_date": 1,
     "low_significance": 1
    }
