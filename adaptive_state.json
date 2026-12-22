@@ -1028,6 +1028,14 @@
       "type": "plant",
       "until": "2026-12-13T00:41:30.305302+00:00"
     },
+    "이상권고": {
+      "new_articles": 17,
+      "reason": "질의 횟수 소진",
+      "retired_at": "2026-12-22T03:41:31.082497+00:00",
+      "term": "이상 권고",
+      "type": "plant",
+      "until": "2027-01-05T03:41:31.082497+00:00"
+    },
     "이상시": {
       "new_articles": 25,
       "reason": "질의 횟수 소진",
@@ -1510,7 +1518,7 @@
     }
   },
   "spent": {
-    "count": 5,
+    "count": 8,
     "date": "2026-12-22"
   },
   "terms": {
@@ -1528,25 +1536,26 @@
           "title": "한수원, 유자격공급자관리시스템 해킹으로 임직원 개인정보 유출"
         }
       ],
-      "expires_at": "2026-12-22T09:42:16.808170+00:00",
+      "expires_at": "2026-12-23T03:41:31.082385+00:00",
       "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-21T18:44:07.247641+00:00",
-      "new_articles": 26,
+      "last_result_count": 1,
+      "last_run": "2026-12-22T03:41:31.082385+00:00",
+      "new_articles": 27,
       "origin": "auto",
-      "planned_at": "2026-12-21T18:44:00.128162+00:00",
-      "queries_run": 4,
+      "planned_at": "2026-12-22T03:41:27.446930+00:00",
+      "queries_run": 5,
       "query": "개인정보가 유출되었으나 원전",
       "score": 3.6,
-      "status": "extended",
+      "status": "promote_candidate",
       "term": "개인정보가 유출되었으나",
       "ttl_hours": 24,
       "type": "plant",
       "yield_days": [
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ],
-      "yields": 3,
-      "zero_streak": 1
+      "yields": 4,
+      "zero_streak": 0
     },
     "산먼": {
       "articles": 1,
@@ -1565,11 +1574,11 @@
       "expires_at": "2026-12-22T18:44:00.128162+00:00",
       "importance": "must_read",
       "last_result_count": 0,
-      "last_run": "2026-12-21T18:44:07.247641+00:00",
+      "last_run": "2026-12-22T03:41:31.082385+00:00",
       "new_articles": 0,
       "origin": "auto",
-      "planned_at": "2026-12-21T18:44:00.128162+00:00",
-      "queries_run": 1,
+      "planned_at": "2026-12-22T03:41:27.446930+00:00",
+      "queries_run": 2,
       "query": "산먼 원전",
       "score": 3.6,
       "status": "tracking",
@@ -1578,7 +1587,7 @@
       "type": "plant",
       "yield_days": [],
       "yields": 0,
-      "zero_streak": 1
+      "zero_streak": 2
     },
     "원자력안전특별위원회": {
       "articles": 4,
@@ -1627,56 +1636,6 @@
         "2026-12-22"
       ],
       "yields": 1,
-      "zero_streak": 0
-    },
-    "이상권고": {
-      "articles": 3,
-      "created_at": "2026-12-19T15:41:50.133820+00:00",
-      "domains": [
-        "theasian.asia",
-        "pennmike.com",
-        "mediatoday.co.kr"
-      ],
-      "evidence": [
-        {
-          "domain": "theasian.asia",
-          "hash": "776a390a34ea8cf6",
-          "importance": "nice_to_know",
-          "title": "원전공론화위, 2040년 원전 비중 30% 이상 권고"
-        },
-        {
-          "domain": "pennmike.com",
-          "hash": "84b5dc5f30930a28",
-          "importance": "nice_to_know",
-          "title": "원전 공론화위, 2040년 전력수요 750TWh 이상 전망 및 원전 비중 30% 이상 권고"
-        },
-        {
-          "domain": "mediatoday.co.kr",
-          "hash": "1a034fc907f44b43",
-          "importance": "nice_to_know",
-          "title": "원전 공론화위, 2040년 전력 수요 대비 원전 비중 30% 이상 권고"
-        }
-      ],
-      "expires_at": "2026-12-22T18:44:07.247641+00:00",
-      "importance": "nice_to_know",
-      "last_result_count": 1,
-      "last_run": "2026-12-21T18:44:07.247641+00:00",
-      "new_articles": 14,
-      "origin": "auto",
-      "planned_at": "2026-12-21T18:44:00.128162+00:00",
-      "queries_run": 7,
-      "query": "이상 권고 원전",
-      "score": 4.6,
-      "status": "promote_candidate",
-      "term": "이상 권고",
-      "ttl_hours": 48,
-      "type": "plant",
-      "yield_days": [
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22"
-      ],
-      "yields": 7,
       "zero_streak": 0
     },
     "취소와": {
