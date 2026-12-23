@@ -128,14 +128,16 @@ def append(records: list[dict], directory: Path | None = None, *, now: datetime)
 # ── 숫자 대조 ────────────────────────────────────────────────────────────────
 _WORDS = {"한": 1, "두": 2, "세": 3, "네": 4, "다섯": 5, "여섯": 6, "일곱": 7, "여덟": 8, "아홉": 9, "열": 10}
 _KO_COUNT = re.compile(rf"(?<![가-힣])({'|'.join(_WORDS)})\s?(?=명|사람|건|곳|차례|번|개|대|달|시간|척|동)")
-_EN = {w: i for i, w in enumerate("one two three four five six seven eight nine ten eleven twelve".split(), 1)}
+_EN = {w: i for i, w in enumerate("one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty".split(), 1)}
 _MONTHS = {w: i for i, w in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split(), 1)}
 _EN_COUNT = re.compile(rf"\b({'|'.join(_EN)})\b", re.I)
 _EN_MONTH = re.compile(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?(?=\s+\d|\s*\d{4}|,)|(?<=\d\s)(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)", re.I)
 _KANJI = {c: i for i, c in enumerate("一二三四五六七八九十", 1)}
 _NUMBER = re.compile(r"\d+(?:\.\d+)?")
 _COMPOSITE = re.compile(r"(?:(\d+(?:\.\d+)?)\s*억\s*)?(?:(\d+(?:\.\d+)?)\s*만\s*)?(?:(\d+)\s*천\s*)?(\d+(?:\.\d+)?)?")
-_RELATIVE = re.compile(r"(?:하루|이틀|사흘|나흘|닷새|엿새|이레|열흘|\d+\s*(?:일|주|개월|달|년|시간))\s*(?:전|앞서|뒤|후|만에)(?![가-힣]*기)")
+_RELATIVE = re.compile(r"(?:하루|이틀|사흘|나흘|닷새|엿새|이레|열흘|\d+\s*(?:일|주|개월|달|년|시간))\s*(?:전|앞서|뒤|후|만에)(?=인|에|의|까지|부터|[^가-힣]|$)")
+_WEEKDAYS = {w: i for i, w in enumerate("monday tuesday wednesday thursday friday saturday sunday".split())}
+_WEEKDAY = re.compile(rf"\b({'|'.join(_WEEKDAYS)})\b", re.I)
 
 
 def _plain(text: object) -> str:
@@ -162,10 +164,31 @@ def _composites(text: str) -> list[tuple[str, list[str]]]:
     return out
 
 
+def _told_dates(text: str, day: str) -> set[str]:
+    """「전날」「지난달」「작년」「Monday」가 가리키는 날의 월·일·연도."""
+    try:
+        at = datetime.fromisoformat(str(day)[:10]).date()
+    except ValueError:
+        return set()
+    out = {at}
+    if re.search(r"전날|어제|yesterday|昨日|前日|\bhier\b", text, re.I):
+        out.add(at - timedelta(days=1))
+    if re.search(r"지난달|지난 달|last month|先月", text, re.I):
+        out.add(at.replace(day=1) - timedelta(days=1))
+    for name in _WEEKDAY.findall(text):
+        out.add(at - timedelta(days=(at.weekday() - _WEEKDAYS[name.lower()]) % 7))
+    found = {str(part) for d in out for part in (d.year, d.month, d.day)}
+    if re.search(r"지난해|작년|last year|昨年", text, re.I):
+        found.add(str(at.year - 1))
+    if re.search(r"내년|next year|来年", text, re.I):
+        found.add(str(at.year + 1))
+    return found
+
+
 def number_set(text: object, dates: Iterable[str] = ()) -> set[str]:
     """출처에 나온 수의 모음. 「세 명」·three·三·December 도 수로 센다."""
     plain = _plain(text)
-    plain += " " + re.sub(r"(\d)\. (?=\d)", r"\1.", plain)  # 「1. 7%」처럼 벌어진 소수
+    plain += " " + re.sub(r"(\d)\. (?=\d)", r"\1.", plain) + " " + re.sub(r"(?<=\d) (?=\d{3}(?!\d))", "", plain)  # 「1. 7%」·「2 500 litres」
     found = {_trim(n) for n in _NUMBER.findall(plain)}
     for value, parts in _composites(plain):
         found.update([value, *parts])
@@ -175,17 +198,74 @@ def number_set(text: object, dates: Iterable[str] = ()) -> set[str]:
     found |= {str(value) for char, value in _KANJI.items() if char in plain}
     if re.search(r"\d\s*(?:時|시\s?)半|\d\s*시\s?반|half past", plain):
         found.add("30")
-    for value, unit in re.findall(r"(\d+(?:\.\d+)?)[\s-]*(thousand|million|billion)", plain, re.I):
-        found.add(_trim(str(round(float(value) * {"thousand": 10**3, "million": 10**6, "billion": 10**9}[unit.lower()], 4))))
-    for hour in re.findall(r"\b(\d{1,2}):\d{2}", plain):
+    for value, unit in re.findall(r"(\d+(?:\.\d+)?)[\s-]*(thousand|lakh|million|crore|billion)", plain, re.I):
+        found.add(_trim(str(round(float(value) * {"thousand": 10**3, "lakh": 10**5, "million": 10**6, "crore": 10**7, "billion": 10**9}[unit.lower()], 4))))
+    if re.search(r"\bhalf[ -](?:a |an )?(?:tonne|ton|hour|mile|metre|meter)", plain, re.I):
+        found.add("0.5")
+    for hour in re.findall(r"\b(\d{1,2})(?::\d{2}|\s*[시時])", plain):
         found.add(str(int(hour) % 12 or 12))
     for day in dates:  # 보도일 — 「22일」만 적힌 기사에서 달을 알 수 있는 근거다
-        found |= {str(int(part)) for part in re.findall(r"\d+", str(day)[:10])}
+        found |= _told_dates(plain, day)
     return found
 
 
-def grounded(sentence: object, known: set[str], source: str = "") -> bool:
+_MONTH_NAMES = "jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec"
+_FR_MONTHS = {"janvier": 1, "février": 2, "mars": 3, "avril": 4, "mai": 5, "juin": 6, "juillet": 7, "août": 8, "septembre": 9,
+              "octobre": 10, "novembre": 11, "décembre": 12}
+_DAY_TOLD = re.compile(
+    r"(?P<m>\d{1,2})\s*[월月]\s*(?P<d>\d{1,2})\s*[일日]|(?P<last>지난\s?달|先月)\s*(?P<ld>\d{1,2})\s*[일日]"
+    rf"|\b(?P<en>{_MONTH_NAMES})[a-z]*\.?\s+(?P<ed>\d{{1,2}})\b|\b(?P<gd>\d{{1,2}})(?:st|nd|rd|th|er)?\s+(?:of\s+)?(?:(?P<fr>{'|'.join(_FR_MONTHS)})|(?P<ge>{_MONTH_NAMES}))"
+    r"|(?P<iy>\d{4})\s*[-./]\s*(?P<im>\d{1,2})\s*[-./]\s*(?P<id>\d{1,2})|\b(?P<od>\d{1,2})(?:st|nd|rd|th) of last month|(?<![\d.])(?P<bare>\d{1,2})\s*[일日](?![간本])|(?P<month>\d{1,2})\s*[월月]", re.I)
+
+
+def date_pairs(text: object, day: str) -> set[tuple[int, int]]:
+    """출처가 말한 (월, 일). 「지난달 20일」은 앞 달, 「20일」만 있으면 보도한 달이나 바로 앞에 나온 달이다.
+
+    월과 일을 따로 대조하면 「지난달 20일」(11월)을 「10월 20일」로 써도 통과한다(2026-12-24 실제로 나왔다).
+    """
+    plain = _plain(text)
+    try:
+        at = datetime.fromisoformat(str(day)[:10]).date()
+    except ValueError:
+        return set()
+    before = (at.replace(day=1) - timedelta(days=1)).month
+    pairs, month = {(at.month, at.day)}, 0
+    if re.search(r"전날|어제|yesterday|昨日|前日|\bhier\b", plain, re.I):
+        past = at - timedelta(days=1)
+        pairs.add((past.month, past.day))
+    for name in _WEEKDAY.findall(plain):
+        past = at - timedelta(days=(at.weekday() - _WEEKDAYS[name.lower()]) % 7)
+        pairs.add((past.month, past.day))
+    for match in _DAY_TOLD.finditer(plain):
+        got = {k: v for k, v in match.groupdict().items() if v}
+        if "month" in got:
+            month = int(got["month"])
+        elif "bare" in got:
+            number = int(got["bare"])
+            pairs.update({(at.month if number <= at.day else before, number), (at.month, number)} | ({(month, number)} if month else set()))
+        else:
+            if "last" in got or "od" in got:
+                month, number = before, int(got.get("ld") or got["od"])
+            elif "m" in got:
+                month, number = int(got["m"]), int(got["d"])
+            elif "en" in got:
+                month, number = _MONTHS[got["en"].lower()], int(got["ed"])
+            elif "im" in got:
+                month, number = int(got["im"]), int(got["id"])
+            else:
+                month, number = _FR_MONTHS[got["fr"].lower()] if "fr" in got else _MONTHS[got["ge"].lower()], int(got["gd"])
+            pairs.add((month, number))
+    return pairs
+
+
+def said_dates(sentence: object) -> set[tuple[int, int]]:
+    return {(int(m), int(d)) for m, d in re.findall(r"(\d{1,2})\s*월\s*(\d{1,2})\s*일", _plain(sentence))}
+
+
+def grounded(sentence: object, known: set[str], source: str = "", pairs: set[tuple[int, int]] | None = None) -> bool:
     text = _plain(sentence)
+    if pairs is not None and not said_dates(text) <= pairs:
+        return False
     for match in _RELATIVE.finditer(text):
         if re.sub(r"\s", "", match.group(0)) not in re.sub(r"\s", "", _plain(source)):
             return False
@@ -211,8 +291,14 @@ _TITLE_AFTER = re.compile(rf"(?<![가-힣])([{lane._SURNAME}][가-힣]{{2}})\s+(
 _NOT_NAME = ("소", "사", "회", "부", "청", "처", "팀", "국", "과", "력", "업", "설", "괄", "전", "관", "장", "직", "동", "임")
 
 
+# 「이○○ DL그룹 회장」·「민○○ 전남광주통합특별시장」 — 이름과 직함 사이에 조직 이름이 낀 꼴.
+_TITLE_FAR = re.compile(rf"(?<![가-힣])([{lane._SURNAME}][가-힣]{{2}})\s+(?=\S*(?:그룹|건설|중공업|전력|노동부)\s(?:부?회장|부?사장|대표|장관)|\S{{2,10}}(?:시장|도지사|구청장|군수))")
+_PARTICLE = ("에", "은", "는", "이", "가", "을", "를", "의", "도", "로", "서", "한", "된", "인", "과", "와")
+
+
 def clean(text: object, limit: int = 240) -> str:
     out = " ".join(lane.mask_names(text).split())
+    out = _TITLE_FAR.sub(lambda m: m.group(0) if m.group(1).endswith(_NOT_NAME + _PARTICLE) else "", out)
     out = _TITLE_AFTER.sub(lambda m: m.group(0) if m.group(1).endswith(_NOT_NAME) else "", out)
     return out if len(out) <= limit else ""  # 잘린 문장을 싣느니 뺀다
 
@@ -259,6 +345,7 @@ def normalize(item: dict, read: list[dict], *, today: str) -> dict | None:
     """
     texts = [f"{a['title']} {a['body']}" for a in read]
     numbers = [number_set(text, [a["date"]]) for text, a in zip(texts, read)]
+    dates = [date_pairs(text, a["date"]) for text, a in zip(texts, read)]
     every, whole, dropped = set().union(*numbers), " ".join(texts), []
 
     def keep(text: object, src: list[int] | None = None, limit: int = 240) -> str:
@@ -266,7 +353,8 @@ def normalize(item: dict, read: list[dict], *, today: str) -> dict | None:
         if not out or not korean(out):
             return ""
         known = set().union(*(numbers[n - 1] for n in src)) if src else every
-        if grounded(out, known, " ".join(texts[n - 1] for n in src) if src else whole):
+        told = set().union(*(dates[n - 1] for n in src or range(1, len(read) + 1)))
+        if grounded(out, known, " ".join(texts[n - 1] for n in src) if src else whole, told):
             return out
         dropped.append(out)
         return ""
@@ -310,7 +398,7 @@ def normalize(item: dict, read: list[dict], *, today: str) -> dict | None:
         if not hit or not 1 <= int(hit[2]) <= 12 or (hit[3] and not 1 <= int(hit[3]) <= 31) or date > today:
             continue
         src = _sources(entry.get("src"), len(read))
-        if any(str(int(part)) not in every for part in hit.groups()[1:] if part):
+        if (hit[3] and (int(hit[2]), int(hit[3])) not in set().union(*dates)) or str(int(hit[2])) not in every:
             dropped.append(f"{date} {entry.get('text')}")
             continue
         text = keep(entry.get("text"), src or None)
