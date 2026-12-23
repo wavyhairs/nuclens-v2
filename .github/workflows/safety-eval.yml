@@ -61,7 +61,7 @@ jobs:
           GEMINI_API_KEY: ${{ vars.GEMINI_PAID_MODE == 'ON' && secrets.GEMINI_API_KEY || secrets.GEMINI_FREE_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.1-flash-lite' }}
           MAX_REQUESTS: ${{ inputs.max_requests }}
-        run: python tools/safety_eval.py --max-requests "$MAX_REQUESTS" --out safety_eval.json
+        run: python tools/safety_digest_trial.py
 
       - uses: actions/upload-artifact@v4
         if: always()
