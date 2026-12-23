@@ -243,6 +243,8 @@ jobs:
           IMAP_USER: ${{ secrets.IMAP_USER }}
           IMAP_PASSWORD: ${{ secrets.IMAP_PASSWORD }}
           CRAWL_LOOKBACK_HOURS: ${{ inputs.recovery_lookback_hours || '6' }}
+          # 산업·원자력안전 레인. 끄려면 repo variable SAFETY_LANE=off.
+          SAFETY_LANE: ${{ vars.SAFETY_LANE }}
           # reasoning 검증용 passive capture. repo variable 이 'on' 일 때만 켜지고,
           # 빈 값이면 gemini_client 가 capture 를 아예 하지 않는다(기본 꺼짐).
           # 경로는 .gitignore 대상이고, 이 워크플로의 git add 는 파일을 명시하므로
@@ -422,6 +424,9 @@ jobs:
           if [ -d deliberation_archive ]; then git add deliberation_archive/; fi
           if [ -f deliberation_state.json ]; then git add deliberation_state.json; fi
           if [ -f deliberation_notify.json ]; then git add deliberation_notify.json; fi
+          # 산업·원자력안전 레인 — 같은 이유. 상태 파일에는 하루 Gemini 요청 수와 이월 후보가 있다.
+          if [ -d safety_archive ]; then git add safety_archive/; fi
+          if [ -f safety_state.json ]; then git add safety_state.json; fi
           # schedule 미생성·workflow 실패·성공 0건을 slot별로 구분하는 durable log.
           git add crawl_runs.json
           git diff --cached --quiet || git commit -m "chore: update bot state"

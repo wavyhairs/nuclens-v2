@@ -65,6 +65,12 @@ KINDS = (
     # "이 말을 고정 목록에 넣는다"와 같은 판단이고, 통을 나누면 같은 말이 두
     # 목록에 서로 다른 이름으로 남는다.
     "learned_term_add", "learned_term_remove", "learned_term_keep",
+    # ── 산업·원자력안전 탭 ──
+    "safety_exclude",   # 기사들을 탭에서 뺀다 (hashes)
+    "safety_edit",      # 분야·구역을 바꾼다 (hashes + field/zone)
+    "safety_join",      # 두 사건을 하나로 (left_hash, right_hash)
+    "safety_split",     # 한 사건에서 기사들을 떼어 낸다 (hashes)
+    "safety_add",       # 놓친 기사 주소 (url)
 )
 
 _SPACE_RE = re.compile(r"\s+")
@@ -677,3 +683,35 @@ def summary(path: Path | None = None) -> dict:
         "counts": counts,
         "entry_ids": [_text(row.get("id"), 64) for row in data["entries"]],
     }
+
+
+# ── 산업·원자력안전 탭 ───────────────────────────────────────────────────────
+
+
+def safety_adds(path: Path | None = None) -> list[dict]:
+    """관리자가 넣어 달라고 한 놓친 기사. http(s) 주소만."""
+    return [{"url": _text(row.get("url"), 600), "title": _text(row.get("title"), 200)}
+            for row in entries("safety_add", path)
+            if _enabled(row) and str(row.get("url") or "").startswith(("http://", "https://"))]
+
+
+def safety_corrections(path: Path | None = None) -> dict:
+    """화면 자료를 만들 때 얹는 교정. 아카이브는 고치지 않으므로 항목을 지우면 원래대로 돌아간다."""
+    out: dict = {"exclude": set(), "edit": {}, "join": [], "split": []}
+    for row in entries("safety_exclude", path):
+        if _enabled(row):
+            out["exclude"].update(_str_list(row.get("hashes"), 200))
+    for row in entries("safety_edit", path):
+        if _enabled(row):
+            change = {key: _text(row.get(key), 20) for key in ("field", "zone") if _text(row.get(key), 20)}
+            for digest in _str_list(row.get("hashes"), 200):
+                out["edit"].setdefault(digest, {}).update(change)
+    for row in entries("safety_join", path):
+        left, right = _text(row.get("left_hash"), 64), _text(row.get("right_hash"), 64)
+        if _enabled(row) and left and right and left != right:
+            out["join"].append((left, right))
+    for row in entries("safety_split", path):
+        hashes = _str_list(row.get("hashes"), 200)
+        if _enabled(row) and hashes:
+            out["split"].append(set(hashes))
+    return out
