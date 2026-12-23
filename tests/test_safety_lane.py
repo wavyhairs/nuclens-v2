@@ -56,6 +56,7 @@ class PrefilterTests(unittest.TestCase):
 
 class PrivacyTests(unittest.TestCase):
     def test_victim_names_are_masked(self):
+        self.assertEqual(lane.mask_names("보안 체계 고도화 추진"), "보안 체계 고도화 추진")
         self.assertEqual(lane.mask_names("고 김용균 8주기 추모제"), "고 김○○ 8주기 추모제")
         self.assertEqual(lane.mask_names("노동자 홍길동 씨가 숨졌다"), "노동자 홍○○ 씨가 숨졌다")
         self.assertEqual(lane.mask_names("작업자 이철수(63) 숨져"), "작업자 이○○(63) 숨져")
@@ -202,6 +203,15 @@ class OfficialTests(unittest.TestCase):
     def test_unreadable_pages_are_marked_failed(self):
         _, counts = official.collect(str, now=NOW, get=lambda url: "<html></html>")
         self.assertEqual((counts["IAEA NEWS"]["failed"], counts["ONR 소식"]["failed"]), (1, 1))
+
+
+class LeakTests(unittest.TestCase):
+    def test_data_leaks_are_not_leaks(self):
+        """첫 회차에 한수원 개인정보 유출 기사 8건이 원자력안전으로 들어왔다(2026-12-24)."""
+        for title in ("한수원 해킹… 직원 1만7000명 정보 유출", "산업기술 유출 징벌적 손해배상 10배"):
+            self.assertFalse(lane.prefilter({"title": title})["passed"], title)
+        for title in ("월성원전 냉각수 유출", "공장 화학물질 유출로 작업자 부상"):
+            self.assertTrue(lane.prefilter({"title": title})["passed"], title)
 
 
 class WiringTests(unittest.TestCase):

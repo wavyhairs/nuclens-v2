@@ -23,7 +23,7 @@ from typing import Callable, Iterable
 
 from deliberation_lane import strip_html
 
-PROMPT_VERSION = "safety-v1"
+PROMPT_VERSION = "safety-v2"
 POLICY_TASK = "safety_judge"
 
 ZONES = ("nuclear", "power", "industry", "policy")
@@ -58,7 +58,9 @@ LABELS_KR = {
 
 # ── 1. 프리필터 ──────────────────────────────────────────────────────────────
 # LLM 호출을 아끼는 거름망이다. 「안전 사건 낱말 ∧ 현장·원전 낱말」 또는 「제도 낱말」이면 통과한다.
-_HOMONYM = re.compile(r"기원전|원전\s*\(\s*原典\s*\)|原典|안전자산|안전벨트를? 매")
+_HOMONYM = re.compile(r"기원전|원전\s*\(\s*原典\s*\)|原典|안전자산|안전벨트를? 매"
+    # 정보·기술 유출은 누출 사고가 아니다(첫 회차에 한수원 개인정보 유출 8건이 원자력안전으로 들어왔다).
+    r"|(?:개인\s?정보|정보|자료|기술|기밀|영업비밀|데이터)(?:[가-힣\s\d만천여명건]{0,14})유출")
 _NUCLEAR = re.compile(
     r"원전|원자력|원자로|한수원|한빛|한울|신한울|월성|새울|고리\s?\d|신고리|양수발전|수력발전소|원안위|방사선|방사능|피폭"
     r"|nuclear|reactor|\bNRC\b|\bONR\b|\bIAEA\b|\bCNSC\b|radioactiv|radiation|Sellafield|Hinkley"
@@ -122,7 +124,7 @@ def prefilter(article: dict) -> dict:
 # ── 2. 개인 이름 가리기 ──────────────────────────────────────────────────────
 _SURNAME = "김이박최정강조윤장임한오서신권황안송전홍유고문양손배백허남심노하곽성차주우구민류나진지엄채원천방공현함변염여추도소석선설마길연위표명기반왕금옥육인맹제모탁국"
 _NAME = rf"[{_SURNAME}][가-힣]{{2}}"
-_AFTER_GO = re.compile(rf"(?<![가-힣])([고故]\s?)([{_SURNAME}])[가-힣]{{2}}(?=\s|님|씨|군|양|의|을|를|이|은|는|,|’|'|\"|”|$)")
+_AFTER_GO = re.compile(rf"(?<![가-힣])(고\s|故\s?)([{_SURNAME}])[가-힣]{{2}}(?=\s|님|씨|군|양|의|을|를|이|은|는|,|’|'|\"|”|$)")
 _BEFORE_SSI = re.compile(rf"(?<![가-힣])([{_SURNAME}])[가-힣]{{2}}(\s?씨)(?![가-힣]{{2}})")
 _AGE_NAME = re.compile(rf"(?<![가-힣])([{_SURNAME}])[가-힣]{{2}}(\s?\(\d{{2}}(?:세)?[,)·])")
 
@@ -159,7 +161,8 @@ SYSTEM_PROMPT = """당신은 한국 원전 운영사 산업안전 담당자를 �
   old_accident 몇 년 전 사고를 새 소식 없이 다시 다룬 글(회고·백과사전·추모일 해설)
   war 전쟁·공습·테러(원전의 전원 상실·피격처럼 원전 안전에 직접 영향이면 nuclear 로 포함)
   licensing_only 계속운전·건설 인허가의 일정·전망·찬반, 해체 일정 / medical_weapon 병원·의료 방사선, 핵무기
-  business 주가·수주·실적·경영·인사 / roundup 여러 사건을 나열한 기사 / not_safety 안전과 무관
+  business 주가·수주·실적·경영·인사 / roundup 여러 사건을 나열한 기사
+  not_safety 안전과 무관. 개인정보·기술 유출과 해킹(원전 제어 설비에 영향이 없으면), 새 원자로의 최초 임계 같은 개발 성과, 암살·범죄, 규제기관의 기금·조직 운영
   uncertain 판단할 근거가 부족함
   군사 핵시설은 작업자 사망사고면 industry 로 포함한다.
   지게차·화물차는 작업 중 사고만 포함한다.
