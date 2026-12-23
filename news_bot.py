@@ -4554,6 +4554,10 @@ def main() -> None:
                 requested=admin_overrides.safety_adds(), page_reader=safety_pipeline.read_page,
                 model=llm_policy.profile("safety_judge").model())
             print(safety_pipeline.format_stats(safety_stats))
+            import safety_digest  # noqa: PLC0415
+            digest_stats = safety_digest.run_in_crawl(body_fetcher=article_body.fetch_bodies)
+            if digest_stats:
+                print(safety_digest.format_stats(digest_stats))
     except Exception as e:  # noqa: BLE001
         print(f"[안전 레인] 실패 (크롤은 계속): {type(e).__name__}: {e}")
 

@@ -24,6 +24,7 @@ from typing import Callable
 
 import admin_overrides
 import ai_lane_web as rounds_of
+import safety_digest
 import safety_lane as lane
 from data_quality import title_key
 from deliberation_web import _publisher, load_rows
@@ -40,6 +41,21 @@ EVIDENCE_LIMIT = 8  # 화면에 싣는 추가 근거 기사 수. 총수는 evide
 ZONE_ORDER = {zone: index for index, zone in enumerate(lane.ZONES)}
 CAUSE_RANK = {"unknown": 0, "investigating": 1, "reported": 2, "confirmed": 3}
 PHASE_RANK = {"none": 0, "occurrence": 1, "investigation": 2, "enforcement": 3, "trial": 4, "prevention": 5}
+
+# 화면에 한자·가나로 남는 매체 이름의 한글 표기. 없는 매체는 원문 그대로 둔다.
+OUTLETS_KR = {
+    "Yahoo!ニュース": "야후재팬 뉴스", "新潟日報": "니가타일보", "日本経済新聞": "니혼게이자이신문", "NHKニュース": "NHK",
+    "日テレNEWS NNN": "닛테레 뉴스", "山陽新聞": "산요신문", "にいがた経済新聞": "니가타경제신문", "新潟ニュース NST": "니가타 뉴스 NST",
+    "毎日新聞": "마이니치신문", "FTV 福島テレビ": "후쿠시마TV", "産経ニュース": "산케이뉴스", "河北新報オンライン": "가호쿠신보",
+    "読売新聞": "요미우리신문", "読売新聞オンライン": "요미우리신문", "朝日新聞": "아사히신문", "佐賀新聞": "사가신문", "47NEWS": "47뉴스(일본)",
+    "共同通信": "교도통신", "時事通信": "지지통신", "時事ドットコム": "지지통신", "福井新聞": "후쿠이신문", "福島民報": "후쿠시마민보",
+    "福島民友新聞": "후쿠시마민유신문", "東京新聞": "도쿄신문", "中日新聞": "주니치신문", "静岡新聞": "시즈오카신문", "联合早报": "연합조보(싱가포르)",
+}
+
+
+def outlet(name: object) -> str:
+    return OUTLETS_KR.get(str(name or "").strip(), str(name or "").strip())
+
 
 round_date = rounds_of.round_date
 is_pending = rounds_of.is_pending
@@ -112,9 +128,13 @@ def _issue_id(first: dict) -> str:
 
 def _article_view(row: dict, role: str) -> dict:
     day = round_date(row)
+    title, shown = str(row.get("title") or ""), row.get("title_kr") or row.get("title", "")
+    foreign = not safety_digest.korean(title)
     return {
-        "hash": row.get("hash", ""), "title_kr": row.get("title_kr") or row.get("title", ""), "title": row.get("title", ""),
-        "url": row.get("resolved_url") or row.get("url", ""), "publisher": _publisher(row), "domain": row.get("domain", ""),
+        "hash": row.get("hash", ""), "title_kr": shown, "title": title,
+        # 외국어 기사는 한글 제목이 제목이고 원제는 그 아래 작게 선다. 아직 못 옮긴 것은 「번역 전」으로 적는다.
+        "original_title": title if foreign and shown != title else "", "untranslated": foreign and not safety_digest.korean(shown),
+        "line": row.get("line", ""), "url": row.get("resolved_url") or row.get("url", ""), "publisher": outlet(_publisher(row)), "domain": row.get("domain", ""),
         "source_type": row.get("source_type", ""), "evidence_role": row.get("evidence_role", ""),
         "source_tier": row.get("source_tier", 3), "article_date": rounds_of.article_date(row), "round": day,
         "briefing_date": day if role == "card" else "", "member_role": role, "detail": "", "summary": row.get("summary", ""),
@@ -196,7 +216,51 @@ def _timeline(rows: list[dict]) -> list[dict]:
     return sorted(steps, key=lambda s: (s["date"], PHASE_RANK.get(s["phase"], 0)))
 
 
-def build_issue(rows: list[dict], *, today: str, verify: Callable[[list[dict]], dict] | None = None) -> dict:
+def with_translations(rows: list[dict], store: safety_digest.Store) -> list[dict]:
+    """설명 단계가 옮긴 제목·한 줄 내용·기사 주소를 얹는다. 아카이브는 고치지 않는다."""
+    out = []
+    for row in rows:
+        extra = store.articles.get(row.get("hash", ""))
+        if not extra:
+            out.append(row)
+            continue
+        change = {"line": extra.get("line", "")}
+        if extra.get("title_kr") and not _korean(row):
+            change["title_kr"] = extra["title_kr"]
+        if extra.get("url") and not row.get("resolved_url"):
+            change["resolved_url"] = extra["url"]
+        out.append({**row, **change})
+    return out
+
+
+def digest_view(record: dict | None, fix: dict | None = None) -> dict | None:
+    """화면에 싣는 설명. 기사 번호는 매체 이름으로 바꾼다. 관리자가 숨기면 None, 고친 글은 그대로 쓴다."""
+    fix = fix or {}
+    if fix.get("hide"):
+        return None
+    if not record or record.get("status") != "ok":
+        if fix.get("story"):
+            return {"status": "ok", "story": [fix["story"]], "lede": fix.get("lede") or "", "edited": True, "read": 0, "outlets": [],
+                    "extra": [], "differs": [], "progress": [], "unknown": []}
+        return {"status": "no_body"} if record and record.get("status") == "no_body" else None
+    names = [outlet(a["publisher"]) for a in record["read"]]
+    said_by = lambda src: list(dict.fromkeys(names[n - 1] for n in src if 1 <= n <= len(names)))  # noqa: E731
+    view = {
+        "status": "ok", "at": record["at"], "read": len(names), "outlets": list(dict.fromkeys(names)),
+        "lede": record["lede"], "story": record["story"], "unknown": record["unknown"],
+        "extra": [{"text": e["text"], "by": said_by(e["src"])} for e in record["extra"]],
+        "differs": [{"what": d["what"], "values": [{"text": v["text"], "by": said_by(v["src"])} for v in d["values"]]} for d in record["differs"]],
+        "progress": [{"date": p["date"], "text": p["text"]} for p in record["progress"]],
+    }
+    if fix.get("story") or fix.get("lede"):
+        view.update(edited=True, lede=fix.get("lede") or view["lede"], story=[fix["story"]] if fix.get("story") else view["story"])
+        if fix.get("story"):  # 사람이 고친 설명과 어긋날 수 있는 자동 정리는 함께 내린다
+            view.update(extra=[], differs=[], progress=[], unknown=[])
+    return view
+
+
+def build_issue(rows: list[dict], *, today: str, verify: Callable[[list[dict]], dict] | None = None,
+                digest: dict | None = None) -> dict:
     rows = sorted(rows, key=lambda r: (str(r.get("pub") or ""), r.get("hash", "")))
     by_round: dict[str, list[dict]] = {}
     for row in rows:
@@ -237,7 +301,8 @@ def build_issue(rows: list[dict], *, today: str, verify: Callable[[list[dict]], 
     region = common("region") or "domestic"
     return {
         "issue_id": _issue_id(min(rows, key=lambda r: (str(r.get("collected_at") or ""), r.get("hash", "")))), "lane": "safety", "title": title, "headline_display": title,
-        "event_key": headline.get("event_key", ""), "summary": headline.get("summary") or pick("summary"),
+        "event_key": headline.get("event_key", ""), "summary": (digest or {}).get("lede") or headline.get("summary") or pick("summary"),
+        "digest": digest,
         "detail": "", "detail_source": "", "why_important": "", "implication": "", "open_question": "",
         "check_point": pick("check_point"),
         "topics": [], "tags": [v for v in (pick("operator"), pick("place")) if v],
@@ -273,8 +338,10 @@ def order_key(issue: dict, day: str = "") -> tuple:
 
 
 def build_payload(rows: list[dict] | None = None, *, now: datetime | None = None,
-                  verify: Callable[[list[dict]], dict] | None = None, fixes: dict | None = None) -> dict:
+                  verify: Callable[[list[dict]], dict] | None = None, fixes: dict | None = None,
+                  digests: safety_digest.Store | None = None) -> dict:
     now = now or datetime.now(timezone.utc)
+    store = safety_digest.load() if digests is None else digests
     fixes = admin_overrides.safety_corrections() if fixes is None else fixes
     rows = load_rows(ARCHIVE_DIR) if rows is None else rows
     today = now.astimezone(KST).date().isoformat()
@@ -285,12 +352,17 @@ def build_payload(rows: list[dict] | None = None, *, now: datetime | None = None
     issues, pending = [], []
     # 확정 회차와 오늘 들어온 기사를 **함께** 묶는다. 어제 사건의 후속 기사가 오늘 목록에서 새 사건처럼 서지 않는다.
     for group in apply_edits(group_rows(rows, fixes), fixes):
+        group = with_translations(group, store)
+        fix: dict = {}
+        for row in group:
+            fix.update((fixes.get("text") or {}).get(row["hash"]) or {})
+        digest = digest_view(store.find(r["hash"] for r in group), fix)
         settled = [r for r in group if r["hash"] not in waiting_hashes]
         fresh = [r for r in group if r["hash"] in waiting_hashes]
         if settled:
-            issues.append(build_issue(settled, today=today, verify=verify))
+            issues.append(build_issue(settled, today=today, verify=verify, digest=digest))
         if fresh:
-            issue = build_issue(group, today=today, verify=verify)
+            issue = build_issue(group, today=today, verify=verify, digest=digest)
             issue.update(pending=True, new_articles=len(fresh), follow_up=bool(settled))
             pending.append(issue)
     by_day: dict[str, list[dict]] = {}
@@ -320,6 +392,7 @@ def admin_payload(payload: dict, days: int = 21) -> dict:
     return {
         "generated_at": payload.get("generated_at", ""), "labels": payload.get("labels", {}),
         "issues": [{key: issue.get(key) for key in ("issue_id", "title", "zone", "field", "last_seen", "article_count", "edited", "review")}
+                   | {"lede": (issue.get("digest") or {}).get("lede", ""), "story": " ".join((issue.get("digest") or {}).get("story") or [])}
                    | {"articles": [{"hash": a["hash"], "title": a["title_kr"], "publisher": a["publisher"], "date": a["article_date"]}
                                    for a in issue["related_articles"]]}
                    for issue in sorted(rows.values(), key=lambda i: (i["last_seen"], i["issue_id"]), reverse=True)],

@@ -1,0 +1,93 @@
+name: Safety digest (안전 탭 사건 설명 채우기 · 수동)
+
+# 안전 탭 사건의 「무슨 일이 있었나」와 기사 종합을 한꺼번에 채운다(safety_digest.py).
+# 평소에는 크롤이 회차마다 몇 건씩 쓴다. 처음 채울 때나 밀렸을 때만 손으로 부른다.
+#
+# 요청 1회 = 사건 3건 또는 외국어 제목 40건. Gemini 무료 한도(하루 500회, 17시 KST 시작)를 아침 브리핑과
+# 나눠 쓰므로 03:30~07:30 KST 에는 부르지 않는다. 줄만 덧붙이는 파일이라 크롤과 락을 나눠 갖지 않는다 —
+# nuclens-state 락을 잡으면 대기 중인 크롤을 밀어내 취소시킬 수 있다.
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_requests:
+        description: "Gemini 요청 상한"
+        type: string
+        default: "10"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: safety-digest
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      # crawl.yml 과 같은 검증 스크립트(tests/test_gemini_key_mode.py 가 같음을 잠근다).
+      - name: Verify Gemini key selection
+        env:
+          PAID_MODE: ${{ vars.GEMINI_PAID_MODE }}
+          SELECTED: ${{ vars.GEMINI_PAID_MODE == 'ON' && secrets.GEMINI_API_KEY || secrets.GEMINI_FREE_API_KEY }}
+          PAID_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FREE_KEY: ${{ secrets.GEMINI_FREE_API_KEY }}
+        run: |
+          if [ "$PAID_MODE" = "ON" ]; then
+            mode=paid; want="$PAID_KEY"; name=secrets.GEMINI_API_KEY
+          else
+            mode=free; want="$FREE_KEY"; name=secrets.GEMINI_FREE_API_KEY
+          fi
+          echo "Gemini key mode: $mode"
+          if [ -z "$want" ]; then
+            echo "::error::Gemini key mode: $mode 인데 $name 가 비어 있다 — 반대쪽 키로 넘어가지 않고 여기서 멈춘다"
+            exit 1
+          fi
+          if [ "$SELECTED" != "$want" ]; then
+            echo "::error::Gemini key mode: $mode 인데 선택 식이 다른 키를 골랐다 — 빈 시크릿으로 인한 폴백을 의심할 것"
+            exit 1
+          fi
+
+      - name: Read articles and write digests
+        env:
+          GEMINI_API_KEY: ${{ vars.GEMINI_PAID_MODE == 'ON' && secrets.GEMINI_API_KEY || secrets.GEMINI_FREE_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.1-flash-lite' }}
+          MAX_REQUESTS: ${{ inputs.max_requests }}
+          PYTHONUNBUFFERED: "1"
+        run: python safety_digest.py --max-requests "$MAX_REQUESTS"
+
+      - name: Commit digests
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -d safety_digests ]; then git add safety_digests/; fi
+          git diff --cached --quiet && { echo "새로 쓴 설명 없음 — 커밋 생략"; exit 0; }
+          git commit -m "chore: safety digests"
+          for i in 1 2 3 4 5; do
+            if git push; then exit 0; fi
+            echo "push 충돌 — rebase 후 재시도 $i/5"
+            git fetch origin main
+            git rebase origin/main || { git rebase --abort; echo "!! rebase 충돌 — 수동 확인 필요"; exit 1; }
+            sleep $((RANDOM % 8 + 4))
+          done
+          echo "!! push 5회 실패"
+          exit 1
+
+      - name: Redeploy site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy-web.yml -R "${{ github.repository }}" -f mode_hint=full

@@ -27,7 +27,7 @@ const KINDS = new Set([
   "feed_add", "feed_disable", "official_disable",
   "tier_upsert", "tier_remove",
   "learned_term_add", "learned_term_remove", "learned_term_keep",
-  "safety_exclude", "safety_edit", "safety_join", "safety_split", "safety_add",
+  "safety_exclude", "safety_edit", "safety_join", "safety_split", "safety_add", "safety_text",
 ]);
 
 // safety_lane.py 의 ZONES·FIELDS 와 같은 값.
@@ -266,7 +266,7 @@ export function normalizeEntry(input) {
     entry.right_title = text(input?.right_title, 180);
     return { entry };
   }
-  if (kind === "safety_exclude" || kind === "safety_edit" || kind === "safety_split") {
+  if (["safety_exclude", "safety_edit", "safety_split", "safety_text"].includes(kind)) {
     entry.hashes = textList(input?.hashes, 200, 64);
     if (!entry.hashes.length) return { error: "기사를 한 건 이상 고르세요." };
     entry.title = text(input?.title, 180);
@@ -276,6 +276,14 @@ export function normalizeEntry(input) {
       if (!entry.zone && !entry.field) return { error: "바꿀 분야나 구역을 고르세요." };
       if (entry.zone && !SAFETY_ZONES.has(entry.zone)) return { error: `구역 값이 올바르지 않습니다: ${entry.zone}` };
       if (entry.field && !SAFETY_FIELDS.has(entry.field)) return { error: `분야 값이 올바르지 않습니다: ${entry.field}` };
+    }
+    if (kind === "safety_text") {
+      if (input?.hide === true) entry.hide = true;
+      else {
+        entry.lede = text(input?.lede, 200);
+        entry.story = text(input?.story, 1500);
+        if (!entry.lede && !entry.story) return { error: "고친 설명을 적으세요." };
+      }
     }
     return { entry };
   }
@@ -376,9 +384,10 @@ export function sameJudgment(left, right) {
       || (side(left, "left_hashes") === side(right, "right_hashes")
         && side(left, "right_hashes") === side(right, "left_hashes"));
   }
-  if (["safety_exclude", "safety_edit", "safety_split"].includes(left.kind)) {
+  if (["safety_exclude", "safety_edit", "safety_split", "safety_text"].includes(left.kind)) {
     const side = row => [...(row.hashes || [])].map(String).sort().join("|");
-    return side(left) === side(right) && (left.zone || "") === (right.zone || "") && (left.field || "") === (right.field || "");
+    return side(left) === side(right) && ["zone", "field", "lede", "story"].every(key => (left[key] || "") === (right[key] || ""))
+      && Boolean(left.hide) === Boolean(right.hide);
   }
   const fields = {
     safety_add: ["url"], safety_join: ["left_hash", "right_hash"],
