@@ -6,6 +6,8 @@
 같은 사건 묶기 (결정적 비교만. 제목이 비슷하다는 이유로는 잇지 않는다)
   1. 사건 이름(event_key)이 같다. 사고는 180일, 제도 기사는 14일 안 — 제도 기사의 이름은 「중대재해처벌법 개정」
      처럼 넓어서 오래 이으면 남의 기사를 삼킨다.
+  1-1. 사고 이름의 낱말이 상대 이름에 모두 들어 있다(네 낱말 이상, 60일 안). 「가시와자키 원전 작업자 사망」과
+     「가시와자키 가리와 원전 작업자 사망」이 갈라졌던 것(2026-12-24).
   2. 사고 날짜 + 장소 + 사업장이 모두 있고 모두 같다.
   3. 제목이 같다(7일 안).
   4. 관리자가 합쳤다 / 떼어 냈다(admin_overrides.safety_corrections) — 위 셋보다 우선한다.
@@ -36,6 +38,8 @@ SCHEMA = "nuclens-safety-v1"
 EVENT_WINDOW_DAYS = 180
 POLICY_WINDOW_DAYS = 14
 TITLE_WINDOW_DAYS = 7
+NAME_WINDOW_DAYS = 60
+NAME_MIN_WORDS = 4
 QUIET_AFTER_DAYS = 60
 EVIDENCE_LIMIT = 8  # 화면에 싣는 추가 근거 기사 수. 총수는 evidence_article_count 가 말한다.
 ZONE_ORDER = {zone: index for index, zone in enumerate(lane.ZONES)}
@@ -86,6 +90,14 @@ def _fact_key(row: dict) -> tuple | None:
     return parts if all(parts) else None
 
 
+def _name_words(row: dict) -> frozenset[str]:
+    return frozenset(re.findall(r"[가-힣A-Za-z0-9]+", str(row.get("event_key") or ""))) if row.get("zone") != "policy" else frozenset()
+
+
+def _same_name(words: frozenset[str], names: set[frozenset[str]]) -> bool:
+    return any(min(len(words), len(name)) >= NAME_MIN_WORDS and (words <= name or name <= words) for name in names)
+
+
 def group_rows(rows: list[dict], fixes: dict | None = None) -> list[list[dict]]:
     fixes = fixes or {"join": [], "split": []}
     split_of = {digest: index for index, hashes in enumerate(fixes["split"]) for digest in hashes}
@@ -95,22 +107,23 @@ def group_rows(rows: list[dict], fixes: dict | None = None) -> list[list[dict]]:
         key, facts = lane.event_key_norm(row.get("event_key")), _fact_key(row)
         tkey = title_key(row.get("title_kr") or row.get("title"))
         window = POLICY_WINDOW_DAYS if row.get("zone") == "policy" else EVENT_WINDOW_DAYS
-        side = split_of.get(row.get("hash"))
+        side, words = split_of.get(row.get("hash")), _name_words(row)
         home = None
         for group in reversed(groups):
             if group["side"] != side:
                 continue
             age = (day - group["first_day"]).days
-            if (key and key in group["keys"] and age <= window) or (facts and facts in group["facts"] and age <= EVENT_WINDOW_DAYS) \
+            if (key and key in group["keys"] and age <= window) or (age <= NAME_WINDOW_DAYS and _same_name(words, group["names"])) or (facts and facts in group["facts"] and age <= EVENT_WINDOW_DAYS) \
                     or (tkey and tkey in group["titles"] and age <= TITLE_WINDOW_DAYS):
                 home = group
                 break
         if home is None:
-            home = {"rows": [], "keys": set(), "facts": set(), "titles": set(), "first_day": day, "side": side}
+            home = {"rows": [], "keys": set(), "facts": set(), "titles": set(), "names": set(), "first_day": day, "side": side}
             groups.append(home)
         home["rows"].append(row)
         home["keys"].add(key)
         home["titles"].add(tkey)
+        home["names"].add(words)
         if facts:
             home["facts"].add(facts)
     for left, right in fixes["join"]:

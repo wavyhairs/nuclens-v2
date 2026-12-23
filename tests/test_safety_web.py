@@ -34,6 +34,11 @@ class GroupingTests(unittest.TestCase):
         self.assertEqual(1, len(web.group_rows([row("a", "아산 추락", "2026-06-01"), row("b", "아산 추락", "2026-11-20")])))
         self.assertEqual(2, len(web.group_rows([row("a", "아산 추락", "2026-05-01"), row("b", "아산 추락", "2026-12-20")])))
 
+    def test_longer_spelling_of_the_same_name_joins(self):
+        a, b = row("a", "가시와자키 원전 작업자 사망", "2026-11-25"), row("b", "가시와자키 가리와 원전 작업자 사망", "2026-12-23")
+        self.assertEqual(1, len(web.group_rows([a, b])))
+        self.assertEqual(2, len(web.group_rows([row("a", "아산 추락", "2026-12-20"), row("b", "아산 신축 공장 추락", "2026-12-20")])))
+
     def test_policy_names_are_broad_so_the_window_is_short(self):
         rows = [row("a", "중대재해처벌법 개정", "2026-11-01", zone="policy"), row("b", "중대재해처벌법 개정", "2026-12-01", zone="policy")]
         self.assertEqual(2, len(web.group_rows(rows)))
