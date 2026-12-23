@@ -22,7 +22,7 @@ const publicDir = path.resolve(here, "..", "public");
 const adminDir = path.join(publicDir, "admin");
 const dataDir = path.join(adminDir, "data");
 
-for (const name of ["merges.json", "config.json"]) {
+for (const name of ["merges.json", "config.json", "safety.json"]) {
   if (!fs.existsSync(path.join(dataDir, name))) {
     console.error(`admin render: ${name} 이 없다 — 먼저 python web/build_data.py`);
     process.exit(1);
@@ -107,6 +107,7 @@ const document = {
 const responses = {
   "/admin/data/merges.json": () => fs.readFileSync(path.join(dataDir, "merges.json"), "utf8"),
   "/admin/data/config.json": () => fs.readFileSync(path.join(dataDir, "config.json"), "utf8"),
+  "/admin/data/safety.json": () => fs.readFileSync(path.join(dataDir, "safety.json"), "utf8"),
   // KV 는 로컬에 없다. 판정이 하나도 없는 상태가 콘솔의 기본이므로 그것으로 답한다.
   "/admin/api/overrides": () => JSON.stringify({ version: 1, rev: 0, updated_at: "", entries: [] }),
   // 아침 알림 구독 수. 콘솔은 숫자만 받는다 — endpoint 는 그 브라우저를 특정하는
@@ -157,7 +158,7 @@ await new Promise(resolve => setTimeout(resolve, 50));
 assert.deepEqual(
   [...new Set(requested)].sort(),
   ["/admin/api/overrides", "/admin/api/push",
-   "/admin/data/config.json", "/admin/data/merges.json"],
+   "/admin/data/config.json", "/admin/data/merges.json", "/admin/data/safety.json"],
   `콘솔이 예상 밖의 경로를 불렀다: ${[...new Set(requested)].join(", ")}`,
 );
 // 그 중 하나는 /push/list 가 **아니다.** 그쪽 토큰은 구독자 전원에게 알림을
@@ -181,7 +182,7 @@ const required = [
   "adminStatus", "roundNav", "roundStats", "roundPriority",
   "keywordStats", "keywordGroups", "learnedTerms", "antiKeywords",
   "feedStats", "feedTables",
-  "tierTable", "learnedRules", "entryFilters", "entryList",
+  "tierTable", "learnedRules", "entryFilters", "entryList", "safetyList",
 ];
 for (const id of required) {
   const html = written.get(id);

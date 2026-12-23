@@ -69,6 +69,7 @@ import issue_insight  # noqa: E402
 import issue_ledger  # noqa: E402
 import ai_lane_web  # noqa: E402
 import deliberation_web  # noqa: E402
+import safety_web  # noqa: E402
 import issue_review  # noqa: E402
 import keei_match  # noqa: E402
 import story_cluster  # noqa: E402
@@ -4250,6 +4251,21 @@ def build_deliberation_payload(now: datetime) -> dict:
                 "pending": {"issues": []}}
 
 
+def build_safety_payload(now: datetime) -> dict:
+    """「안전 → 산업·원자력안전」탭·탐색 범위·상세가 읽는 safety_issues.json.
+
+    데이터는 safety_archive/(safety_pipeline 이 크롤마다 쌓는다), 묶기·순서·정정·관리자 교정은 safety_web 이 정한다.
+    실패해도 빌드를 멈추지 않는다. 빈 페이로드면 「안전」 메뉴가 공론화 탭으로 열린다(syncSfChrome).
+    """
+    try:
+        return safety_web.build_payload(
+            now=now, verify=lambda articles: verification_state(articles, now.isoformat()))
+    except Exception as exc:  # noqa: BLE001 — 부가 화면 하나가 배포를 막으면 안 된다
+        print(f"[build_data:safety] 실패 — 빈 탭으로 내보냄: {type(exc).__name__}: {exc}")
+        return {"schema": safety_web.SCHEMA, "rounds": [], "issues": [], "labels": {}, "stats": {},
+                "pending": {"issues": []}}
+
+
 def build_today_payload(briefings: list[dict], issue_catalog: list[dict],
                         meta: dict) -> dict:
     """첫 화면 한 벌 → today.json. **추가 산출물이고 기존 11종은 그대로 나간다.**
@@ -8418,6 +8434,7 @@ def build() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     ADMIN_OUT_DIR.mkdir(parents=True, exist_ok=True)
     shipped_audit = shipped_issue_audit(issue_audit)
+    safety_payload = build_safety_payload(now)
     outputs = (
         ("today.json", build_today_payload(briefings, issue_catalog, meta)),
         # briefings.json 은 아래 write_briefings_payload 가 조각과 함께 쓴다.
@@ -8432,10 +8449,12 @@ def build() -> None:
         ("threads.json", threads_payload),
         ("ai_issues.json", build_ai_payload(now)),
         ("deliberation_issues.json", build_deliberation_payload(now)),
+        ("safety_issues.json", safety_payload),
         ("manifest.json", manifest),
         ("status.json", status),
     )
     admin_outputs = (
+        ("safety.json", safety_web.admin_payload(safety_payload)),
         ("merges.json", build_admin_merges(
             news_items, issue_catalog, issue_audit, now, load_story_audits(),
             build_repeat_removals(load_cross_day_audits(), load_manual_hides(),

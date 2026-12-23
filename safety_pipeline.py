@@ -98,6 +98,19 @@ def save_state(state: dict, path: Path = STATE_FILE, *, now: datetime) -> None:
     shared.save_state(state, path, now=now)
 
 
+def held(now: datetime, windows: str | None = None) -> bool:
+    """SAFETY_JUDGE_HOLD="시작/끝"(ISO 시각) 동안은 모으기만 하고 판정은 뒤로 미룬다.
+
+    무료 한도를 아침 브리핑에 남겨야 하는 날 쓴다. 끝 시각이 지나면 저절로 풀리므로 지우지 않아도 된다.
+    """
+    text = os.environ.get("SAFETY_JUDGE_HOLD", "") if windows is None else windows
+    try:
+        start, end = (datetime.fromisoformat(part.strip()) for part in text.split("/"))
+        return start <= now < end
+    except (ValueError, TypeError):
+        return False
+
+
 def quota_day(now: datetime) -> str:
     """Gemini 무료 한도일 — 태평양 자정에 바뀐다(한국시간 겨울 17시, 여름 16시)."""
     return now.astimezone(QUOTA_ZONE).date().isoformat()
@@ -338,7 +351,7 @@ def run(main_records: list[dict], *, collected: list[dict] | None = None, naver:
 
     day = quota_day(now)
     used = int(state["requests"].get(day, 0))
-    room = max(0, DAILY_REQUESTS - used)
+    room = 0 if held(now) else max(0, DAILY_REQUESTS - used)
     batch = reps[:min(MAX_JUDGE_PER_RUN, room * lane.BATCH_SIZE)]
     backlog = {a["hash"]: _queued(a, now_iso) for a in reps[len(batch):]}
 

@@ -2396,8 +2396,8 @@ class GeneratedDataTests(unittest.TestCase):
         # 경로 주소다. 쿼리를 다는 자리는 여전히 한 곳이고, 그 판정이 두 레인을 다 덮는다.
         self.assertEqual(script.count('params.set("issue", state.issueId)'), 1)
         self.assertIn('if (state.issueId && isLaneIssueId(state.issueId)) params.set("issue", state.issueId);', script)
-        self.assertIn('function isLaneIssueId(issueId) { return isAiIssueId(issueId) || isDlIssueId(issueId); }', script)
-        self.assertIn('state.issueId && state.view !== "trend" && !isAiIssueId(state.issueId)', script)
+        self.assertIn('function isLaneIssueId(issueId) { return isAiIssueId(issueId) || isDlIssueId(issueId) || isSfIssueId(issueId); }', script)
+        self.assertIn('state.issueId && state.view !== "trend" && !isLaneIssueId(state.issueId)', script)
         self.assertIn('class="issue-detail-button"', script)
         self.assertIn('id="issueDialogTitle" tabindex="-1"', script)
         self.assertIn('class="dialog-meaning"', script)
@@ -4738,7 +4738,7 @@ class ExploreHubTests(unittest.TestCase):
         script = self.script
         matches = script.index("function archiveIssueMatches")
         self.assertIn("state.archiveEntity && !(issue.entity_ids || []).includes(state.archiveEntity)",
-                      script[matches:matches + 600])
+                      script[matches:].split("\n}", 1)[0])
         clear = script.index("function clearArchiveFilters")
         self.assertIn('state.archiveEntity = "";', script[clear:clear + 400])
 
@@ -5847,7 +5847,8 @@ class MainNavOrderTests(unittest.TestCase):
     # 없으면 hidden 으로 빠져 나머지 차례는 그대로다.
     # 신규원전 공론화(2026-10-15)는 「오늘」 바로 뒤 — 국내·시한부 주제라 해외 동향보다 앞에 둔다
     # (docs/2026-10-15-new-build-deliberation-tab-direction.md §7-2).
-    ORDER = ["news", "deliberation", "ai", "trend", "search", "longterm", "report"]
+    # 2026-12-23: 그 자리가 「안전」 메뉴가 됐고, 공론화는 그 안의 둘째 탭이다(docs/2026-12-23-safety-tab-plan.md).
+    ORDER = ["news", "safety", "ai", "trend", "search", "longterm", "report"]
 
     @classmethod
     def setUpClass(cls):
@@ -5872,7 +5873,9 @@ class MainNavOrderTests(unittest.TestCase):
         그 상태로 남으면 다음 사람이 어느 쪽을 사실로 읽어야 할지 모른다.
         """
         listed = self.script.split("const VIEW_IDS = ", 1)[1].split("]", 1)[0]
-        self.assertEqual(re.findall(r'"([a-z]+)"', listed), self.ORDER)
+        views = re.findall(r'"([a-z]+)"', listed)
+        self.assertEqual(views[views.index("safety") + 1], "deliberation")
+        self.assertEqual([view for view in views if view != "deliberation"], self.ORDER)
 
 
 class ViewSectionsAreNotDuplicatedTests(unittest.TestCase):
@@ -8302,7 +8305,7 @@ class ArchiveScopeTests(unittest.TestCase):
         self.assertIn('archiveScope: "stories",', self.script)
         # 해외 AI(2026-10-14)가 세 번째, 신규원전 공론화(2026-10-15)가 네 번째 범위다.
         # 모르는 값은 여전히 '추적 중인 이슈'로 떨어진다.
-        self.assertIn('state.archiveScope = ["all", "ai", "deliberation"].includes(params.get("as")) ? params.get("as") : "stories";', self.script)
+        self.assertIn('state.archiveScope = ["all", "ai", "deliberation", "safety"].includes(params.get("as")) ? params.get("as") : "stories";', self.script)
         self.assertIn('if (state.archiveScope !== "stories") params.set("as", state.archiveScope);', self.script)
 
     def test_scope_is_the_first_gate_not_another_filter(self):

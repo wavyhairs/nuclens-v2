@@ -280,15 +280,18 @@ def normalize_judgment(item: dict) -> dict:
     }
 
 
-def parse_response(payload: dict, count: int) -> list[dict | None]:
+def parse_response(payload: object, count: int) -> list[dict | None]:
+    """모델 응답 → 기사 순서대로의 판정. 약속한 모양은 {"items": [...]} 이지만 배열만 오거나
+    번호가 "[3]" 꼴로 와도 읽는다. 번호가 없는 항목은 버린다 — 순서로 짐작하면 남의 판정이 붙는다."""
     out: list[dict | None] = [None] * count
-    for item in (payload or {}).get("items") or []:
+    items = payload.get("items") if isinstance(payload, dict) else payload
+    for item in items if isinstance(items, list) else []:
         if not isinstance(item, dict):
             continue
-        try:
-            idx = int(item.get("idx"))
-        except (TypeError, ValueError):
+        digits = re.fullmatch(r"\[?(\d+)\]?", str(item.get("idx", "")).strip())
+        if not digits:
             continue
+        idx = int(digits.group(1))
         if 0 <= idx < count and out[idx] is None:
             out[idx] = normalize_judgment(item)
     return out
@@ -335,7 +338,10 @@ def judge(articles: list[dict], *, keys_for: Callable[[list[dict]], list[str]] |
                 payload = json.loads(payload)
             except json.JSONDecodeError:
                 payload = {}
-        parsed = parse_response(payload if isinstance(payload, dict) else {}, len(chunk))
+        parsed = parse_response(payload, len(chunk))
+        if not all(parsed):
+            print(f"  ! safety judge chunk {start // batch_size + 1}: {sum(v is None for v in parsed)}/{len(chunk)}건을 못 읽음"
+                  f" — {type(payload).__name__} {json.dumps(payload, ensure_ascii=False)[:300]}")
         for verdict in parsed:
             if verdict and verdict.get("event_key") and verdict["event_key"] not in fresh:
                 fresh.insert(0, verdict["event_key"])
