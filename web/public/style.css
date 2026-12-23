@@ -2469,7 +2469,8 @@ dialog[open] { animation: dialog-in var(--mo-2) var(--mo-ease-out); }
    '추적 중인 이슈'가 줄바꿈되면서 버튼 높이가 서로 달라진다. */
 .archive-scope { display: inline-flex; margin-bottom: var(--sp-3); }
 .archive-scope button { white-space: nowrap; }
-@media (max-width: 560px) { .archive-scope { display: flex; width: 100%; } .archive-scope button { flex: 1; } }
+/* 범위가 다섯이라 좁은 화면에서는 두 줄로 접는다 — 옆으로 밀리면 마지막 범위가 안 보인다. */
+@media (max-width: 720px) { .archive-scope { display: flex; flex-wrap: wrap; } .archive-scope button { flex: 1 1 auto; } }
 .archive-result-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; padding-top: var(--sp-3); padding-bottom: var(--sp-3); border-top: var(--bd-3) solid var(--c-edge); }
 .archive-result-head h2 { margin: 0; font-size: 20px; letter-spacing: -.022em; }
 .archive-result-head p { margin: 3px 0 0; color: var(--c-text-muted); font-size: var(--t-min); }
