@@ -2281,12 +2281,13 @@
       "attempt_id": "51380673303",
       "attempts": 2,
       "claimed_at": "2026-12-23T16:23:13.411255Z",
-      "finished_at": null,
+      "finished_at": "2026-12-23T16:35:08.798769Z",
       "event_name": "workflow_dispatch",
       "trigger_source": "backup_watchdog",
       "trigger_state": "workflow_failed_recovery",
-      "status": "running",
-      "new_article_count": null
+      "status": "success_with_articles",
+      "new_article_count": 16,
+      "collect_outcome": "success"
     },
     "manual:51373889330": {
       "slot": "manual:51373889330",
