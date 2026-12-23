@@ -274,6 +274,8 @@ jobs:
           # 주간 판세 미발송을 판정한다 - Weekly 워크플로는 startup_failure 로
           # 죽으면 자기가 죽은 것을 못 알리므로, 3시간마다 도는 이쪽이 대신 본다.
           CHANNEL_REQUIRED: ${{ secrets.TELEGRAM_CHANNEL_ID != '' }}
+          # 안전 레인이 켜진 크롤만 「안전 탭 수집 멈춤」을 판정한다.
+          SAFETY_LANE: ${{ vars.SAFETY_LANE || 'on' }}
         run: >-
           python operational_alerts.py --notify
           --collect-outcome "${{ steps.collect.outcome }}"

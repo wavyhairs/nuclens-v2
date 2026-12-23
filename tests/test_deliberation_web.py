@@ -141,7 +141,9 @@ class WiringTests(unittest.TestCase):
         self.assertIn('loadJSON("deliberation_issues.json").catch(() => null)', app)
         self.assertIn('if (view === "deliberation" && !dlReady()) view = "news";', app)
         html = (ROOT / "web/public/index.html").read_text(encoding="utf-8")
-        self.assertIn('data-view="deliberation" aria-pressed="false" hidden>신규원전 공론화', html)
+        # 상단 메뉴가 아니라 「안전」 안의 둘째 탭이다. 옛 주소(?view=deliberation)는 그대로 열린다.
+        self.assertIn('data-view="deliberation" aria-pressed="false">신규원전 공론화', html)
+        self.assertNotIn('data-view="deliberation"', html.split('id="mainTabs"', 1)[1].split("</nav>", 1)[0])
         self.assertIn('data-scope="deliberation"', html)
         # 「오늘 들어온 기사」가 목록보다 먼저 온다 — 이 탭의 요청이 '3시간마다 계속 띄우기'다.
         self.assertLess(html.index('id="dlPending"'), html.index('id="dlTocList"'))

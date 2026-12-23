@@ -159,6 +159,7 @@ function build(state) {
     ${extract("isAiIssueId")}
     ${extract("aiIssueById")}
     ${extract("isDlIssueId")}
+    ${extract("isSfIssueId")}
     ${extract("currentIssueById")}
     ${extract("longTermVisible")}
     ${extract("longTermThreads")}

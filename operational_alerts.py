@@ -292,6 +292,7 @@ def run(*, sent_path: Path = SENT_FILE, log_path: Path = DELIVERY_LOG,
         digest_requested: bool = False,
         digest_fallback: bool = False,
         crawl_runs_path: Path = CRAWL_RUNS_FILE,
+        safety_state_path: Path | None = None,
         run_url: str = "",
         now: datetime | None = None) -> dict:
     """Process source health and today's quality events; never raises."""
@@ -353,7 +354,13 @@ def run(*, sent_path: Path = SENT_FILE, log_path: Path = DELIVERY_LOG,
                 now, channel_required=weekly_channel_required,
                 reports_path=weekly_reports_path, channel_path=weekly_channel_path),
             now=now, observation_id=collection_observation_id or pipeline_observation_id)
-    signals = (source_signals + quality_signals + pipeline_signals +
+    # 안전 레인은 켜 둔 크롤에서만 판정한다. 수집 자체가 죽은 회차는 수집 신호가 말한다.
+    safety_signals: list[monitor.AlertSignal] = []
+    safety_checked = safety_state_path is not None and collection_outcome is not None and not collection_failed
+    if safety_checked:
+        safety_signals = monitor.safety_lane_signals(
+            _read_object(safety_state_path), now=now, observation_id=collection_observation_id)
+    signals = (safety_signals + source_signals + quality_signals + pipeline_signals +
                collection_signals + identity_signals + audio_signals +
                render_signals + weekly_signals)
     scopes = set(quality_scopes)
@@ -366,6 +373,8 @@ def run(*, sent_path: Path = SENT_FILE, log_path: Path = DELIVERY_LOG,
         scopes.add("web_pipeline")
     if collection_outcome is not None:
         scopes.add("collection_pipeline")
+    if safety_checked:
+        scopes.add("safety_lane")
     # build_mode 를 넘겼다는 것은 빌드가 끝까지 돌아 판정이 가능했다는 뜻이다.
     # ok 로 돌아온 회차는 신호가 없으므로 앞선 degraded 사건이 여기서 해소된다.
     if build_mode is not None:
@@ -621,6 +630,9 @@ def main() -> int:
             audio_expert_outcome=(args.audio_expert_outcome.strip() or None),
             render_smoke_outcome=(args.render_smoke_outcome.strip() or None),
             weekly_channel_required=weekly_channel_required,
+            # 안전 레인을 돌린 크롤만 이 값을 세운다(crawl.yml). 꺼 두면 판정하지 않는다.
+            safety_state_path=(ROOT / "safety_state.json"
+                               if os.environ.get("SAFETY_LANE", "off").strip().lower() != "off" else None),
             digest_requested=args.digest,
             # 아침 브리핑 실행이 빠진 날은 대체 시각 뒤 첫 실행이 대신 보낸다.
             digest_fallback=True,

@@ -96,7 +96,7 @@ const COUNTRY_MAP_LABELS = [
 ];
 
 const OFFICIAL_HINTS = ["go.kr", "khnp", "kaeri", "iaea.org", "energy.gov", "nrc.gov"];
-const VIEW_IDS = ["news", "deliberation", "ai", "trend", "search", "longterm", "report"];
+const VIEW_IDS = ["news", "safety", "deliberation", "ai", "trend", "search", "longterm", "report"];
 const ISSUE_ROUTE = /^\/issue\/([^/]+)\/?$/;
 const BRIEF_ROUTE = /^\/brief\/(\d{4}-\d{2}-\d{2})\/?$/;
 
@@ -146,6 +146,10 @@ const state = {
   ai: null, aiDate: "", aiArea: "전체", aiMaturity: "전체", aiScope: "전체", aiSpan: "",
   // 신규원전 공론화 탭(deliberation_issues.json). dlMode: "events"(사건) | "articles"(기사 전체).
   dl: null, dlDate: "", dlSpan: "", dlMode: "events", dlStage: "전체", dlActor: "전체", dlStance: "전체",
+  // 산업·원자력안전 탭(safety_issues.json). sfField: "all" | "industrial" | "nuclear" — 「둘 다」 사건은 어느 쪽에도 나온다.
+  // sfOpen: 「더 보기」로 펼친 구역. archiveField 는 탐색의 같은 필터다.
+  sf: null, sfDate: "", sfSpan: "", sfField: "all", sfRegion: "전체", sfType: "전체", sfOpen: new Set(),
+  archiveField: "all",
 };
 
 let eventsBound = false;
@@ -1067,7 +1071,15 @@ function syncUrl(mode = "replace") {
   if (state.view === "deliberation" && state.dlDate && state.dlDate !== dlRounds()[0]?.date) params.set("did", state.dlDate);
   if (state.view === "deliberation" && state.dlSpan === "week") params.set("dw", "1");
   if (state.view === "deliberation" && state.dlMode === "articles") params.set("dm", "a");
-  // AI·공론화 이슈에는 /issue/<id>/ 정적 페이지가 없다 — 그 경로를 쓰면 새로고침이 404 다.
+  if (state.view === "safety") {
+    if (state.sfDate && state.sfDate !== sfRounds()[0]?.date) params.set("sd", state.sfDate);
+    if (state.sfSpan === "week") params.set("sw", "1");
+    if (state.sfField !== "all") params.set("sf", state.sfField);
+    if (state.sfRegion !== "전체") params.set("sr", state.sfRegion);
+    if (state.sfType !== "전체") params.set("st", state.sfType);
+  }
+  if (state.archiveScope === "safety" && state.archiveField !== "all") params.set("af", state.archiveField);
+  // AI·공론화·안전 이슈에는 /issue/<id>/ 정적 페이지가 없다 — 그 경로를 쓰면 새로고침이 404 다.
   if (state.issueId && isLaneIssueId(state.issueId)) params.set("issue", state.issueId);
   if (state.archiveScope !== "stories") params.set("as", state.archiveScope);
   if (state.archiveRegion !== "전체") params.set("ar", state.archiveRegion);
@@ -1076,7 +1088,7 @@ function syncUrl(mode = "replace") {
   if (state.archivePeriod !== "all") params.set("ap", state.archivePeriod);
   if (state.archiveVerification !== "전체") params.set("av", state.archiveVerification);
   const query = params.toString();
-  const path = state.issueId && state.view !== "trend" && !isAiIssueId(state.issueId) && !isDlIssueId(state.issueId)
+  const path = state.issueId && state.view !== "trend" && !isLaneIssueId(state.issueId)
     ? issuePath(state.issueId)
     : (briefRouteOwned && state.view === "news" && state.briefingDate ? briefPath(state.briefingDate) : "/");
   const url = `${path}${query ? `?${query}` : ""}`;
@@ -1107,7 +1119,13 @@ function restoreUrlState() {
   state.threadId = resolveThreadId(params.get("th") || "");
   if (state.threadId && !params.get("view") && longTermReady()) state.view = "longterm";
   if (state.view === "longterm" && !longTermReady()) { state.view = "news"; state.threadId = ""; }
-  state.archiveScope = ["all", "ai", "deliberation"].includes(params.get("as")) ? params.get("as") : "stories";
+  state.archiveScope = ["all", "ai", "deliberation", "safety"].includes(params.get("as")) ? params.get("as") : "stories";
+  state.archiveField = SF_FIELDS.includes(params.get("af")) ? params.get("af") : "all";
+  state.sfDate = params.get("sd") || "";
+  state.sfSpan = params.get("sw") === "1" ? "week" : (state.sfDate ? "day" : "");
+  state.sfField = SF_FIELDS.includes(params.get("sf")) ? params.get("sf") : "all";
+  state.sfRegion = ["국내", "해외"].includes(params.get("sr")) ? params.get("sr") : "전체";
+  state.sfType = params.get("st") || "전체";
   state.dlDate = params.get("did") || "";
   state.dlSpan = params.get("dw") === "1" ? "week" : (state.dlDate ? "day" : "");
   state.dlMode = params.get("dm") === "a" ? "articles" : "events";
@@ -1337,6 +1355,7 @@ function issueCard(issue, index, archive = false, front = false) {
   return `<article id="issue-card-${esc(issue.issue_id)}" class="issue-card ${archive ? "archive-card" : ""} ${front ? "front" : ""} ${issueToneClass(issue)}" data-issue-card="${esc(issue.issue_id)}">
     <div class="issue-index" aria-hidden="true">${String(index + 1).padStart(2, "0")}</div>
     <div class="issue-meta">
+      ${archive && isSfIssueId(issue.issue_id) ? sfMarks(issue) : ""}
       <span class="issue-state">${esc(issueStatusText(issue, archive))}</span>
       <span>${esc(issue.region)}</span>
       ${topic ? `<span class="issue-topic">${esc(topic)}</span>` : ""}
@@ -2650,7 +2669,7 @@ function storyEligible(issue) {
 // 범위 전환은 필터 변경이 아니라 **화면 이동에 가깝다** — 목록의 단위가 바뀐다.
 // 그래서 다른 탭에서 눌러도(빈 목록의 '모든 이슈 보기') 탐색으로 데려간다.
 function setArchiveScope(scope) {
-  if (!["stories", "all", "ai", "deliberation"].includes(scope) || state.archiveScope === scope) return;
+  if (!["stories", "all", "ai", "deliberation", "safety"].includes(scope) || state.archiveScope === scope) return;
   state.archiveScope = scope;
   renderTopicSelects();
   if (state.view !== "search") switchView("search");
@@ -2663,6 +2682,8 @@ function archiveIssueMatches(issue) {
   if (state.archiveScope === "stories" && !storyEligible(issue)) return false;
   if (state.archiveScope !== "ai" && isAiIssueId(issue.issue_id)) return false;
   if (state.archiveScope !== "deliberation" && isDlIssueId(issue.issue_id)) return false;
+  if (state.archiveScope !== "safety" && isSfIssueId(issue.issue_id)) return false;
+  if (state.archiveScope === "safety" && !sfFieldMatch(issue, state.archiveField)) return false;
   // 엔티티 필터가 그 다음 — 엔티티 페이지는 "이 대상의 이슈"가 전제고,
   // 나머지 필터(주제·기간·검색어)는 그 안에서의 교집합이다.
   if (state.archiveEntity && !(issue.entity_ids || []).includes(state.archiveEntity)) return false;
@@ -2780,8 +2801,10 @@ function renderArchiveSearch(resetLimit = false) {
   }
   renderEntityHeader();
   const entityName = state.archiveEntity ? (entityById(state.archiveEntity)?.name_kr || state.archiveEntity) : "";
+  renderArchiveField();
   const activeFilters = [
     entityName,
+    state.archiveScope === "safety" && state.archiveField !== "all" ? sfLabel(`field_${state.archiveField}`) : "",
     state.archiveQuery ? `“${state.archiveQuery}”` : "",
     state.archivePeriod !== "all" ? `최근 ${state.archivePeriod}일` : "",
     state.archiveRegion !== "전체" ? state.archiveRegion : "",
@@ -3268,6 +3291,7 @@ function timelineList(articles, options) {
 function currentIssueById(issueId) {
   if (isAiIssueId(issueId)) return aiIssueById(issueId);
   if (isDlIssueId(issueId)) return dlIssueById(issueId);
+  if (isSfIssueId(issueId)) return sfIssueById(issueId);
   const catalogIssue = state.issues.find(issue => issue.issue_id === issueId) || null;
   if (state.view !== "news") return catalogIssue;
   const briefingIssue = currentBriefing()?.issues.find(issue => issue.issue_id === issueId) || null;
@@ -3297,7 +3321,8 @@ function relatedIssues(issue, limit = 3) {
   const tags = new Set(issue.tags || []);
   if (!topics.size && !tags.size) return [];
   // AI 이슈의 관련 이슈는 AI 카탈로그 안에서 찾는다 — 주제 키가 다른 체계다.
-  const pool = isAiIssueId(issue.issue_id) ? aiIssues() : isDlIssueId(issue.issue_id) ? dlIssues() : state.issues;
+  const pool = isAiIssueId(issue.issue_id) ? aiIssues() : isDlIssueId(issue.issue_id) ? dlIssues()
+    : isSfIssueId(issue.issue_id) ? sfIssues() : state.issues;
   return pool
     .filter(other => other.issue_id !== issue.issue_id)
     .map(other => {
@@ -3937,13 +3962,16 @@ function openIssueDialog(issueId, updateUrl = true) {
     .map(reason => `<span class="topic-chip">${esc(reason)}</span>`).join("");
   const isAi = isAiIssueId(issue.issue_id);
   const isDl = isDlIssueId(issue.issue_id);
-  // 별도 레인(해외 AI·공론화)은 브리핑 선정이 아니라 회차 대표로 읽는다.
-  const isLane = isAi || isDl;
+  const isSf = isSfIssueId(issue.issue_id);
+  // 별도 레인(해외 AI·공론화·안전)은 브리핑 선정이 아니라 회차 대표로 읽는다.
+  const isLane = isAi || isDl || isSf;
   const contextDate = isAi
     ? (state.view === "ai" && (issue.rounds || []).includes(state.aiDate) ? state.aiDate : issue.last_seen)
     : isDl
       ? (state.view === "deliberation" && (issue.rounds || []).includes(state.dlDate) ? state.dlDate : issue.last_seen)
-      : (state.view === "news" ? state.briefingDate : issue.last_seen);
+      : isSf
+        ? (state.view === "safety" && (issue.rounds || []).includes(state.sfDate) ? state.sfDate : issue.last_seen)
+        : (state.view === "news" ? state.briefingDate : issue.last_seen);
   const stageLabel = isLane ? "이 회차" : (state.view === "news" ? "이번 브리핑" : "최근 브리핑");
   // member_role 이 두 종류를 가른다: card 는 실제로 브리핑에 나간 기사,
   // evidence 는 뒤에 매칭으로 붙은 미선정 보도다(build_data.py 가 그렇게 싣고,
@@ -3959,15 +3987,17 @@ function openIssueDialog(issueId, updateUrl = true) {
   const issueDetail = String(issue.detail || "").trim();
   document.getElementById("issueDialogContent").innerHTML = `
     <h2 id="issueDialogTitle" tabindex="-1">${esc(issue.title)}</h2>
+    ${isSf ? `<p class="sf-dialog-marks">${sfMarks(issue)}</p>` : ""}
     <div class="dialog-meta"><span>${esc(issueStatusText(issue, state.view !== "news"))}</span><span>${dateLabel(issue.first_seen)} 시작</span><span>${
       evidenceArticles.length
         ? `${isLane ? "회차 대표" : "선정"} ${cardArticles.length}건 · 추가 근거 ${evidenceArticles.length}건`
         : `누적 ${issue.article_count}건`}</span></div>
     ${classificationNote(issue)}
     ${splitLineageNote(issue)}
+    ${isSf ? sfDialogFacts(issue) : ""}
     <section class="dialog-update" aria-labelledby="issueUpdateTitle">
-      <h3 id="issueUpdateTitle">한 줄 결론</h3>
-      ${issue.summary ? `<p>${esc(issue.summary)}</p>` : '<p class="empty">요약이 없습니다.</p>'}
+      <h3 id="issueUpdateTitle">${isSf && !issue.summary ? "근거 상태" : "한 줄 결론"}</h3>
+      ${issue.summary ? `<p>${esc(issue.summary)}</p>` : isSf ? "" : '<p class="empty">요약이 없습니다.</p>'}
       ${issueDetail ? `<div class="dialog-detail"><strong>${issue.detail_source ? "관련 기사 내용" : "기사 내용"}</strong>${issue.detail_source ? `<small>이 이슈의 다른 기사 「${esc(issue.detail_source)}」에서</small>` : ""}<p>${esc(issueDetail)}</p></div>` : ""}
       ${issueChangeText(issue) ? `<p class="dialog-change"><strong>이번에 달라진 점</strong>${esc(issueChangeText(issue))}</p>` : ""}
       <p class="dialog-verification">${verificationBadge(issue, { always: true })}${reportPickBadge(issue)}<span>${esc(issueEvidenceText(issue))}</span></p>
@@ -4004,7 +4034,7 @@ function openIssueDialog(issueId, updateUrl = true) {
         : '<p class="empty">선정된 사건이 없습니다.</p>'}
     </section>
     ${evidenceArticles.length ? `<details class="dialog-evidence">
-      <summary>추가 근거 원문 ${evidenceArticles.length}건</summary>
+      <summary>추가 근거 원문 ${isSf && issue.evidence_article_count > evidenceArticles.length ? `${issue.evidence_article_count}건 중 최근 ${evidenceArticles.length}건` : `${evidenceArticles.length}건`}</summary>
       <p class="dialog-evidence-note">${isLane ? "같은 사건을 다룬 다른 매체·후속 보도입니다. 검증에는 함께 셉니다." : "브리핑에 선정되지는 않았지만 같은 사건을 다룬 보도입니다. 검증에는 함께 셉니다."}</p>
       ${timelineList(evidenceArticles, {
         contextDate,
@@ -5426,6 +5456,7 @@ function clearArchiveFilters() {
   state.archiveRegion = "전체";
   state.archiveTopic = "전체";
   state.archiveDomain = "";
+  state.archiveField = "all";
   state.archivePeriod = "all";
   state.archiveVerification = "전체";
   document.getElementById("globalSearch").value = "";
@@ -5454,6 +5485,7 @@ function handleHubAction(event) {
   state.archiveRegion = "전체";
   state.archiveTopic = "전체";
   state.archiveDomain = "";
+  state.archiveField = "all";
   state.archivePeriod = "all";
   state.archiveVerification = "전체";
   document.getElementById("globalSearch").value = "";
@@ -5736,6 +5768,7 @@ function aiLabel(key) { return state.ai?.labels?.[key] || TOPIC_LABELS[key] || k
 function archivePool() {
   if (state.archiveScope === "ai") return aiIssues();
   if (state.archiveScope === "deliberation") return dlIssues();
+  if (state.archiveScope === "safety") return sfIssues();
   return state.issues;
 }
 
@@ -5907,7 +5940,7 @@ function dlRounds() { return state.dl?.rounds || []; }
 function dlPending() { return state.dl?.pending?.issues || []; }
 function dlReady() { return dlIssues().length > 0 && dlRounds().length > 0; }
 function isDlIssueId(issueId) { return String(issueId || "").startsWith("dl-"); }
-function isLaneIssueId(issueId) { return isAiIssueId(issueId) || isDlIssueId(issueId); }
+function isLaneIssueId(issueId) { return isAiIssueId(issueId) || isDlIssueId(issueId) || isSfIssueId(issueId); }
 function dlIssueById(issueId) {
   return dlIssues().find(issue => issue.issue_id === issueId)
     || dlPending().find(issue => issue.issue_id === issueId) || null;
@@ -6136,12 +6169,220 @@ function stepDlRound(delta) {
   syncUrl();
 }
 
+// ── 안전(산업·원자력안전) ──────────────────────────────────────────────────
+// 「안전」 메뉴의 첫 탭. 둘째 탭이 신규원전 공론화다(각 화면 위 .safety-tabs).
+//  ① 구역 순서는 고정이다: 원전·한수원 → 발전·에너지 → 타 산업 → 제도·트렌드. 구역끼리 점수로 섞지 않는다.
+//     기사가 없는 구역은 숨기고, 타 산업·제도는 5건까지 보인 뒤 「더 보기」로 연다.
+//  ② 분야(산업안전/원자력안전)는 글자 표시와 필터 둘 다로 가른다. 「둘 다」 사건은 표시가 둘이고 어느 필터에도 나온다.
+//  ③ 고른 필터에 그날 소식이 없으면 빈 화면 대신 가장 최근 소식을 보인다.
+//  ④ 상세는 고정 항목(작업·유형·피해·원청·원인)과 진행 단계가 먼저다. 모르는 값은 「확인 안 됨」으로 적는다.
+const SF_FIELDS = ["all", "industrial", "nuclear"];
+const SF_ZONES = ["nuclear", "power", "industry", "policy"];
+const SF_FOLDED = ["industry", "policy"];
+const SF_LIMIT = 5;
+function sfIssues() { return state.sf?.issues || []; }
+function sfRounds() { return state.sf?.rounds || []; }
+function sfPending() { return state.sf?.pending?.issues || []; }
+function sfReady() { return sfIssues().length > 0 && sfRounds().length > 0; }
+function isSfIssueId(issueId) { return String(issueId || "").startsWith("sf-"); }
+function sfIssueById(issueId) {
+  return sfIssues().find(issue => issue.issue_id === issueId)
+    || sfPending().find(issue => issue.issue_id === issueId) || null;
+}
+function sfLabel(key) { return state.sf?.labels?.[key] || key || ""; }
+function sfBriefingDay() { return state.sf?.latest_briefing || state.sf?.today || ""; }
+function sfFieldMatch(issue, field) { return field === "all" || issue.field === field || issue.field === "both"; }
+
+function syncSfChrome() {
+  const ready = sfReady();
+  // 메뉴 「안전」은 안의 두 탭 중 하나라도 자료가 있으면 선다. 안쪽 탭 단추는 제 자료가 있을 때만.
+  document.querySelectorAll('[data-view="safety"]').forEach(button => {
+    button.hidden = button.closest("#mainTabs, #mobileTabs") ? !(ready || dlReady()) : !ready;
+  });
+  document.querySelectorAll(".safety-tabs").forEach(tabs => { tabs.hidden = !(ready && dlReady()); });
+  if (!ready && state.view === "safety") switchView("safety");
+}
+
+function sfMarks(issue) {
+  const fields = issue.field === "both" ? ["industrial", "nuclear"] : [issue.field];
+  return fields.map(field => `<span class="sf-mark sf-${esc(field)}">${esc(sfLabel(`field_${field}`))}</span>`).join("");
+}
+
+function sfToll(issue) {
+  return [issue.deaths ? `사망 ${issue.deaths}` : "", issue.injuries ? `부상 ${issue.injuries}` : ""].filter(Boolean).join(" · ");
+}
+
+function sfDialogFacts(issue) {
+  const accident = issue.zone !== "policy";
+  const unknown = "확인 안 됨";
+  const type = issue.accident_type && issue.accident_type !== "none" ? sfLabel(issue.accident_type) : "";
+  const cause = issue.cause ? `${issue.cause} (${sfLabel(issue.cause_status)})` : sfLabel(issue.cause_status || "unknown");
+  const companies = [issue.operator, issue.contractor ? `협력업체 ${issue.contractor}` : ""].filter(Boolean).join(" · ");
+  const place = [issue.event_date ? dateLabel(issue.event_date) : "", issue.country && issue.country !== "한국" ? issue.country : "", issue.place].filter(Boolean).join(" · ");
+  const facts = [["일시·장소", place], ["작업 종류", issue.work_type], ["사고 유형", type], ["피해", sfToll(issue)],
+    ["원청·협력업체", companies], ["원인", accident ? cause : (issue.cause ? cause : "")]]
+    .map(([key, value]) => [key, value || (accident ? unknown : "")]).filter(([, value]) => value);
+  const before = change => (change.field === "cause" ? change.before : `${change.field === "deaths" ? "사망" : "부상"} ${change.before}명`);
+  const corrections = (issue.corrections || []).map(change => (
+    `<li><strong>수정됨</strong> 이전 값 ${esc(before(change))} <small>${esc(dateLabel(change.date))}</small></li>`)).join("");
+  const steps = (issue.timeline || []).map(step => {
+    const href = safeUrl(step.url);
+    return `<li><b>${esc(sfLabel(step.phase))}</b> <small>${esc(dateLabel(step.date))}</small> ${href
+      ? `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(step.title)}</a>` : esc(step.title)}</li>`;
+  }).join("");
+  return `<section class="sf-facts" aria-label="사고 정보">
+      ${facts.length ? `<dl>${facts.map(([key, value]) => `<div><dt>${esc(key)}</dt><dd${value === unknown ? ' class="is-unknown"' : ""}>${esc(value)}</dd></div>`).join("")}</dl>` : ""}
+      ${corrections ? `<ul class="sf-corrections">${corrections}</ul>` : ""}
+      ${steps ? `<h3>진행 단계</h3><ol class="sf-steps">${steps}</ol>` : ""}
+      ${issue.check_point ? `<p class="sf-check"><strong>점검할 점 <span class="ai-badge">AI</span></strong>${esc(issue.check_point)}</p>` : ""}
+    </section>`;
+}
+
+function sfTocRow(issue, index, day = "") {
+  const counts = (day && issue.round_counts?.[day]) || { articles: issue.article_count || 0, outlets: issue.story_outlet_count || 0 };
+  const type = issue.accident_type && issue.accident_type !== "none" ? `<span class="chip">${esc(sfLabel(issue.accident_type))}</span>` : "";
+  const toll = sfToll(issue);
+  const where = issue.region === "해외" ? (issue.country || "해외") : "국내";
+  return `<div class="toc-row ai-toc-row sf-toc-row">
+  <span class="toc-num" aria-hidden="true">${String(index + 1).padStart(2, "0")}</span>
+  <span class="toc-body">
+    <span class="toc-meta-line">${sfMarks(issue)}<span class="toc-region">${esc(where)}</span><span class="toc-chips">${type}</span>${
+      toll ? `<span class="sf-toll">${esc(toll)}</span>` : ""}${
+      issue.official ? '<span class="ai-flag">공식 자료</span>' : ""}${
+      (issue.corrections || []).length ? '<span class="ai-flag">수정됨</span>' : ""}${
+      issue.follow_up ? '<span class="ai-flag">후속</span>' : ""}${
+      issue.review ? '<span class="ai-flag dl-review" title="안전 기사 범위에 드는지 판정기가 확신하지 못한 기사입니다.">검토</span>' : ""}<span class="ai-count">${
+      state.sfSpan === "week" && !issue.pending ? `${esc(dateLabel(issue.last_seen))} · ` : ""}매체 ${counts.outlets}곳</span></span>
+    <span class="toc-title"><button type="button" class="toc-link" data-issue-id="${esc(issue.issue_id)}">${esc(issue.title)}</button></span>
+  </span>
+  <span class="toc-arrow" aria-hidden="true">→</span>
+</div>`;
+}
+
+function sfFilterIssue(issue) {
+  return sfFieldMatch(issue, state.sfField)
+    && (state.sfRegion === "전체" || issue.region === state.sfRegion)
+    && (state.sfType === "전체" || issue.accident_type === state.sfType);
+}
+
+// 구역 안 순서: 사망 → 부상 → 매체 수 → 최신 (safety_web.order_key 와 같은 규칙). 7일 보기는 회차를 합치므로 여기서 다시 세운다.
+function sfOrder(left, right) {
+  return (right.deaths || 0) - (left.deaths || 0) || (right.injuries || 0) - (left.injuries || 0)
+    || (right.story_outlet_count || 0) - (left.story_outlet_count || 0) || String(right.last_seen).localeCompare(String(left.last_seen));
+}
+
+function sfFilterChips(kind, label, rows, selected) {
+  return `<div class="ai-filter-row" role="group" aria-label="${label}"><span class="ai-filter-label">${label}</span>${
+    rows.map(([value, text]) => `<button type="button" class="ai-pill${value === selected ? " is-on" : ""}" aria-pressed="${value === selected}" data-sf-${kind}="${esc(value)}">${esc(text)}</button>`).join("")}</div>`;
+}
+const sfFieldRows = () => [["all", "전체"], ["industrial", sfLabel("field_industrial")], ["nuclear", sfLabel("field_nuclear")]];
+
+function sfZones(issues, day) {
+  let shown = 0;
+  return SF_ZONES.map(zone => {
+    const rows = issues.filter(issue => issue.zone === zone);
+    if (!rows.length) return "";
+    const folded = SF_FOLDED.includes(zone) && !state.sfOpen.has(zone) && rows.length > SF_LIMIT;
+    const visible = folded ? rows.slice(0, SF_LIMIT) : rows;
+    return `<div class="ai-day-head sf-zone-head"><h3>${esc(sfLabel(zone))}</h3><span class="ai-day-n">${rows.length}건</span></div>${
+      visible.map(issue => sfTocRow(issue, shown++, day)).join("")}${
+      folded ? `<button type="button" class="brief-more sf-more" data-sf-more="${zone}">${esc(sfLabel(zone))} ${rows.length - visible.length}건 더 보기</button>` : ""}`;
+  }).join("");
+}
+
+function renderSf() {
+  const rounds = sfRounds();
+  if (!document.getElementById("view-safety") || !rounds.length) return;
+  if (!rounds.some(round => round.date === state.sfDate)) state.sfDate = rounds[0].date;
+  const index = rounds.findIndex(round => round.date === state.sfDate);
+  const latestIsToday = rounds[0].date === sfBriefingDay();
+  if (!state.sfSpan) state.sfSpan = latestIsToday ? "day" : "week";
+  const weekMode = state.sfSpan === "week";
+  document.querySelectorAll("#sfSpan [data-sf-span]").forEach(button => {
+    const on = button.dataset.sfSpan === state.sfSpan;
+    button.classList.toggle("active", on);
+    button.setAttribute("aria-pressed", String(on));
+  });
+  const select = document.getElementById("sfDateSel");
+  select.innerHTML = rounds.map(row => (
+    `<option value="${esc(row.date)}">${esc(dateWeekdayLabel(row.date))} · 사건 ${row.issue_ids.length}건</option>`)).join("");
+  select.value = state.sfDate;
+  document.getElementById("sfPrevDay").disabled = index >= rounds.length - 1;
+  document.getElementById("sfNextDay").disabled = index <= 0;
+  const weekEnd = rounds[index].date;
+  const cut = new Date(`${weekEnd}T00:00:00Z`);
+  cut.setUTCDate(cut.getUTCDate() - 6);
+  const weekStart = cut.toISOString().slice(0, 10);
+  const scope = weekMode ? rounds.filter(round => round.date >= weekStart && round.date <= weekEnd) : [rounds[index]];
+  const issuesOf = list => [...new Set(list.flatMap(round => round.issue_ids))].map(sfIssueById).filter(Boolean);
+  const issues = issuesOf(scope);
+  const types = [...new Set(sfIssues().map(issue => issue.accident_type))].filter(key => key && key !== "none")
+    .sort((a, b) => sfLabel(a).localeCompare(sfLabel(b), "ko"));
+  if (state.sfType !== "전체" && !types.includes(state.sfType)) state.sfType = "전체";
+  let rows = issues.filter(sfFilterIssue);
+  let day = weekMode ? "" : rounds[index].date;
+  // 고른 필터에 소식이 없는 날 — 빈 화면 대신 그 전의 가장 최근 회차를 보인다.
+  const back = rows.length ? null : rounds.slice(index).find(round => issuesOf([round]).some(sfFilterIssue));
+  if (back) { rows = issuesOf([back]).filter(sfFilterIssue); day = back.date; }
+  if (weekMode) rows = [...rows].sort(sfOrder);
+  const span = weekMode ? `${dateLabel(weekStart)}–${dateLabel(weekEnd)}` : `${dateWeekdayLabel(rounds[index].date)} 회차`;
+  document.getElementById("sfLede").textContent =
+    `${weekMode ? "최근 7일" : "이 회차"} 사건 ${issues.length}건. 국내외 원전 사고와 산업재해, 안전 제도 소식을 3시간마다 모읍니다.`;
+  const stale = document.getElementById("sfStale");
+  stale.hidden = !back && (latestIsToday || index !== 0);
+  stale.textContent = back
+    ? `${span}에는 고른 조건의 소식이 없습니다. 가장 최근 소식(${dateLabel(back.date)})을 보여 줍니다.`
+    : stale.hidden ? "" : `${dateLabel(sfBriefingDay())} 브리핑 회차에는 새 안전 소식이 없습니다.`;
+  document.getElementById("sfFilters").innerHTML = sfFilterChips("field", "분야", sfFieldRows(), state.sfField)
+    + sfFilterChips("region", "지역", [["전체", "전체"], ["국내", "국내"], ["해외", "해외"]], state.sfRegion)
+    + `<div class="ai-filter-row"><label class="ai-filter-label" for="sfType">사고 유형</label><select id="sfType">${
+      [["전체", "전체"], ...types.map(key => [key, sfLabel(key)])].map(([value, text]) => (
+        `<option value="${esc(value)}"${value === state.sfType ? " selected" : ""}>${esc(text)}</option>`)).join("")}</select></div>`;
+  document.getElementById("sfPanelTitle").textContent = back ? `가장 최근 소식 · ${dateLabel(back.date)}` : weekMode ? "최근 7일의 안전 소식" : "이 회차의 안전 소식";
+  document.getElementById("sfTocList").innerHTML = sfZones(rows, day) || '<p class="empty">조건에 맞는 소식이 없습니다.</p>';
+  document.getElementById("sfPanelFoot").textContent = `${back ? dateLabel(back.date) : span} · 사건 ${rows.length}건`;
+  renderSfPending();
+}
+
+function renderSfPending() {
+  const panel = document.getElementById("sfPending");
+  const issues = sfPending().filter(sfFilterIssue);
+  panel.hidden = issues.length === 0;
+  if (panel.hidden) return;
+  const updated = dlClock(state.sf.generated_at);
+  const folded = !state.sfOpen.has("pending") && issues.length > SF_LIMIT;
+  document.getElementById("sfPendingTitle").textContent = `오늘 들어온 기사 · 사건 ${issues.length}건`;
+  document.getElementById("sfPendingNote").textContent =
+    `마지막 아침 브리핑 뒤에 모인 소식입니다. 3시간마다 갱신${updated ? `(마지막 ${updated})` : ""}됩니다.`;
+  document.getElementById("sfPendingList").innerHTML = (folded ? issues.slice(0, SF_LIMIT) : issues).map((issue, i) => sfTocRow(issue, i)).join("")
+    + (folded ? `<button type="button" class="brief-more sf-more" data-sf-more="pending">${issues.length - SF_LIMIT}건 더 보기</button>` : "");
+}
+
+function stepSfRound(delta) {
+  const rounds = sfRounds();
+  const next = rounds[rounds.findIndex(round => round.date === state.sfDate) + delta];
+  if (!next) return;
+  state.sfDate = next.date;
+  state.sfSpan = "day";
+  renderSf();
+  syncUrl();
+}
+
+// 탐색의 「산업·원자력안전」 범위에서만 서는 분야 필터.
+function renderArchiveField() {
+  const box = document.getElementById("archiveField");
+  box.hidden = state.archiveScope !== "safety";
+  box.innerHTML = box.hidden ? "" : sfFilterChips("field", "분야", sfFieldRows(), state.archiveField);
+}
+
 function switchView(view, updateUrl = true) {
   if (!VIEW_IDS.includes(view)) return;
   // 딥링크·뒤로가기로도 닫힌 화면에 들어갈 수 없다. 게이트는 크롬 한 군데가
   // 아니라 진입 경로 전부에 서 있어야 안전장치다.
   if (view === "longterm" && !longTermReady()) view = "news";
   if (view === "ai" && !aiReady()) view = "news";
+  // 「안전」 메뉴 안의 두 탭 — 한쪽에 자료가 없으면 다른 쪽으로 연다.
+  if (view === "safety" && !sfReady()) view = dlReady() ? "deliberation" : "news";
   if (view === "deliberation" && !dlReady()) view = "news";
   if (view !== state.view && state.issueId) closeIssueDialog(false);
   state.view = view;
@@ -6159,7 +6400,9 @@ function switchView(view, updateUrl = true) {
   const savedPanel = document.getElementById("search-saved");
   if (savedPanel) savedPanel.hidden = view !== "search";
   document.querySelectorAll("[data-view]").forEach(button => {
-    const active = button.dataset.view === view;
+    // 공론화는 「안전」 메뉴 안의 탭이다 — 상단·하단 메뉴에서는 「안전」이 켜진다.
+    const inMenu = Boolean(button.closest("#mainTabs, #mobileTabs"));
+    const active = button.dataset.view === (inMenu && view === "deliberation" ? "safety" : view);
     button.classList.toggle("active", active);
     button.setAttribute("aria-pressed", String(active));
   });
@@ -6173,6 +6416,7 @@ function switchView(view, updateUrl = true) {
     if (view === "report") { renderReportCandidates(); renderPubs(); }
     if (view === "ai") renderAi();
     if (view === "deliberation") renderDl();
+    if (view === "safety") renderSf();
   }
   if (updateUrl) syncUrl();
   scrollToPageTop();
@@ -6692,6 +6936,7 @@ function bind() {
   // 상세 페이지로 보낸다. 반면 '먼저 볼 3건'(#pickList)은 <button> 이라 위임이
   // 필요하다(펼침·전체 내용 보기·저장). 나머지는 다이얼로그를 여는 화면들이다.
   ["pickList", "aiTocList", "aiPendingList", "dlTocList", "dlPendingList", "dlStage",
+   "sfTocList", "sfPendingList",
    "archiveIssueList", "savedIssueList", "reportCandidateList", "issueDialog", "thisWeekBody",
    "weeklyReportBody", "insightList",
    "recentIssueList"].forEach(id => {
@@ -6953,6 +7198,56 @@ function bind() {
     state.archiveScope = "deliberation";
     renderTopicSelects();
     switchView("search");
+  });
+  // 산업·원자력안전 — 회차 이동·보기 범위·필터·「더 보기」.
+  document.getElementById("sfPrevDay").addEventListener("click", () => stepSfRound(1));
+  document.getElementById("sfNextDay").addEventListener("click", () => stepSfRound(-1));
+  document.getElementById("sfDateSel").addEventListener("change", event => {
+    state.sfDate = event.target.value;
+    state.sfSpan = "day";
+    renderSf();
+    syncUrl();
+  });
+  document.getElementById("sfSpan").addEventListener("click", event => {
+    const button = event.target.closest("[data-sf-span]");
+    if (!button || button.dataset.sfSpan === state.sfSpan) return;
+    state.sfSpan = button.dataset.sfSpan;
+    renderSf();
+    syncUrl();
+  });
+  document.getElementById("sfFilters").addEventListener("click", event => {
+    const button = event.target.closest("[data-sf-field], [data-sf-region]");
+    if (!button) return;
+    if (button.dataset.sfField) state.sfField = button.dataset.sfField;
+    else state.sfRegion = button.dataset.sfRegion;
+    renderSf();
+    syncUrl();
+  });
+  document.getElementById("sfFilters").addEventListener("change", event => {
+    if (event.target.id !== "sfType") return;
+    state.sfType = event.target.value;
+    renderSf();
+    document.getElementById("sfType").focus();
+    syncUrl();
+  });
+  ["sfTocList", "sfPendingList"].forEach(id => document.getElementById(id).addEventListener("click", event => {
+    const more = event.target.closest("[data-sf-more]");
+    if (!more) return;
+    state.sfOpen.add(more.dataset.sfMore);
+    renderSf();
+  }));
+  document.getElementById("sfToSearch").addEventListener("click", () => {
+    state.archiveScope = "safety";
+    state.archiveField = state.sfField;
+    renderTopicSelects();
+    switchView("search");
+  });
+  document.getElementById("archiveField").addEventListener("click", event => {
+    const button = event.target.closest("[data-sf-field]");
+    if (!button) return;
+    state.archiveField = button.dataset.sfField;
+    renderArchiveSearch(true);
+    syncUrl();
   });
   document.getElementById("nextDay").addEventListener("click", () => stepBriefing(-1));
 
@@ -7229,6 +7524,8 @@ function loadFullData() {
       loadJSON("ai_issues.json").catch(() => null),
       // 신규원전 공론화 탭도 부가 데이터 — 없으면 탭이 숨고 나머지는 산다.
       loadJSON("deliberation_issues.json").catch(() => null),
+      // 산업·원자력안전 탭도 부가 데이터 — 없으면 「안전」 메뉴가 공론화 탭으로 열린다.
+      loadJSON("safety_issues.json").catch(() => null),
     ]);
   }
   return fullDataRequest;
@@ -7236,7 +7533,7 @@ function loadFullData() {
 
 function applyFullData(rows) {
   [state.news, state.briefings, state.issues, state.trend, state.meta,
-   state.insights, state.pubs, state.audio, state.entities, state.threads, state.ai, state.dl] = rows;
+   state.insights, state.pubs, state.audio, state.entities, state.threads, state.ai, state.dl, state.sf] = rows;
   state.briefingDates = state.briefings.map(briefing => briefing.date);
   state.partial = false;
 }
@@ -7328,6 +7625,7 @@ function finishBoot(painted) {
   syncLongTermChrome();
   syncAiChrome();
   syncDlChrome();
+  syncSfChrome();
   renderLongTerm();
   renderSystemStatus();
   renderReturnNote();

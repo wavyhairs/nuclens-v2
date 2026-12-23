@@ -1086,6 +1086,54 @@ def collection_pipeline_signals(outcome: str | None, *,
     )]
 
 
+SAFETY_RUN_FRESH = timedelta(minutes=90)
+SAFETY_FEED_SILENT = timedelta(days=3)
+
+
+def safety_lane_signals(state: Mapping | None, *, now: datetime,
+                        observation_id: str = "") -> list[AlertSignal]:
+    """「안전 → 산업·원자력안전」 수집이 멈췄는지 본다. 크롤이 끝난 직후에만 부른다.
+
+    ① 방금 끝난 회차가 상태 파일에 없거나, 판정할 기사가 있었는데 하나도 판정하지 못했다 →
+       두 번 연속이면 즉시. 레인 예외는 크롤을 멈추지 않으므로 수집 신호로는 안 보인다.
+    ② 수집처 하나가 3일째 기사 0건 → 하루 요약. 다른 수집처가 돌고 있으면 화면은 멀쩡하다.
+    """
+    state = state if isinstance(state, Mapping) else {}
+    runs = [row for row in state.get("runs") or [] if isinstance(row, Mapping)]
+    last = runs[-1] if runs else {}
+    ran_at = _parse_time(last.get("at"))
+    signals: list[AlertSignal] = []
+    missing = ran_at is None or now - ran_at > SAFETY_RUN_FRESH
+    stuck = not missing and int(last.get("failed") or 0) > 0 and not int(last.get("judged") or 0)
+    if missing or stuck:
+        signals.append(AlertSignal(
+            key="safety:lane-stopped", scope="safety_lane", severity="critical", level=LEVEL_ACTION,
+            delivery=DELIVERY_IMMEDIATE,
+            title="안전 탭 수집이 두 번 연속 멈췄습니다",
+            detail=("새 기사를 모으지 못했습니다." if missing else "기사는 모았지만 분류하지 못했습니다."),
+            impact="안전 탭에 새 소식이 올라오지 않습니다. 다른 화면과 아침 브리핑은 그대로입니다.",
+            action="워크플로 로그의 [안전 레인] 줄을 확인해 주세요. 놓친 기사는 복구되면 자동으로 이어서 분류합니다.",
+            technical=f"safety_state.runs[-1].at={last.get('at')!r} judged={last.get('judged')} failed={last.get('failed')}",
+            observation_id=str(observation_id).strip(), min_occurrences=2,
+        ))
+    silent = sorted(name for name, at in (state.get("feeds_seen") or {}).items()
+                    if (seen := _parse_time(at)) is not None and now - seen >= SAFETY_FEED_SILENT)
+    if silent and not missing:
+        shown = ", ".join(silent[:4]) + (f" 외 {len(silent) - 4}곳" if len(silent) > 4 else "")
+        signals.append(AlertSignal(
+            key="safety:feeds-silent", scope="safety_lane", severity="warning", level=LEVEL_ATTENTION,
+            delivery=DELIVERY_DIGEST,
+            title=f"안전 탭 수집처 {len(silent)}곳에서 3일째 기사가 없습니다",
+            detail=f"{shown}.",
+            impact="그 수집처의 기사가 빠질 수 있습니다. 나머지 수집처는 돌고 있습니다.",
+            action="며칠 더 이어지면 개발자에게 알려 주세요. 주소가 바뀌었을 수 있습니다.",
+            technical="; ".join(f"{name}={state['feeds_seen'][name]}" for name in silent)[:600],
+            observation_id=str(observation_id).strip(), min_occurrences=1,
+            fingerprint="|".join(silent),
+        ))
+    return signals
+
+
 # 오디오 스텝이 워크플로 출력으로 넘기는 판정. `success` 도 `failure` 도 아닌
 # 세 번째 값이 있어야 하는 이유는 복구 방법이 정반대이기 때문이다 — 생성 실패는
 # 다시 만들어야 하고, 전달 실패는 **절대 다시 만들면 안 되고** 이미 만든 파일을

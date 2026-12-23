@@ -185,7 +185,7 @@ class WiringTests(unittest.TestCase):
 
     def test_ai_issue_urls_avoid_static_issue_route(self):
         app = (ROOT / "web" / "public" / "app.js").read_text(encoding="utf-8")
-        self.assertIn("!isAiIssueId(state.issueId)", app)
+        self.assertIn("!isLaneIssueId(state.issueId)", app)  # AI·공론화·안전 레인 모두
         self.assertIn('params.set("issue", state.issueId)', app)
 
 

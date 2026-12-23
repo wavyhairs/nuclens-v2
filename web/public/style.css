@@ -4400,6 +4400,36 @@ button.agenda-head[aria-expanded="true"]::after { content: "▾"; }
 }
 .dl-event-link:focus-visible { outline: none; box-shadow: var(--fo-ring); }
 
+/* ── 안전(산업·원자력안전) ─────────────────────────────────────────────────
+   분야는 글자로 적고 테두리 모양으로도 가른다 — 색만으로 구분하지 않는다. */
+.safety-tabs { width: max-content; max-width: 100%; margin: 0 0 var(--sp-4); }
+.safety-tabs button { min-height: 40px; padding: 0 var(--sp-4); }
+.sf-mark {
+  font-size: 12.5px; font-weight: 700; white-space: nowrap; padding: 0 7px;
+  border: var(--bd-1) solid currentColor; border-radius: var(--r-1); color: var(--c-text);
+}
+.sf-mark.sf-nuclear { border-radius: var(--r-4); color: var(--c-accent-text); }
+.sf-toll { font-size: 12.5px; font-weight: 700; color: var(--c-fam-safety-ink); }
+.sf-toc-row .toc-meta-line { flex-wrap: wrap; row-gap: 4px; }
+#archiveField { margin: 0 0 var(--sp-4); }
+.sf-toc-row .chip { background: var(--c-surface-sunken); border: 1px solid var(--c-border-strong); color: var(--c-text-secondary); }
+#sfType { font: inherit; font-size: 13px; min-height: 32px; padding: 0 var(--sp-2); border-radius: var(--r-1); background: var(--c-surface); color: var(--c-text); border: var(--bd-1) solid var(--c-border); }
+.sf-zone-head { margin-top: var(--sp-5); }
+.sf-zone-head h3 { margin: 0; font-size: 15px; font-weight: 700; color: var(--c-text); }
+.sf-more { margin: var(--sp-2) 0 var(--sp-3); color: var(--c-accent-text); }
+.sf-dialog-marks { display: flex; flex-wrap: wrap; gap: 6px; margin: var(--sp-2) 0; }
+.sf-facts { margin-top: var(--sp-4); }
+.sf-facts dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: var(--sp-2) var(--sp-4); margin: 0; }
+.sf-facts dl > div { border-top: 1px solid var(--c-border); padding-top: 6px; }
+.sf-facts dt { font-size: 12.5px; font-weight: 650; color: var(--c-text-muted); }
+.sf-facts dd { margin: 0; overflow-wrap: anywhere; }
+.sf-facts dd.is-unknown { color: var(--c-text-muted); }
+.sf-facts h3 { margin: var(--sp-4) 0 var(--sp-2); font-size: var(--t-caption); }
+.sf-steps { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+.sf-steps small, .sf-corrections small { color: var(--c-text-muted); }
+.sf-corrections { list-style: none; margin: var(--sp-3) 0 0; padding: 0; font-size: var(--t-caption); }
+.sf-check strong { display: block; }
+
 /* 흐름 탭 07 — 해외 원전 AI 한 달. 단일 계열 막대(한 색), 값은 글자색으로. */
 .trend-ai-body { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--sp-5); margin-top: var(--sp-3); }
 .trend-ai-block h3 { font-size: var(--t-caption); color: var(--c-text-secondary); margin: 0 0 var(--sp-2); font-weight: 700; }

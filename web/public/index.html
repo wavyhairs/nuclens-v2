@@ -58,8 +58,8 @@
     </a>
     <nav class="main-tabs" id="mainTabs" aria-label="주요 화면">
       <button class="main-tab active" data-view="news" aria-pressed="true">오늘</button>
-      <!-- 12차 전기본을 위한 신규원전 공론화. deliberation_issues.json 이 비면 syncDlChrome 이 숨긴 채로 둔다. -->
-      <button class="main-tab" data-view="deliberation" aria-pressed="false" hidden>신규원전 공론화</button>
+      <!-- 안전 — 안에 탭 둘(산업·원자력안전 / 신규원전 공론화). 둘 다 비면 syncSfChrome 이 숨긴 채로 둔다. -->
+      <button class="main-tab" data-view="safety" aria-pressed="false" hidden>안전</button>
       <!-- 해외 원전 AI 동향. ai_issues.json 이 없거나 비면 syncAiChrome 이 숨긴 채로 둔다. -->
       <button class="main-tab" data-view="ai" aria-pressed="false" hidden>해외 AI·DX</button>
       <button class="main-tab" data-view="trend" aria-pressed="false">흐름</button>
@@ -268,11 +268,51 @@
     <p class="notice">날짜·수치·기관명은 원문에서 확인하세요.</p>
   </section>
 
-  <!-- 신규원전 공론화 — 「해외 AI·DX」와 같은 골격(회차 이동·하루/7일·필터·목차 행·기존 상세).
+  <!-- 산업·원자력안전 — 「안전」 메뉴의 첫 탭. 구역 순서 고정, 분야·지역·사고 유형 필터.
+       데이터: safety_issues.json(safety_web.py). 상세는 아래 #issueDialog 를 같이 쓴다. -->
+  <section id="view-safety" hidden aria-labelledby="sfTitle">
+    <div class="safety-tabs segmented" role="group" aria-label="안전 안의 화면" hidden>
+      <button type="button" data-view="safety" aria-pressed="false">산업·원자력안전</button>
+      <button type="button" data-view="deliberation" aria-pressed="false">신규원전 공론화</button>
+    </div>
+    <header class="today-head">
+      <div class="today-head-row">
+        <h1 id="sfTitle">산업·원자력안전</h1>
+        <div class="date-nav" aria-label="안전 회차 선택">
+          <button id="sfPrevDay" type="button" aria-label="이전 회차">←</button>
+          <select id="sfDateSel" aria-label="안전 회차"></select>
+          <button id="sfNextDay" type="button" aria-label="다음 회차">→</button>
+        </div>
+      </div>
+      <p class="today-lede" id="sfLede"></p>
+    </header>
+    <div class="ai-span segmented" id="sfSpan" role="group" aria-label="보기 범위">
+      <button type="button" data-sf-span="day" aria-pressed="false">하루</button>
+      <button type="button" data-sf-span="week" aria-pressed="false">최근 7일</button>
+    </div>
+    <div class="ai-filters" id="sfFilters"></div>
+    <p class="ai-stale" id="sfStale" aria-live="polite" hidden></p>
+    <section class="brief-panel ai-panel dl-live" id="sfPending" aria-labelledby="sfPendingTitle" hidden>
+      <h2 class="brief-panel-title" id="sfPendingTitle">오늘 들어온 기사</h2>
+      <p class="dl-live-note" id="sfPendingNote"></p>
+      <nav id="sfPendingList" class="toc" aria-label="오늘 들어온 안전 기사"></nav>
+    </section>
+    <section class="brief-panel ai-panel" aria-label="안전 소식">
+      <h2 class="brief-panel-title" id="sfPanelTitle">이 회차의 안전 소식</h2>
+      <nav id="sfTocList" class="toc" aria-label="안전 소식"></nav>
+      <div class="brief-foot"><span id="sfPanelFoot"></span><span class="brief-foot-actions"><button type="button" id="sfToSearch" class="brief-more">지난 소식 전체 검색 →</button></span></div>
+    </section>
+  </section>
+
+  <!-- 신규원전 공론화 — 「안전」 메뉴의 둘째 탭. 「해외 AI·DX」와 같은 골격(회차 이동·하루/7일·필터·목차 행·기존 상세).
        다른 점: ① 마지막 아침 브리핑 뒤 들어온 기사를 목록 **위**에 둔다(3시간마다 갱신),
        ② 「사건 / 기사 전체」 보기, ③ 국면·주체·입장 필터. 데이터: deliberation_issues.json
        (deliberation_web.py). 상세는 아래 #issueDialog 를 같이 쓴다. -->
   <section id="view-deliberation" hidden aria-labelledby="dlTitle">
+    <div class="safety-tabs segmented" role="group" aria-label="안전 안의 화면" hidden>
+      <button type="button" data-view="safety" aria-pressed="false">산업·원자력안전</button>
+      <button type="button" data-view="deliberation" aria-pressed="false">신규원전 공론화</button>
+    </div>
     <header class="today-head">
       <div class="today-head-row">
         <h1 id="dlTitle">신규원전 공론화</h1>
@@ -401,7 +441,9 @@
           <button type="button" data-scope="all" aria-pressed="false">모든 이슈</button>
           <button type="button" data-scope="ai" aria-pressed="false">해외 AI·DX</button>
           <button type="button" data-scope="deliberation" aria-pressed="false">신규원전 공론화</button>
+          <button type="button" data-scope="safety" aria-pressed="false">산업·원자력안전</button>
         </div>
+        <div class="ai-filters" id="archiveField" hidden></div>
         <div class="archive-result-head">
           <div><h2>검색 결과</h2><p id="archiveSummary" aria-live="polite"></p></div>
           <label class="compact-select">정렬
@@ -740,7 +782,7 @@
 
 <nav id="mobileTabs" class="mobile-tabs" aria-label="모바일 주요 화면">
   <button class="active" type="button" data-view="news" aria-pressed="true"><span>오늘</span></button>
-  <button type="button" data-view="deliberation" aria-pressed="false" hidden><span>공론화</span></button>
+  <button type="button" data-view="safety" aria-pressed="false" hidden><span>안전</span></button>
   <button type="button" data-view="ai" aria-pressed="false" hidden><span>AI·DX</span></button>
   <button type="button" data-view="trend" aria-pressed="false"><span>흐름</span></button>
   <button type="button" data-view="search" aria-pressed="false"><span>탐색</span></button>

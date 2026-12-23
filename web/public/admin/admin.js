@@ -100,6 +100,8 @@ const KIND_LABEL = {
   tier_upsert: "출처 등급 수정", tier_remove: "출처 등급 삭제",
   learned_term_add: "학습 검색어 추가", learned_term_remove: "학습 검색어 삭제",
   learned_term_keep: "학습 검색어 유지",
+  safety_exclude: "안전 · 빼기", safety_edit: "안전 · 분야/구역", safety_join: "안전 · 합치기",
+  safety_split: "안전 · 나누기", safety_add: "안전 · 기사 추가",
 };
 
 // 신규 이슈 탐색이 붙이는 유형. 화면에서 'plant' 를 그대로 보이면 관리자는
@@ -186,6 +188,7 @@ function liveEntryIds() {
   const ids = new Set();
   for (const entry of (state.merges?.judgments?.entries || [])) ids.add(entry.id);
   for (const entry of (state.config?.overrides?.entries || [])) ids.add(entry.id);
+  for (const entry of (state.safety?.entries || [])) ids.add(entry.id);
   return ids;
 }
 
@@ -1910,6 +1913,10 @@ function entrySubject(entry) {
     return `${side(entry.left_titles, entry.left_hashes)} ↔ ${
       side(entry.right_titles, entry.right_hashes)}`;
   }
+  if (entry.hashes) {
+    const changed = [entry.field && safetyLabel(`field_${entry.field}`), entry.zone && safetyLabel(entry.zone)].filter(Boolean).join(" · ");
+    return `${entry.title || entry.hashes[0]}${changed ? ` → ${changed}` : ""}`;
+  }
   if (entry.left_title || entry.right_title) {
     return `${entry.left_title || entry.left_hash} ↔ ${entry.right_title || entry.right_hash}`;
   }
@@ -1919,6 +1926,72 @@ function entrySubject(entry) {
   if (entry.url) return entry.name ? `${entry.name} (${entry.url})` : entry.url;
   if (entry.target) return entry.label || entry.target;
   return entry.value || "—";
+}
+
+// ── 안전 탭 ────────────────────────────────────────────────────────────────
+//
+// 서비스 화면 「안전 → 산업·원자력안전」의 사건을 고친다. 저장 단위는 사건의 기사 해시이고,
+// 빌드(safety_web.apply_edits)가 그 해시가 든 사건 전체에 건다.
+const SAFETY_ZONES = ["nuclear", "power", "industry", "policy"];
+const SAFETY_FIELDS = ["industrial", "nuclear", "both"];
+const SAFETY_SHOWN = 60;
+
+function safetyIssue(issueId) {
+  return (state.safety?.issues || []).find(issue => issue.issue_id === issueId) || null;
+}
+
+function safetyHashes(issue) { return issue.articles.map(article => article.hash); }
+
+function safetyLabel(key) { return state.safety?.labels?.[key] || key; }
+
+function safetyOptions(values, selected, prefix) {
+  return values.map(value =>
+    `<option value="${esc(value)}"${value === selected ? " selected" : ""}>${esc(safetyLabel(prefix + value))}</option>`).join("");
+}
+
+function safetyCard(issue) {
+  const id = esc(issue.issue_id);
+  const hashes = safetyHashes(issue);
+  const mine = (state.overrides.entries || []).filter(entry => String(entry.kind).startsWith("safety_")
+    && [...(entry.hashes || []), entry.left_hash, entry.right_hash].some(hash => hashes.includes(hash)));
+  const badges = mine.map(entry => `<span class="admin-badge warn">${esc(KIND_LABEL[entry.kind])}</span>`).join(" ");
+  const joining = state.safetyJoin && state.safetyJoin !== issue.issue_id;
+  const articles = issue.articles.map(article => `<li><label class="admin-check">
+      <input type="checkbox" name="hash" value="${esc(article.hash)}"> ${esc(article.title)}
+      <small>${esc(article.publisher)} · ${esc(article.date)}</small></label></li>`).join("");
+  return `<article class="admin-card">
+    <h3>${esc(issue.title)}</h3>
+    <p class="admin-hint">${esc(dateLabel(issue.last_seen))} · 기사 ${esc(issue.article_count)}건 ${badges}</p>
+    <form class="admin-field-row" data-act="safety-edit" data-issue="${id}">
+      <label class="admin-field"><span>분야</span><select name="field">${safetyOptions(SAFETY_FIELDS, issue.field, "field_")}</select></label>
+      <label class="admin-field"><span>구역</span><select name="zone">${safetyOptions(SAFETY_ZONES, issue.zone, "")}</select></label>
+      <button type="submit" class="admin-mini">바꾸기</button>
+    </form>
+    <div class="admin-form-buttons">
+      <button type="button" class="admin-mini danger" data-act="safety-exclude" data-issue="${id}">빼기</button>
+      ${joining ? `<button type="button" class="admin-mini primary" data-act="safety-join" data-issue="${id}">여기에 합치기</button>`
+        : `<button type="button" class="admin-mini" data-act="safety-join-pick" data-issue="${id}">${state.safetyJoin ? "고르기 취소" : "합칠 사건으로 고르기"}</button>`}
+    </div>
+    ${issue.articles.length > 1 ? `<details><summary>기사 보기</summary>
+      <form data-act="safety-split" data-issue="${id}"><ul class="admin-titles">${articles}</ul>
+        <button type="submit" class="admin-mini">고른 기사 떼어 내기</button></form></details>` : ""}
+  </article>`;
+}
+
+function renderSafety() {
+  const list = document.getElementById("safetyList");
+  const all = state.safety?.issues || [];
+  const query = String(state.safetyQuery || "").toLowerCase();
+  const found = all.filter(issue => !query || String(issue.title).toLowerCase().includes(query));
+  const picked = safetyIssue(state.safetyJoin);
+  const join = document.getElementById("safetyJoin");
+  join.hidden = !picked;
+  join.textContent = picked ? `합칠 사건: ${picked.title}. 같은 사건에서 「여기에 합치기」를 누르세요.` : "";
+  const rest = found.length - SAFETY_SHOWN;
+  list.innerHTML = found.length
+    ? found.slice(0, SAFETY_SHOWN).map(safetyCard).join("")
+      + (rest > 0 ? `<p class="admin-hint">${rest}건이 더 있습니다. 제목으로 찾으세요.</p>` : "")
+    : '<div class="empty-state"><strong>사건이 없습니다</strong></div>';
 }
 
 // ── 동작 ───────────────────────────────────────────────────────────────────
@@ -2103,6 +2176,32 @@ async function onClick(event) {
     return;
   }
 
+  if (act === "safety-exclude") {
+    const issue = safetyIssue(data.issue);
+    if (!issue || !confirm(`'${issue.title}' 사건을 안전 탭에서 뺍니다. 내 판정에서 되돌릴 수 있습니다.`)) return;
+    await submit({ op: "add", entry: { kind: "safety_exclude", hashes: safetyHashes(issue), title: issue.title } },
+      "사건을 뺐습니다 — 다음 수집부터 적용됩니다.");
+    return;
+  }
+
+  if (act === "safety-join-pick") {
+    state.safetyJoin = state.safetyJoin === data.issue ? "" : data.issue;
+    renderSafety();
+    return;
+  }
+
+  if (act === "safety-join") {
+    const left = safetyIssue(data.issue);
+    const right = safetyIssue(state.safetyJoin);
+    if (!left || !right) return;
+    const ok = await submit({ op: "add", entry: {
+      kind: "safety_join", left_hash: left.articles[0].hash, right_hash: right.articles[0].hash,
+      left_title: left.title, right_title: right.title,
+    } }, "두 사건을 합쳤습니다 — 다음 수집부터 적용됩니다.");
+    if (ok) { state.safetyJoin = ""; renderSafety(); }
+    return;
+  }
+
   if (act === "entry-delete") {
     if (!confirm(`'${data.label}' 판정을 지웁니다. 이 판단만 사라지고 기본 동작으로 돌아갑니다.`)) return;
     await submit({ op: "delete", id: data.id }, "판정을 지웠습니다.");
@@ -2190,6 +2289,43 @@ async function onSubmit(event) {
       }, "판별축을 학습했습니다 — 새 기사에도 적용됩니다.");
     }
     closeForms();
+    return;
+  }
+
+  if (act === "safety-add") {
+    const ok = await submit({ op: "add", entry: {
+      kind: "safety_add", url: String(data.get("url") || "").trim(), title: String(data.get("title") || "").trim(),
+    } }, "기사를 넣었습니다 — 다음 수집에서 읽어 분류합니다.");
+    if (ok) form.reset();
+    return;
+  }
+
+  if (act === "safety-edit") {
+    const issue = safetyIssue(form.dataset.issue);
+    const field = String(data.get("field") || "");
+    const zone = String(data.get("zone") || "");
+    if (!issue) return;
+    if (field === issue.field && zone === issue.zone) { toast("바뀐 값이 없습니다.", "error"); return; }
+    // 같은 사건의 앞선 교정을 먼저 지운다 — 쓰기 창구는 같은 대상의 판정을 겹쳐 받지 않는다.
+    const hashes = safetyHashes(issue);
+    try {
+      for (const old of entriesOf("safety_edit").filter(entry => entry.hashes.some(hash => hashes.includes(hash)))) {
+        await api({ op: "delete", id: old.id });
+      }
+    } catch (error) { toast(String(error.message || error), "error"); return; }
+    await submit({ op: "add", entry: { kind: "safety_edit", hashes, title: issue.title, field, zone } },
+      "분야와 구역을 바꿨습니다 — 다음 수집부터 적용됩니다.");
+    return;
+  }
+
+  if (act === "safety-split") {
+    const issue = safetyIssue(form.dataset.issue);
+    const picked = data.getAll("hash").map(String);
+    if (!issue || !picked.length) { toast("떼어 낼 기사를 고르세요.", "error"); return; }
+    if (picked.length === issue.articles.length) { toast("기사를 한 건 이상 남겨야 나눌 수 있습니다.", "error"); return; }
+    const first = issue.articles.find(article => article.hash === picked[0]);
+    await submit({ op: "add", entry: { kind: "safety_split", hashes: picked, title: first.title } },
+      `${picked.length}건을 다른 사건으로 떼어 냈습니다 — 다음 수집부터 적용됩니다.`);
     return;
   }
 
@@ -2312,7 +2448,7 @@ async function onSubmit(event) {
 // 도움말도 하나의 화면이다. 별도 페이지로 빼지 않는 이유: 링크로 나가면 보던
 // 목록을 잃고 돌아올 때 처음부터 다시 훑게 된다. 탭이면 눌렀다 돌아와도 같은 자리다.
 // 내용은 index.html 에 정적으로 있다 — 데이터를 못 읽은 날에도 읽혀야 하므로.
-const PANELS = ["merges", "config", "judgments", "help"];
+const PANELS = ["merges", "config", "safety", "judgments", "help"];
 
 function showPanel(panel) {
   state.panel = PANELS.includes(panel) ? panel : "merges";
@@ -2335,6 +2471,7 @@ function renderAll() {
   renderKeywords();
   renderFeeds();
   renderTiers();
+  renderSafety();
   renderJudgments();
   renderPendingBanner();
 }
@@ -2389,9 +2526,11 @@ async function paintPushSubscribers() {
 async function start() {
   const status = document.getElementById("adminStatus");
   try {
-    [state.merges, state.config] = await Promise.all([
+    [state.merges, state.config, state.safety] = await Promise.all([
       loadJSON("merges.json"),
       loadJSON("config.json"),
+      // 안전 탭 자료가 없어도 나머지 콘솔은 열린다.
+      loadJSON("safety.json").catch(() => null),
     ]);
   } catch (error) {
     // 콘솔이 조용히 비면 '병합이 하나도 없다'로 읽힌다 — 원인을 그대로 적는다.
@@ -2442,6 +2581,10 @@ async function start() {
   document.getElementById("adminTabs").addEventListener("click", event => {
     const button = event.target.closest("[data-panel]");
     if (button) showPanel(button.dataset.panel);
+  });
+  document.getElementById("safetySearch").addEventListener("input", event => {
+    state.safetyQuery = event.target.value.trim();
+    renderSafety();
   });
   document.addEventListener("click", onClick);
   document.addEventListener("submit", onSubmit);
