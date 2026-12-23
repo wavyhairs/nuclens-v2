@@ -4537,6 +4537,27 @@ def main() -> None:
     except Exception as e:  # noqa: BLE001
         print(f"[공론화 레인] 실패 (크롤은 계속): {type(e).__name__}: {e}")
 
+    # ---- 산업·원자력안전 레인 (별도 기준·별도 DB — 실패해도 크롤은 계속) ---------
+    # 설계: docs/2026-12-23-safety-tab-plan.md. 끄는 법: repo variable SAFETY_LANE=off.
+    # 브리핑 직전 수집(daily-brief.yml)에서는 항상 끈다 — 브리핑 시각과 Gemini 무료 한도가 먼저다.
+    try:
+        import admin_overrides  # noqa: PLC0415
+        import ai_lane_pipeline  # noqa: PLC0415
+        import safety_pipeline  # noqa: PLC0415
+        if (os.environ.get("SAFETY_LANE") or "on").strip().lower() == "off":
+            print("[안전 레인] 꺼짐(SAFETY_LANE=off)")
+        elif QUOTA_EXHAUSTED or CONFIG_ERROR or not gemini_client.is_available():
+            print("[안전 레인] Gemini 사용 불가 — 이번 회차 건너뜀(다음 회차가 2일 창으로 이어서 받는다)")
+        else:
+            safety_stats = safety_pipeline.run(
+                ai_lane_pipeline.recent_main_records(), collected=semantically_unique,
+                naver=search_naver_page, fetch=fetch_rss, hasher=url_hash, body_fetcher=article_body.fetch_bodies,
+                requested=admin_overrides.safety_adds(), page_reader=safety_pipeline.read_page,
+                model=llm_policy.profile("safety_judge").model())
+            print(safety_pipeline.format_stats(safety_stats))
+    except Exception as e:  # noqa: BLE001
+        print(f"[안전 레인] 실패 (크롤은 계속): {type(e).__name__}: {e}")
+
     save_state(state)
     save_curated(curated)
     save_queue(queue)

@@ -191,6 +191,8 @@ _PROFILES: dict[str, TaskProfile] = {
     # 신규원전 공론화 레인 판정(deliberation_lane). 질문이 다르고(이 공론화 기사인가, 재현율 우선)
     # 프롬프트·상태가 따로지만, 짧은 분류라 같은 기본 버킷을 쓴다.
     "deliberation_judge": _entry(BULK_CURATION, _main_model),
+    # 산업·원자력안전 레인 판정(safety_lane). 하루 요청 상한은 safety_pipeline.DAILY_REQUESTS 가 건다.
+    "safety_judge": _entry(BULK_CURATION, _main_model),
 }
 
 

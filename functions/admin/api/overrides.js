@@ -27,7 +27,12 @@ const KINDS = new Set([
   "feed_add", "feed_disable", "official_disable",
   "tier_upsert", "tier_remove",
   "learned_term_add", "learned_term_remove", "learned_term_keep",
+  "safety_exclude", "safety_edit", "safety_join", "safety_split", "safety_add",
 ]);
+
+// safety_lane.py 의 ZONES·FIELDS 와 같은 값.
+const SAFETY_ZONES = new Set(["nuclear", "power", "industry", "policy"]);
+const SAFETY_FIELDS = new Set(["industrial", "nuclear", "both"]);
 
 const TIERS = new Set([1, 2, 3]);
 const SOURCE_TYPES = new Set([
@@ -238,6 +243,43 @@ export function normalizeEntry(input) {
     return { entry };
   }
 
+  // ── 산업·원자력안전 탭 ──
+  if (kind === "safety_add") {
+    entry.url = text(input?.url, 600);
+    entry.title = text(input?.title, 200);
+    let parsed;
+    try {
+      parsed = new URL(entry.url);
+    } catch {
+      return { error: "기사 주소가 올바르지 않습니다." };
+    }
+    if (!["http:", "https:"].includes(parsed.protocol)) return { error: "기사 주소는 http/https 만 됩니다." };
+    return { entry };
+  }
+  if (kind === "safety_join") {
+    entry.left_hash = text(input?.left_hash, 64);
+    entry.right_hash = text(input?.right_hash, 64);
+    if (!entry.left_hash || !entry.right_hash || entry.left_hash === entry.right_hash) {
+      return { error: "서로 다른 사건 두 개를 고르세요." };
+    }
+    entry.left_title = text(input?.left_title, 180);
+    entry.right_title = text(input?.right_title, 180);
+    return { entry };
+  }
+  if (kind === "safety_exclude" || kind === "safety_edit" || kind === "safety_split") {
+    entry.hashes = textList(input?.hashes, 200, 64);
+    if (!entry.hashes.length) return { error: "기사를 한 건 이상 고르세요." };
+    entry.title = text(input?.title, 180);
+    if (kind === "safety_edit") {
+      entry.zone = text(input?.zone, 20);
+      entry.field = text(input?.field, 20);
+      if (!entry.zone && !entry.field) return { error: "바꿀 분야나 구역을 고르세요." };
+      if (entry.zone && !SAFETY_ZONES.has(entry.zone)) return { error: `구역 값이 올바르지 않습니다: ${entry.zone}` };
+      if (entry.field && !SAFETY_FIELDS.has(entry.field)) return { error: `분야 값이 올바르지 않습니다: ${entry.field}` };
+    }
+    return { entry };
+  }
+
   return { error: `처리할 수 없는 판정입니다: ${kind}` };
 }
 
@@ -334,7 +376,12 @@ export function sameJudgment(left, right) {
       || (side(left, "left_hashes") === side(right, "right_hashes")
         && side(left, "right_hashes") === side(right, "left_hashes"));
   }
+  if (["safety_exclude", "safety_edit", "safety_split"].includes(left.kind)) {
+    const side = row => [...(row.hashes || [])].map(String).sort().join("|");
+    return side(left) === side(right) && (left.zone || "") === (right.zone || "") && (left.field || "") === (right.field || "");
+  }
   const fields = {
+    safety_add: ["url"], safety_join: ["left_hash", "right_hash"],
     story_split: ["left_hash", "right_hash"],
     issue_split: ["left_hash", "right_hash"],
     issue_join: ["left_hash", "right_hash"],

@@ -1,0 +1,71 @@
+name: Safety lane eval (안전 탭 판정 정확도 시험)
+
+# 정답표(eval_artifacts/safety/gold.jsonl)로 산업·원자력안전 판정을 채점한다. 아무것도 커밋하지 않는다.
+#
+# Gemini 무료 한도(모델별 하루 500회)를 운영과 나눠 쓴다. 요청 수를 입력으로 막고, 크롤·브리핑이 돌지 않는
+# 시각에 손으로 부른다. 락(nuclens-state)은 일부러 안 잡는다 — 대기 중인 크롤을 밀어내 취소시킬 수 있다.
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_requests:
+        description: "Gemini 요청 상한(요청 1회 = 기사 10건)"
+        type: string
+        default: "20"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: safety-eval
+  cancel-in-progress: false
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Verify Gemini key selection
+        env:
+          PAID_MODE: ${{ vars.GEMINI_PAID_MODE }}
+          SELECTED: ${{ vars.GEMINI_PAID_MODE == 'ON' && secrets.GEMINI_API_KEY || secrets.GEMINI_FREE_API_KEY }}
+          PAID_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FREE_KEY: ${{ secrets.GEMINI_FREE_API_KEY }}
+        run: |
+          if [ "$PAID_MODE" = "ON" ]; then
+            mode=paid; want="$PAID_KEY"; name=secrets.GEMINI_API_KEY
+          else
+            mode=free; want="$FREE_KEY"; name=secrets.GEMINI_FREE_API_KEY
+          fi
+          echo "Gemini key mode: $mode"
+          if [ -z "$want" ]; then
+            echo "::error::Gemini key mode: $mode 인데 $name 가 비어 있다 — 반대쪽 키로 넘어가지 않고 여기서 멈춘다"
+            exit 1
+          fi
+          if [ "$SELECTED" != "$want" ]; then
+            echo "::error::Gemini key mode: $mode 인데 선택 식이 다른 키를 골랐다 — 빈 시크릿으로 인한 폴백을 의심할 것"
+            exit 1
+          fi
+
+      - name: Judge and score
+        env:
+          GEMINI_API_KEY: ${{ vars.GEMINI_PAID_MODE == 'ON' && secrets.GEMINI_API_KEY || secrets.GEMINI_FREE_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.1-flash-lite' }}
+          MAX_REQUESTS: ${{ inputs.max_requests }}
+        run: python tools/safety_eval.py --max-requests "$MAX_REQUESTS" --out safety_eval.json
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: safety-eval-${{ github.run_id }}
+          path: safety_eval.json
+          retention-days: 30

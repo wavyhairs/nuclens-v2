@@ -241,6 +241,8 @@ jobs:
           # 경로는 .gitignore 대상이고, 이 워크플로의 git add 는 파일을 명시하므로
           # 봇 상태 커밋에 딸려 들어가지 않는다.
           NUCLENS_LLM_CAPTURE_DIR: ${{ vars.NUCLENS_LLM_CAPTURE == 'on' && '.eval/capture' || '' }}
+          # 산업·원자력안전 레인은 브리핑 직전에 돌리지 않는다 — 3시간마다 도는 crawl 이 맡는다.
+          SAFETY_LANE: 'off'
         run: python news_bot.py
 
       # 공개 뉴스 채널과 운영 경고 채널을 분리한다. 관리자 채팅 ID가 없거나
