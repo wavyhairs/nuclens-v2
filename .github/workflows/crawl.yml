@@ -245,6 +245,7 @@ jobs:
           CRAWL_LOOKBACK_HOURS: ${{ inputs.recovery_lookback_hours || '6' }}
           # 산업·원자력안전 레인. 끄려면 repo variable SAFETY_LANE=off.
           SAFETY_LANE: ${{ vars.SAFETY_LANE }}
+          SAFETY_JUDGE_HOLD: ${{ vars.SAFETY_JUDGE_HOLD }}
           # reasoning 검증용 passive capture. repo variable 이 'on' 일 때만 켜지고,
           # 빈 값이면 gemini_client 가 capture 를 아예 하지 않는다(기본 꺼짐).
           # 경로는 .gitignore 대상이고, 이 워크플로의 git add 는 파일을 명시하므로

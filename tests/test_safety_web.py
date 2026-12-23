@@ -7,6 +7,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import operational_monitoring as monitor
+import safety_pipeline as pipeline
 import safety_web as web
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -127,6 +128,17 @@ class LaneSignalTests(unittest.TestCase):
         signal, = self.signals(state)
         self.assertEqual(("safety:feeds-silent", monitor.DELIVERY_DIGEST), (signal.key, signal.normalized().delivery))
         self.assertIn("ONR", signal.detail)
+
+
+class HoldTests(unittest.TestCase):
+    def test_judging_waits_only_inside_the_window(self):
+        window = "2026-12-24T03:30+09:00/2026-12-24T07:30+09:00"
+        at = lambda text: datetime.fromisoformat(text)  # noqa: E731
+        self.assertTrue(pipeline.held(at("2026-12-24T06:37:00+09:00"), window))
+        self.assertFalse(pipeline.held(at("2026-12-24T00:37:00+09:00"), window))
+        self.assertFalse(pipeline.held(at("2026-12-24T07:30:00+09:00"), window))
+        for empty in ("", "on", "2026-12-24"):
+            self.assertFalse(pipeline.held(at("2026-12-24T06:37:00+09:00"), empty))
 
 
 class WiringTests(unittest.TestCase):
