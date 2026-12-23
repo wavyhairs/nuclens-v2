@@ -2278,16 +2278,15 @@
     },
     "2026-12-23T15:00:00Z": {
       "slot": "2026-12-23T15:00:00Z",
-      "attempt_id": "51371010687",
-      "attempts": 1,
-      "claimed_at": "2026-12-23T15:38:29.883323Z",
-      "finished_at": "2026-12-23T15:39:21.467842Z",
+      "attempt_id": "51380673303",
+      "attempts": 2,
+      "claimed_at": "2026-12-23T16:23:13.411255Z",
+      "finished_at": null,
       "event_name": "workflow_dispatch",
       "trigger_source": "backup_watchdog",
-      "trigger_state": "schedule_missing_recovery",
-      "status": "failed",
-      "new_article_count": 0,
-      "collect_outcome": "failure"
+      "trigger_state": "workflow_failed_recovery",
+      "status": "running",
+      "new_article_count": null
     },
     "manual:51373889330": {
       "slot": "manual:51373889330",
