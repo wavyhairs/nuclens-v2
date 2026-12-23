@@ -30,8 +30,9 @@ import safety_lane as lane
 BASE = Path(__file__).parent
 DIGEST_DIR = Path(os.environ.get("SAFETY_DIGEST_DIR") or (BASE / "safety_digests"))
 KST = timezone(timedelta(hours=9))
-VERSION = 1
-EVENTS_PER_CALL = 3
+VERSION = 2          # 올리면 옛 판으로 쓴 설명을 다시 쓴다
+EVENTS_PER_CALL = 5
+ARTICLES_PER_CALL = 18  # 큰 사건은 두세 건, 기사 한두 건짜리는 다섯 건까지 한 번에 묻는다
 TITLES_PER_CALL = 40
 READ_LIMIT = 8       # 사건 하나에 읽는 기사 수
 BODY_CHARS = 1800
@@ -45,7 +46,7 @@ DIGEST_PROMPT = """너는 산업안전·원자력안전 담당자에게 사건�
 
 [규칙]
 - 주어진 본문에 있는 내용만 쓴다. 추측·일반 상식·교훈·평가를 더하지 않는다.
-- 문장을 베끼지 말고 새로 쓴다. 쉬운 말로, 「~했다」체로 쓴다. 한 문장에 한 가지 내용.
+- 문장을 베끼지 말고 새로 쓴다. 쉬운 말로 쓴다. 모든 문장을 「~했다」「~이다」로 끝내고 「~습니다」를 쓰지 않는다. 한 문장에 한 가지 내용.
 - 숫자·날짜·회사 이름은 본문 그대로. 사망자 수처럼 늘어난 값은 가장 늦은 보도를 쓴다.
 - 본문이 「추정된다」「보고 있다」「가능성」이라고 한 것은 그 말을 살려 쓴다. 확정된 일처럼 쓰지 않는다.
 - 「이틀 전」「사흘 뒤」 같은 상대 날짜 대신 날짜를 쓴다. 무엇이 먼저이고 나중인지 본문에서 다시 확인한다.
@@ -58,7 +59,7 @@ lede: 목록 제목 아래에 붙일 설명 1~2문장(120자 이내). 제목을 
 story: 무슨 일이 있었나. 문장 배열 3~5개. 언제·어디서·무슨 작업 중에·어떻게 났고, 피해와 그 뒤의 조치까지.
   제도·감독·판결 사건이면 무엇이 어떻게 바뀌었거나 결정됐고 누구에게 적용되는지. 원전 정지면 무엇이 멈췄고 지금 상태는 어떤지.
 extra: story 에 없는 중요한 내용. [{"text":"","src":[기사 번호]}] 최대 5개. 원인 조사 상황, 작업 방식, 안전조치 여부, 비슷한 사고 이력, 처분이 먼저다. story 와 같은 말이면 쓰지 않는다. 기사가 1건이면 빈 배열.
-differs: 같은 항목을 기사끼리 다르게 적은 것. [{"what":"추락 높이","values":[{"text":"5m","src":[1]},{"text":"4.7m","src":[2]}]}] 값이 실제로 다를 때만. 대부분은 빈 배열이다.
+differs: 같은 항목을 기사끼리 다르게 적은 것. [{"what":"추락 높이","values":[{"text":"5m","src":[1]},{"text":"4.7m","src":[2]}]}] 같은 것을 잰 값이 어긋날 때만. 「19장」과 「1장당 70kg」처럼 다른 것을 말한 값은 넣지 않는다. 대부분은 빈 배열이다.
 progress: 새로 일어난 일. [{"date":"YYYY-MM-DD","text":"","src":[번호]}] 오래된 것부터 최대 6개. 보도일이 아니라 그 일이 일어난 날. 날을 모르면 "YYYY-MM".
 unknown: 기사들이 아직 확인되지 않았다고 밝힌 것. 짧은 명사구 최대 3개. 없으면 빈 배열.
 articles: 외국어 기사만. [{"n":기사 번호,"title_kr":"한국어 제목 25~60자","line":"그 기사가 전한 내용 한 문장(90자 이내)"}]
@@ -172,6 +173,10 @@ def number_set(text: object, dates: Iterable[str] = ()) -> set[str]:
     found |= {str(_EN[w.lower()]) for w in _EN_COUNT.findall(plain)}
     found |= {str(_MONTHS[(a or b).lower()]) for a, b in _EN_MONTH.findall(plain)}
     found |= {str(value) for char, value in _KANJI.items() if char in plain}
+    if re.search(r"\d\s*(?:時|시\s?)半|\d\s*시\s?반|half past", plain):
+        found.add("30")
+    for value, unit in re.findall(r"(\d+(?:\.\d+)?)[\s-]*(thousand|million|billion)", plain, re.I):
+        found.add(_trim(str(round(float(value) * {"thousand": 10**3, "million": 10**6, "billion": 10**9}[unit.lower()], 4))))
     for hour in re.findall(r"\b(\d{1,2}):\d{2}", plain):
         found.add(str(int(hour) % 12 or 12))
     for day in dates:  # 보도일 — 「22일」만 적힌 기사에서 달을 알 수 있는 근거다
@@ -212,6 +217,12 @@ def clean(text: object, limit: int = 240) -> str:
     return out if len(out) <= limit else ""  # 잘린 문장을 싣느니 뺀다
 
 
+def plain_style(text: str) -> str:
+    """「했습니다」 → 「했다」. ㅆ 받침 뒤만 바꾼다 — 「받습니다」는 「받다」가 아니라 「받는다」라 건드리지 않는다."""
+    out = re.sub(r"([가-힣])습니다", lambda m: m[1] + "다" if (ord(m[1]) - 0xAC00) % 28 == 20 or m[1] == "없" else m[0], text)
+    return out.replace("입니다", "이다").replace("합니다", "한다").replace("됩니다", "된다")
+
+
 def korean(text: object) -> bool:
     return bool(re.search(r"[가-힣]", str(text or "")))
 
@@ -231,6 +242,13 @@ def _sentences(value: object) -> list[str]:
     return [s for part in parts for s in re.split(r"(?<=[가-힣][.!?])\s+", str(part or "").strip()) if s]
 
 
+def _shape(value: str) -> str:
+    """수를 뺀 뼈대 — 「5m」와 「4.7m」는 같고 「19장」과 「70kg」는 다르다. 수가 없는 값끼리는 모두 같다고 본다."""
+    if not re.search(r"\d", value):
+        return ""
+    return re.sub(r"[\d.,:\s~]|약|여|이상|가량|정도|쯤|께|경", "", _plain(value))
+
+
 _COUNTED = re.compile(r"사망|부상|사상|희생|실종|인명")
 
 
@@ -244,7 +262,7 @@ def normalize(item: dict, read: list[dict], *, today: str) -> dict | None:
     every, whole, dropped = set().union(*numbers), " ".join(texts), []
 
     def keep(text: object, src: list[int] | None = None, limit: int = 240) -> str:
-        out = clean(text, limit)
+        out = plain_style(clean(text, limit))
         if not out or not korean(out):
             return ""
         known = set().union(*(numbers[n - 1] for n in src)) if src else every
@@ -277,6 +295,8 @@ def normalize(item: dict, read: list[dict], *, today: str) -> dict | None:
                 used.update(src)
         if not what or len({re.sub(r"\s", "", v["text"]) for v in values}) < 2:
             continue
+        if len({_shape(v["text"]) for v in values}) > 1:
+            continue  # 단위가 다르면 같은 것을 잰 값이 아니다
         days = [{read[n - 1]["date"] for n in v["src"]} for v in values]
         if _COUNTED.search(what) and not any(a & b for i, a in enumerate(days) for b in days[i + 1:]):
             continue  # 날짜가 다르면 늘어난 수이지 서로 다른 보도가 아니다
@@ -339,7 +359,7 @@ def _state_of(rows: list[dict]) -> list:
 
 
 def needs(rows: list[dict], old: dict | None, now: datetime) -> bool:
-    if old is None:
+    if old is None or (old.get("status") == "ok" and int(old.get("v") or 1) < VERSION):
         return True
     age = now - datetime.fromisoformat(old["at"])
     fresh = [r for r in _own(rows) if r["hash"] not in set(old.get("seen") or [])]
@@ -348,8 +368,9 @@ def needs(rows: list[dict], old: dict | None, now: datetime) -> bool:
     return bool(fresh) and (age >= REFRESH_AFTER or _state_of(rows) != old.get("state"))
 
 
-def pick_articles(rows: list[dict], limit: int = READ_LIMIT) -> list[dict]:
+def pick_articles(rows: list[dict], limit: int = READ_LIMIT, skip: frozenset = frozenset()) -> list[dict]:
     """읽을 기사 — 매체를 겹치지 않게, 처음부터 마지막 보도까지 고르게. 공식 자료와 마지막 기사는 꼭 넣는다."""
+    rows = [r for r in rows if r["hash"] not in skip]
     from deliberation_web import _publisher  # noqa: PLC0415
     ranked = sorted(rows, key=lambda r: (r.get("evidence_role") != "primary", r.get("judge") == "inherited",
                                          int(r.get("source_tier") or 3), str(r.get("pub") or "")))
@@ -378,12 +399,23 @@ def plan(groups: list[list[dict]], store: Store, now: datetime) -> list[list[dic
     return todo
 
 
-def untranslated(groups: list[list[dict]], store: Store) -> list[dict]:
-    """한글 제목이 없는 외국어 기사. 두 번 실패한 것은 더 묻지 않는다."""
-    rows = [r for g in groups for r in g if not korean(r.get("title_kr") or r.get("title"))]
-    rows = [r for r in rows if not store.articles.get(r["hash"], {}).get("title_kr")
-            and int(store.articles.get(r["hash"], {}).get("tries") or 0) < 2]
-    return sorted(rows, key=lambda r: str(r.get("pub") or ""), reverse=True)
+def untranslated(rows: list[dict], store: Store, fixes: dict, now: datetime) -> list[dict]:
+    """**화면에 나오는** 근거 가운데 한글 제목이 없는 기사. 두 번 실패한 것은 더 묻지 않는다."""
+    import safety_web as web  # noqa: PLC0415
+    payload = web.build_payload(rows, now=now, fixes=fixes, digests=store)
+    shown = {a["hash"] for i in payload["issues"] + payload["pending"]["issues"] for a in i["related_articles"] if a["untranslated"]}
+    left = [r for r in rows if r["hash"] in shown and int(store.articles.get(r["hash"], {}).get("tries") or 0) < 2]
+    return sorted(left, key=lambda r: str(r.get("pub") or ""), reverse=True)
+
+
+def take_chunk(todo: list[list[dict]]) -> int:
+    """한 번에 물을 사건 수."""
+    total = 0
+    for count, rows in enumerate(todo[:EVENTS_PER_CALL]):
+        total += len(pick_articles(rows))
+        if count and total > ARTICLES_PER_CALL:
+            return count
+    return min(len(todo), EVENTS_PER_CALL)
 
 
 # ── 한 번 돌리기 ─────────────────────────────────────────────────────────────
@@ -400,8 +432,21 @@ def write_events(chunk: list[list[dict]], store: Store, *, now: datetime, body_f
     import safety_web as web  # noqa: PLC0415
     from deliberation_web import _publisher  # noqa: PLC0415
     picks = [pick_articles(rows) for rows in chunk]
-    targets = [{"hash": r["hash"], "title": r.get("title", ""), "link": r.get("resolved_url") or r.get("url", "")} for p in picks for r in p]
-    bodies, _ = body_fetcher(targets, max_fetch=len(targets))
+    target = lambda r: {"hash": r["hash"], "title": r.get("title", ""), "link": r.get("resolved_url") or r.get("url", "")}  # noqa: E731
+    targets = [target(r) for p in picks for r in p]
+    bodies, first = body_fetcher(targets, max_fetch=len(targets))
+    # 두 건도 못 읽은 사건은 같은 사건의 다른 매체 기사를 한 번 더 두드려 본다.
+    spare = [pick_articles(rows, skip=frozenset(r["hash"] for r in pick)) if sum(r["hash"] in bodies for r in pick) < 2 else []
+             for rows, pick in zip(chunk, picks)]
+    more = [target(r) for p in spare for r in p]
+    if more:
+        found, second = body_fetcher(more, max_fetch=len(more))
+        bodies = {**bodies, **found}
+        targets += more
+        picks = [sorted(p + s, key=lambda r: str(r.get("pub") or "")) for p, s in zip(picks, spare)]
+    for part in (first, second if more else {}):
+        for reason, count in ((part or {}).get("reasons") or {}).items():
+            stats["reasons"][reason] = stats["reasons"].get(reason, 0) + count
     extra = {t["hash"]: t for t in targets}
     stats["bodies"][0] += len(targets)
     stats["bodies"][1] += len(bodies)
@@ -419,6 +464,7 @@ def write_events(chunk: list[list[dict]], store: Store, *, now: datetime, body_f
                 name = extra[row["hash"]].get("site_name") or row.get("domain") or "출처 미확인"
             read.append({"hash": row["hash"], "publisher": name, "date": web.rounds_of.article_date(row),
                          "title": lane.strip_html(row.get("title")), "body": bodies[row["hash"]][:BODY_CHARS]})
+        read = read[:READ_LIMIT]
         base["read"] = [{k: a[k] for k in ("hash", "publisher", "date")} for a in read]
         if not read:
             stats["no_body"] += 1
@@ -493,11 +539,12 @@ def run(*, max_requests: int, spend: Callable[[], bool] = lambda: True, body_fet
         body_fetcher = article_body.fetch_bodies
     now, call = now or datetime.now(timezone.utc), call or _default_call
     fixes = web.admin_overrides.safety_corrections()
-    groups = web.apply_edits(web.group_rows(load_rows(web.ARCHIVE_DIR) if rows is None else rows, fixes), fixes)
+    rows = load_rows(web.ARCHIVE_DIR) if rows is None else rows
+    groups = web.apply_edits(web.group_rows(rows, fixes), fixes)
     store = load(directory)
-    todo, titles = plan(groups, store, now), untranslated(groups, store)
+    todo, titles = plan(groups, store, now), untranslated(rows, store, fixes, now)
     stats = {"todo": len(todo), "titles_todo": len(titles), "requests": 0, "written": 0, "no_body": 0, "failed": 0,
-             "dropped": 0, "titles": 0, "errors": 0, "bodies": [0, 0]}
+             "dropped": 0, "titles": 0, "errors": 0, "reasons": {}, "bodies": [0, 0]}
 
     def take() -> bool:
         if stats["requests"] >= max_requests or not spend():
@@ -517,12 +564,13 @@ def run(*, max_requests: int, spend: Callable[[], bool] = lambda: True, body_fet
         save(write_titles(titles, now=now, call=call, spend=take, stats=stats))
     while todo and stats["requests"] < max_requests:
         before = stats["requests"], stats["no_body"]
-        chunk, todo = todo[:EVENTS_PER_CALL], todo[EVENTS_PER_CALL:]
+        size = take_chunk(todo)
+        chunk, todo = todo[:size], todo[size:]
         save(write_events(chunk, store, now=now, body_fetcher=body_fetcher, call=call, spend=take, stats=stats))
         if (stats["requests"], stats["no_body"]) == before or stats["errors"] >= 2:
             break  # 하루 상한에 닿았거나 Gemini 가 연달아 거절했다
     while stats["requests"] < max_requests and stats["errors"] < 2:
-        left = untranslated(groups, store)
+        left = untranslated(rows, store, fixes, now)
         if not left:
             break
         records = write_titles(left, now=now, call=call, spend=take, stats=stats)
@@ -536,7 +584,7 @@ def run(*, max_requests: int, spend: Callable[[], bool] = lambda: True, body_fet
 def format_stats(stats: dict) -> str:
     return (f"[안전 설명] 쓸 사건 {stats['todo']} → 씀 {stats['written']} · 본문 없음 {stats['no_body']} · 실패 {stats['failed']}"
             f" · 남음 {stats['left']} · 뺀 문장 {stats['dropped']} · 본문 {stats['bodies'][1]}/{stats['bodies'][0]}"
-            f" · 옮긴 제목 {stats['titles']}(대기 {stats['titles_todo']}) · Gemini 요청 {stats['requests']}")
+            f" · 옮긴 제목 {stats['titles']}(대기 {stats['titles_todo']}) · Gemini 요청 {stats['requests']} · 본문 결과 {stats['reasons']}")
 
 
 def run_in_crawl(*, body_fetcher: Callable, now: datetime | None = None) -> dict | None:

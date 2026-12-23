@@ -32,7 +32,8 @@ class GroundingTests(unittest.TestCase):
             ("과태료 5억 8,100만 원을 부과했다.", "과태료 5억8100만원"), ("1,770명이 다쳤다.", "injured more than 1,770 people"),
             ("유리 무게는 1.3톤이었다.", "ガラス１９枚、約１・３トン"), ("작업자 2명이 숨졌다.", "작업자 두 명이 숨졌다"),
             ("출력이 1.7%로 줄었다.", "출력이 1. 7%까지 줄었다"), ("30대 작업자가 숨졌다.", "38歳の男性"),
-            ("12월 12일에 폭발했다.", "Early Saturday, December 12, explosions"), ("3명이 숨졌다.", "Three workers died")]:
+            ("12월 12일에 폭발했다.", "Early Saturday, December 12, explosions"), ("3명이 숨졌다.", "Three workers died"),
+            ("오전 11시 30분에 났다.", "２２日午前１１時半ごろ"), ("6,000만 유로를 지원했다.", "60 million euros")]:
             self.assertTrue(self.ok(sentence, source), sentence)
 
     def test_numbers_absent_from_the_source_fail(self):
@@ -73,6 +74,13 @@ class NormalizeTests(unittest.TestCase):
         self.assertEqual(len(normal(body, read("11명 사망"), read("20명 사망"))["differs"]), 1)
         height = {"what": "추락 높이", "values": [{"text": "5m", "src": [1]}, {"text": "5m", "src": [2]}]}
         self.assertEqual(normal({**body, "differs": [height]}, read("5m 추락"), read("5m 아래로"))["differs"], [])
+
+    def test_values_of_different_things_are_not_disagreements(self):
+        glass = {"what": "유리 무게", "values": [{"text": "19장, 약 1.3톤", "src": [1]}, {"text": "1장당 약 70kg", "src": [2]}]}
+        self.assertEqual(normal({"story": ["유리가 넘어졌다."], "differs": [glass]}, read("19장 1.3톤"), read("1장당 70kg"))["differs"], [])
+
+    def test_style_is_unified(self):
+        self.assertEqual(digest.plain_style("멈췄습니다. 있습니다. 없습니다. 사례입니다. 조사를 받습니다."), "멈췄다. 있다. 없다. 사례이다. 조사를 받습니다.")
 
     def test_progress_dates_must_be_real_past_and_supported(self):
         entries = [{"date": d, "text": "작업을 멈췄다.", "src": [1]} for d in ("2026-07-XX", "2026-12-20", "2026-11-03", "2027-01-20", "2026-11")]
@@ -133,6 +141,11 @@ class RunTests(unittest.TestCase):
         self.assertEqual(payload["issues"][0]["digest"], {"status": "no_body"})
         self.assertEqual(self.go(now=NOW + timedelta(hours=3))["todo"], 0)
         self.assertEqual(self.go(now=NOW + timedelta(hours=21))["todo"], 1)
+
+    def test_spare_articles_are_tried_when_the_first_picks_fail(self):
+        self.rows = [row(f"n{i:02}", "펌프 정지", "2026-12-20") for i in range(12)]
+        self.blocked = {r["hash"] for r in digest.pick_articles(self.rows)}
+        self.assertEqual((self.go()["written"], len(digest.load(self.dir).find(r["hash"] for r in self.rows)["read"])), (1, 4))
 
     def test_budget_stops_everything(self):
         self.assertEqual((self.go(spend=lambda: False)["requests"], self.calls), (0, 0))
