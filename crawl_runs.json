@@ -105,19 +105,6 @@
       "new_article_count": 37,
       "collect_outcome": "success"
     },
-    "2026-12-02T09:00:00Z": {
-      "slot": "2026-12-02T09:00:00Z",
-      "attempt_id": "46852936552",
-      "attempts": 1,
-      "claimed_at": "2026-12-02T09:38:28.059471Z",
-      "finished_at": "2026-12-02T09:52:35.470714Z",
-      "event_name": "workflow_dispatch",
-      "trigger_source": "backup_watchdog",
-      "trigger_state": "schedule_missing_recovery",
-      "status": "success_with_articles",
-      "new_article_count": 80,
-      "collect_outcome": "success"
-    },
     "2026-12-02T12:00:00Z": {
       "slot": "2026-12-02T12:00:00Z",
       "attempt_id": "46883039038",
@@ -2288,6 +2275,18 @@
       "status": "success_with_articles",
       "new_article_count": 76,
       "collect_outcome": "success"
+    },
+    "2026-12-23T09:00:00Z": {
+      "slot": "2026-12-23T09:00:00Z",
+      "attempt_id": "51299807505",
+      "attempts": 1,
+      "claimed_at": "2026-12-23T09:38:19.794166Z",
+      "finished_at": null,
+      "event_name": "workflow_dispatch",
+      "trigger_source": "backup_watchdog",
+      "trigger_state": "schedule_missing_recovery",
+      "status": "running",
+      "new_article_count": null
     }
   }
 }
