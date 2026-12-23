@@ -39,8 +39,8 @@ BODY_CHARS = 1800
 MAX_AGE_DAYS = 45    # 마지막 보도가 이보다 오래된 사건은 새로 쓰지 않는다
 REFRESH_AFTER = timedelta(hours=20)
 MAX_ATTEMPTS = 3
-PER_RUN = int(os.environ.get("SAFETY_DIGEST_PER_RUN") or 3)
-RESERVE = 8          # 하루 상한 가운데 판정이 쓸 몫으로 남기는 요청 수
+PER_RUN = int(os.environ.get("SAFETY_DIGEST_PER_RUN") or 8)
+RESERVE = 30         # 하루 상한 가운데 판정이 쓸 몫으로 남기는 요청 수
 
 DIGEST_PROMPT = """너는 산업안전·원자력안전 담당자에게 사건을 설명하는 편집자다. 사건마다 여러 매체의 기사 본문을 읽고, 기사를 열어 보지 않아도 무슨 일이 있었는지 알 수 있게 한국어로 정리한다.
 
@@ -486,14 +486,30 @@ def pick_articles(rows: list[dict], limit: int = READ_LIMIT, skip: frozenset = f
 
 
 def plan(groups: list[list[dict]], store: Store, now: datetime) -> list[list[dict]]:
-    """새로 쓸 사건. 최근 것부터, 같은 날이면 원전 → 발전 → 타 산업 → 제도, 사망자 많은 순."""
+    """새로 쓸 사건. 최근 것부터, 같은 날이면 원전 → 발전 → 타 산업 → 제도, 사망자 많은 순.
+
+    넷 가운데 하나는 **설명이 아직 없는 가장 오래된 사건**에 준다. 최근 것만 앞세우면 한번 밀린 사건은 새 사건에
+    계속 밀리다가 MAX_AGE_DAYS 를 넘겨 영영 안 쓰인다. 둘째 자리부터 두는 까닭: 요청 하나는 적어도 두 사건을
+    담으므로(READ_LIMIT×2 ≤ ARTICLES_PER_CALL) 요청을 한 번밖에 못 하는 회차에도 하나는 처리된다.
+    """
     import safety_web as web  # noqa: PLC0415
     cut = (now - timedelta(days=MAX_AGE_DAYS)).astimezone(KST).date().isoformat()
     last = lambda g: max(web.rounds_of.article_date(r) for r in g)  # noqa: E731
     todo = [g for g in groups if last(g) >= cut and needs(g, store.find(r["hash"] for r in g), now)]
     todo.sort(key=lambda g: (web.ZONE_ORDER.get(g[-1].get("zone"), 9), -max((r.get("deaths") or 0 for r in g), default=0), -len(g)))
     todo.sort(key=last, reverse=True)
-    return todo
+    waiting = [g for g in reversed(todo) if (store.find(r["hash"] for r in g) or {}).get("status") != "ok"]
+    out: list[list[dict]] = []
+    placed: set[int] = set()
+    recent, oldest = iter(todo), iter(waiting)
+    while len(out) < len(todo):
+        source = oldest if len(out) % 4 == 1 else recent
+        group = next((g for g in source if id(g) not in placed), None)
+        if group is None:  # 오래 기다린 사건이 더 없으면 최근 순서를 잇는다
+            group = next(g for g in recent if id(g) not in placed)
+        placed.add(id(group))
+        out.append(group)
+    return out
 
 
 def untranslated(rows: list[dict], store: Store, fixes: dict, now: datetime) -> list[dict]:

@@ -6234,7 +6234,7 @@ function sfDialogStory(issue) {
     ? digest.edited ? "편집자가 고친 설명입니다."
       : `기사 ${digest.read}건의 본문을 읽고 AI가 정리했습니다. 중요한 내용은 아래 원문에서 확인하세요.`
     : digest.status === "no_body" ? "기사 본문을 확인하지 못했습니다. 아래 원문에서 내용을 확인하세요."
-      : "아직 본문을 정리하지 않았습니다. 다음 수집 때 순서대로 채웁니다.";
+      : `${issue.summary ? "위 내용은 한 줄 요약입니다. " : ""}기사 본문 정리는 대기 중이며, 차례로 채웁니다.`;
   const group = (title, rows) => (rows.length ? `<h4>${title}</h4><ul>${rows.join("")}</ul>` : "");
   const roundup = ready ? group("더 알려진 내용", digest.extra.map(row => `<li>${esc(row.text)}${sfBy(row.by)}</li>`))
     + group("매체마다 다른 내용", digest.differs.map(row => (
