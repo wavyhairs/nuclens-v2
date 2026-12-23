@@ -4541,7 +4541,6 @@ def main() -> None:
     # 설계: docs/2026-12-23-safety-tab-plan.md. 끄는 법: repo variable SAFETY_LANE=off.
     # 브리핑 직전 수집(daily-brief.yml)에서는 항상 끈다 — 브리핑 시각과 Gemini 무료 한도가 먼저다.
     try:
-        import admin_overrides  # noqa: PLC0415
         import ai_lane_pipeline  # noqa: PLC0415
         import safety_pipeline  # noqa: PLC0415
         if (os.environ.get("SAFETY_LANE") or "on").strip().lower() == "off":
