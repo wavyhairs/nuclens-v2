@@ -2397,7 +2397,7 @@ class GeneratedDataTests(unittest.TestCase):
         self.assertEqual(script.count('params.set("issue", state.issueId)'), 1)
         self.assertIn('if (state.issueId && isLaneIssueId(state.issueId)) params.set("issue", state.issueId);', script)
         self.assertIn('function isLaneIssueId(issueId) { return isAiIssueId(issueId) || isDlIssueId(issueId) || isSfIssueId(issueId); }', script)
-        self.assertIn('state.issueId && state.view !== "trend" && !isAiIssueId(state.issueId)', script)
+        self.assertIn('state.issueId && state.view !== "trend" && !isLaneIssueId(state.issueId)', script)
         self.assertIn('class="issue-detail-button"', script)
         self.assertIn('id="issueDialogTitle" tabindex="-1"', script)
         self.assertIn('class="dialog-meaning"', script)
@@ -4738,7 +4738,7 @@ class ExploreHubTests(unittest.TestCase):
         script = self.script
         matches = script.index("function archiveIssueMatches")
         self.assertIn("state.archiveEntity && !(issue.entity_ids || []).includes(state.archiveEntity)",
-                      script[matches:matches + 600])
+                      script[matches:].split("\n}", 1)[0])
         clear = script.index("function clearArchiveFilters")
         self.assertIn('state.archiveEntity = "";', script[clear:clear + 400])
 

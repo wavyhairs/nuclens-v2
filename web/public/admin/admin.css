@@ -75,6 +75,8 @@
 .admin-stat > small { color: var(--c-text-muted); font-size: var(--t-min); line-height: 1.45; }
 
 .admin-list { display: grid; gap: var(--sp-4); }
+#safetyList h3, #safetyList .admin-hint { margin: 0 0 var(--sp-2); }
+#safetyList form.admin-field-row { align-items: end; margin-bottom: var(--sp-2); }
 .admin-card {
   display: grid;
   gap: var(--sp-3);
