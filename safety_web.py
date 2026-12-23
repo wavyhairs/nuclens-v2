@@ -243,14 +243,15 @@ def digest_view(record: dict | None, fix: dict | None = None) -> dict | None:
             return {"status": "ok", "story": [fix["story"]], "lede": fix.get("lede") or "", "edited": True, "read": 0, "outlets": [],
                     "extra": [], "differs": [], "progress": [], "unknown": []}
         return {"status": "no_body"} if record and record.get("status") == "no_body" else None
+    style = safety_digest.plain_style
     names = [outlet(a["publisher"]) for a in record["read"]]
     said_by = lambda src: list(dict.fromkeys(names[n - 1] for n in src if 1 <= n <= len(names)))  # noqa: E731
     view = {
         "status": "ok", "at": record["at"], "read": len(names), "outlets": list(dict.fromkeys(names)),
-        "lede": record["lede"], "story": record["story"], "unknown": record["unknown"],
-        "extra": [{"text": e["text"], "by": said_by(e["src"])} for e in record["extra"]],
+        "lede": style(record["lede"]), "story": [style(s) for s in record["story"]], "unknown": record["unknown"],
+        "extra": [{"text": style(e["text"]), "by": said_by(e["src"])} for e in record["extra"]],
         "differs": [{"what": d["what"], "values": [{"text": v["text"], "by": said_by(v["src"])} for v in d["values"]]} for d in record["differs"]],
-        "progress": [{"date": p["date"], "text": p["text"]} for p in record["progress"]],
+        "progress": [{"date": p["date"], "text": style(p["text"])} for p in record["progress"]],
     }
     if fix.get("story") or fix.get("lede"):
         view.update(edited=True, lede=fix.get("lede") or view["lede"], story=[fix["story"]] if fix.get("story") else view["story"])

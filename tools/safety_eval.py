@@ -65,6 +65,7 @@ def main() -> None:
     args = parser.parse_args()
     rows = load_gold()
     random.Random(3).shuffle(rows)
+    rows.sort(key=lambda r: not r.get("live"))  # 운영에서 틀렸던 것부터 — 요청 수를 줄여도 늘 다시 본다
     rows = rows[: args.max_requests * lane.BATCH_SIZE]
     left = [args.max_requests]
 
