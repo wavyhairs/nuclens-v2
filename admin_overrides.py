@@ -71,6 +71,7 @@ KINDS = (
     "safety_join",      # 두 사건을 하나로 (left_hash, right_hash)
     "safety_split",     # 한 사건에서 기사들을 떼어 낸다 (hashes)
     "safety_add",       # 놓친 기사 주소 (url)
+    "safety_text",      # 사건 설명을 고치거나 숨긴다 (hashes + lede/story 또는 hide)
 )
 
 _SPACE_RE = re.compile(r"\s+")
@@ -697,7 +698,7 @@ def safety_adds(path: Path | None = None) -> list[dict]:
 
 def safety_corrections(path: Path | None = None) -> dict:
     """화면 자료를 만들 때 얹는 교정. 아카이브는 고치지 않으므로 항목을 지우면 원래대로 돌아간다."""
-    out: dict = {"exclude": set(), "edit": {}, "join": [], "split": []}
+    out: dict = {"exclude": set(), "edit": {}, "join": [], "split": [], "text": {}}
     for row in entries("safety_exclude", path):
         if _enabled(row):
             out["exclude"].update(_str_list(row.get("hashes"), 200))
@@ -706,6 +707,12 @@ def safety_corrections(path: Path | None = None) -> dict:
             change = {key: _text(row.get(key), 20) for key in ("field", "zone") if _text(row.get(key), 20)}
             for digest in _str_list(row.get("hashes"), 200):
                 out["edit"].setdefault(digest, {}).update(change)
+    for row in entries("safety_text", path):
+        if _enabled(row):
+            change = {"hide": True} if row.get("hide") is True else {
+                key: _text(row.get(key), limit) for key, limit in (("lede", 200), ("story", 1500)) if _text(row.get(key), limit)}
+            for digest in _str_list(row.get("hashes"), 200):
+                out["text"][digest] = change
     for row in entries("safety_join", path):
         left, right = _text(row.get("left_hash"), 64), _text(row.get("right_hash"), 64)
         if _enabled(row) and left and right and left != right:

@@ -430,6 +430,7 @@ jobs:
           # 산업·원자력안전 레인 — 같은 이유. 상태 파일에는 하루 Gemini 요청 수와 이월 후보가 있다.
           if [ -d safety_archive ]; then git add safety_archive/; fi
           if [ -f safety_state.json ]; then git add safety_state.json; fi
+          if [ -d safety_digests ]; then git add safety_digests/; fi
           # schedule 미생성·workflow 실패·성공 0건을 slot별로 구분하는 durable log.
           git add crawl_runs.json
           git diff --cached --quiet || git commit -m "chore: update bot state"

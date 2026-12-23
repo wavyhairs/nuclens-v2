@@ -3254,7 +3254,9 @@ function articleTimelineRow(article, briefingDate, currentStage = "이번 브리
     <div class="timeline-date"><span>${esc(dateText)}</span>${relative === dateText ? "" : `<small>${esc(relative)}</small>`}${stage ? `<em>${esc(stage)}</em>` : ""}</div>
     <div class="timeline-copy">
       ${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(article.title_kr)}</a>` : `<span>${esc(article.title_kr)}</span>`}
-      <small>${esc(sourceLabel(article))}${isOfficial(article) ? " · 1차 출처" : ""}</small>
+      <small>${esc(sourceLabel(article))}${isOfficial(article) ? " · 1차 출처" : ""}${article.untranslated ? " · 번역 전" : ""}</small>
+      ${article.line ? `<p class="timeline-line">${esc(article.line)}</p>` : ""}
+      ${article.original_title ? `<small class="timeline-original">원제: ${esc(article.original_title)}</small>` : ""}
       ${body}
     </div>
   </li>`;
@@ -3994,10 +3996,10 @@ function openIssueDialog(issueId, updateUrl = true) {
         : `누적 ${issue.article_count}건`}</span></div>
     ${classificationNote(issue)}
     ${splitLineageNote(issue)}
-    ${isSf ? sfDialogFacts(issue) : ""}
+    ${isSf ? sfDialogStory(issue) + sfDialogFacts(issue) : ""}
     <section class="dialog-update" aria-labelledby="issueUpdateTitle">
-      <h3 id="issueUpdateTitle">${isSf && !issue.summary ? "근거 상태" : "한 줄 결론"}</h3>
-      ${issue.summary ? `<p>${esc(issue.summary)}</p>` : isSf ? "" : '<p class="empty">요약이 없습니다.</p>'}
+      <h3 id="issueUpdateTitle">${isSf ? "근거 상태" : "한 줄 결론"}</h3>
+      ${isSf ? "" : issue.summary ? `<p>${esc(issue.summary)}</p>` : '<p class="empty">요약이 없습니다.</p>'}
       ${issueDetail ? `<div class="dialog-detail"><strong>${issue.detail_source ? "관련 기사 내용" : "기사 내용"}</strong>${issue.detail_source ? `<small>이 이슈의 다른 기사 「${esc(issue.detail_source)}」에서</small>` : ""}<p>${esc(issueDetail)}</p></div>` : ""}
       ${issueChangeText(issue) ? `<p class="dialog-change"><strong>이번에 달라진 점</strong>${esc(issueChangeText(issue))}</p>` : ""}
       <p class="dialog-verification">${verificationBadge(issue, { always: true })}${reportPickBadge(issue)}<span>${esc(issueEvidenceText(issue))}</span></p>
@@ -6175,7 +6177,8 @@ function stepDlRound(delta) {
 //     기사가 없는 구역은 숨기고, 타 산업·제도는 5건까지 보인 뒤 「더 보기」로 연다.
 //  ② 분야(산업안전/원자력안전)는 글자 표시와 필터 둘 다로 가른다. 「둘 다」 사건은 표시가 둘이고 어느 필터에도 나온다.
 //  ③ 고른 필터에 그날 소식이 없으면 빈 화면 대신 가장 최근 소식을 보인다.
-//  ④ 상세는 고정 항목(작업·유형·피해·원청·원인)과 진행 단계가 먼저다. 모르는 값은 「확인 안 됨」으로 적는다.
+//  ④ 상세는 「무슨 일이 있었나」 → 여러 기사 종합 → 진행 경과가 먼저고, 사고 정보 표는 그 아래에 아는 값만 싣는다.
+//     설명은 safety_digest.py 가 기사 본문을 읽고 쓴다. 본문을 못 읽은 사건은 지어내지 않고 그렇다고 적는다.
 const SF_FIELDS = ["all", "industrial", "nuclear"];
 const SF_ZONES = ["nuclear", "power", "industry", "policy"];
 const SF_FOLDED = ["industry", "policy"];
@@ -6212,28 +6215,63 @@ function sfToll(issue) {
   return [issue.deaths ? `사망 ${issue.deaths}` : "", issue.injuries ? `부상 ${issue.injuries}` : ""].filter(Boolean).join(" · ");
 }
 
+function sfDayLabel(date) {
+  const month = /^(\d{4})-(\d{2})$/.exec(date || "");
+  return month ? `${Number(month[2])}월` : dateLabel(date);
+}
+
+function sfBy(names) {
+  const rows = names || [];
+  return rows.length ? ` <small>${esc(rows.slice(0, 3).join("·"))}${rows.length > 3 ? ` 외 ${rows.length - 3}곳` : ""}</small>` : "";
+}
+
+function sfDialogStory(issue) {
+  const digest = issue.digest || {};
+  const ready = digest.status === "ok";
+  const story = ready ? digest.story.map(line => `<p>${esc(line)}</p>`).join("")
+    : issue.summary ? `<p>${esc(issue.summary)}</p>` : "";
+  const note = ready
+    ? digest.edited ? "편집자가 고친 설명입니다."
+      : `기사 ${digest.read}건의 본문을 읽고 AI가 정리했습니다. 중요한 내용은 아래 원문에서 확인하세요.`
+    : digest.status === "no_body" ? "기사 본문을 확인하지 못했습니다. 아래 원문에서 내용을 확인하세요."
+      : "아직 본문을 정리하지 않았습니다. 다음 수집 때 순서대로 채웁니다.";
+  const group = (title, rows) => (rows.length ? `<h4>${title}</h4><ul>${rows.join("")}</ul>` : "");
+  const roundup = ready ? group("더 알려진 내용", digest.extra.map(row => `<li>${esc(row.text)}${sfBy(row.by)}</li>`))
+    + group("매체마다 다른 내용", digest.differs.map(row => (
+      `<li>${esc(row.what)}: ${row.values.map(value => `${esc(value.text)}${sfBy(value.by)}`).join(" / ")}</li>`)))
+    + group("아직 확인되지 않은 것", digest.unknown.map(text => `<li>${esc(text)}</li>`)) : "";
+  const linked = (issue.timeline || []).map(step => {
+    const href = safeUrl(step.url);
+    return `<li><b>${esc(dateLabel(step.date))}</b> ${esc(sfLabel(step.phase))} · ${href
+      ? `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(step.title)}</a>` : esc(step.title)}</li>`;
+  });
+  const steps = ready && digest.progress.length
+    ? digest.progress.map(step => `<li><b>${esc(sfDayLabel(step.date))}</b> ${esc(step.text)}</li>`) : linked;
+  return `<section class="sf-story" aria-labelledby="sfStoryTitle">
+      <h3 id="sfStoryTitle">무슨 일이 있었나</h3>
+      ${story}<p class="sf-story-note">${esc(note)}</p>
+    </section>
+    ${roundup ? `<section class="sf-roundup" aria-labelledby="sfRoundupTitle"><h3 id="sfRoundupTitle">${digest.read > 1 ? "여러 기사 종합" : "더 볼 점"}</h3>${roundup}</section>` : ""}
+    ${steps.length ? `<section class="sf-roundup" aria-labelledby="sfStepsTitle"><h3 id="sfStepsTitle">진행 경과</h3><ol class="sf-steps">${steps.join("")}</ol></section>` : ""}`;
+}
+
 function sfDialogFacts(issue) {
   const accident = issue.zone !== "policy";
-  const unknown = "확인 안 됨";
-  const type = issue.accident_type && issue.accident_type !== "none" ? sfLabel(issue.accident_type) : "";
-  const cause = issue.cause ? `${issue.cause} (${sfLabel(issue.cause_status)})` : sfLabel(issue.cause_status || "unknown");
+  const type = ["", "none", "other"].includes(issue.accident_type || "") ? "" : sfLabel(issue.accident_type);
+  const cause = issue.cause ? `${issue.cause} (${sfLabel(issue.cause_status)})`
+    : accident && issue.cause_status === "investigating" ? sfLabel("investigating") : "";
   const companies = [issue.operator, issue.contractor ? `협력업체 ${issue.contractor}` : ""].filter(Boolean).join(" · ");
   const place = [issue.event_date ? dateLabel(issue.event_date) : "", issue.country && issue.country !== "한국" ? issue.country : "", issue.place].filter(Boolean).join(" · ");
   const facts = [["일시·장소", place], ["작업 종류", issue.work_type], ["사고 유형", type], ["피해", sfToll(issue)],
-    ["원청·협력업체", companies], ["원인", accident ? cause : (issue.cause ? cause : "")]]
-    .map(([key, value]) => [key, value || (accident ? unknown : "")]).filter(([, value]) => value);
+    ["원청·협력업체", companies], ["원인", cause]].filter(([, value]) => value);
   const before = change => (change.field === "cause" ? change.before : `${change.field === "deaths" ? "사망" : "부상"} ${change.before}명`);
   const corrections = (issue.corrections || []).map(change => (
     `<li><strong>수정됨</strong> 이전 값 ${esc(before(change))} <small>${esc(dateLabel(change.date))}</small></li>`)).join("");
-  const steps = (issue.timeline || []).map(step => {
-    const href = safeUrl(step.url);
-    return `<li><b>${esc(sfLabel(step.phase))}</b> <small>${esc(dateLabel(step.date))}</small> ${href
-      ? `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(step.title)}</a>` : esc(step.title)}</li>`;
-  }).join("");
+  if (!facts.length && !corrections && !issue.check_point) return "";
   return `<section class="sf-facts" aria-label="사고 정보">
-      ${facts.length ? `<dl>${facts.map(([key, value]) => `<div><dt>${esc(key)}</dt><dd${value === unknown ? ' class="is-unknown"' : ""}>${esc(value)}</dd></div>`).join("")}</dl>` : ""}
+      ${facts.length ? "<h3>사고 정보</h3>" : ""}
+      ${facts.length ? `<dl>${facts.map(([key, value]) => `<div><dt>${esc(key)}</dt><dd>${esc(value)}</dd></div>`).join("")}</dl>` : ""}
       ${corrections ? `<ul class="sf-corrections">${corrections}</ul>` : ""}
-      ${steps ? `<h3>진행 단계</h3><ol class="sf-steps">${steps}</ol>` : ""}
       ${issue.check_point ? `<p class="sf-check"><strong>점검할 점 <span class="ai-badge">AI</span></strong>${esc(issue.check_point)}</p>` : ""}
     </section>`;
 }
@@ -6254,6 +6292,7 @@ function sfTocRow(issue, index, day = "") {
       issue.review ? '<span class="ai-flag dl-review" title="안전 기사 범위에 드는지 판정기가 확신하지 못한 기사입니다.">검토</span>' : ""}<span class="ai-count">${
       state.sfSpan === "week" && !issue.pending ? `${esc(dateLabel(issue.last_seen))} · ` : ""}매체 ${counts.outlets}곳</span></span>
     <span class="toc-title"><button type="button" class="toc-link" data-issue-id="${esc(issue.issue_id)}">${esc(issue.title)}</button></span>
+    ${issue.summary ? `<span class="sf-lede">${esc(issue.summary)}</span>` : ""}
   </span>
   <span class="toc-arrow" aria-hidden="true">→</span>
 </div>`;
@@ -6902,6 +6941,7 @@ function bind() {
   };
   document.getElementById("mainTabs").addEventListener("click", viewHandler);
   document.getElementById("mobileTabs").addEventListener("click", viewHandler);
+  document.querySelectorAll(".safety-tabs").forEach(tabs => tabs.addEventListener("click", viewHandler));
   document.body.addEventListener("click", event => {
     const go = event.target.closest("[data-go-view]");
     if (go) switchView(go.dataset.goView);

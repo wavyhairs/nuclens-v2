@@ -1,0 +1,174 @@
+"""안전 탭 사건 설명(safety_digest) — 근거 대조, 갱신 시점, 화면 자료."""
+from __future__ import annotations
+
+import json
+import tempfile
+import unittest
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import admin_overrides
+import safety_digest as digest
+import safety_web as web
+from tests.test_safety_web import NONE, ROOT, row
+
+NOW = datetime(2026, 12, 23, 3, 0, tzinfo=timezone.utc)
+
+
+def read(body, date="2026-12-22", publisher="가", title="제목"):
+    return {"hash": body[:4], "publisher": publisher, "date": date, "title": title, "body": body}
+
+
+def normal(item, *articles):
+    return digest.normalize(item, list(articles), today="2026-12-24")
+
+
+class GroundingTests(unittest.TestCase):
+    def ok(self, sentence, source, dates=()):
+        return digest.grounded(sentence, digest.number_set(source, dates), source)
+
+    def test_number_forms_that_mean_the_same_pass(self):
+        for sentence, source in [
+            ("과태료 5억 8,100만 원을 부과했다.", "과태료 5억8100만원"), ("1,770명이 다쳤다.", "injured more than 1,770 people"),
+            ("유리 무게는 1.3톤이었다.", "ガラス１９枚、約１・３トン"), ("작업자 2명이 숨졌다.", "작업자 두 명이 숨졌다"),
+            ("출력이 1.7%로 줄었다.", "출력이 1. 7%까지 줄었다"), ("30대 작업자가 숨졌다.", "38歳の男性"),
+            ("12월 12일에 폭발했다.", "Early Saturday, December 12, explosions"), ("3명이 숨졌다.", "Three workers died")]:
+            self.assertTrue(self.ok(sentence, source), sentence)
+
+    def test_numbers_absent_from_the_source_fail(self):
+        self.assertFalse(self.ok("작업자 4명이 숨졌다.", "작업자 3명이 숨졌다"))
+        self.assertFalse(self.ok("50대 작업자가 숨졌다.", "38세 작업자"))
+
+    def test_report_date_supplies_the_month(self):
+        self.assertTrue(self.ok("12월 22일 정지했다.", "22일 정지했다", ["2026-12-22"]))
+
+    def test_relative_days_need_the_same_words_in_the_source(self):
+        """시험에서 나온 오류 — 수출 예정일이 폭발 이틀 뒤인데 「이틀 전」이라고 썼다."""
+        source = "the explosion occurred two days before 16 metric tons of explosives were scheduled for export"
+        self.assertFalse(self.ok("사고 이틀 전 폭발물 16톤의 수출이 계획돼 있었다.", source))
+        self.assertTrue(self.ok("회사는 나흘 뒤인 18일 보고했다.", "사고 발생 나흘 뒤인 18일 보고했다"))
+
+
+class NormalizeTests(unittest.TestCase):
+    def test_only_supported_sentences_survive(self):
+        out = normal({"story": ["22일 펌프가 멈췄다.", "출력이 9%로 줄었다."], "lede": "펌프가 멈췄다."}, read("22일 펌프가 멈췄다"))
+        self.assertEqual((out["story"], out["dropped"]), (["22일 펌프가 멈췄다."], ["출력이 9%로 줄었다."]))
+        self.assertIsNone(normal({"story": ["출력이 9%로 줄었다."]}, read("22일 펌프가 멈췄다")))
+
+    def test_single_article_has_no_roundup(self):
+        out = normal({"story": ["펌프가 멈췄다."], "extra": [{"text": "정비를 마친 뒤였다.", "src": [1]}]}, read("펌프가 멈췄다"))
+        self.assertEqual(out["extra"], [])
+
+    def test_extra_must_be_new_and_match_its_own_source(self):
+        a, b = read("지게차가 선반을 쳐 무너졌다"), read("부상자는 3명이다", publisher="나")
+        out = normal({"story": ["지게차가 선반을 쳐 선반이 무너졌다."], "extra": [
+            {"text": "지게차가 선반을 쳐 무너졌다.", "src": [1]}, {"text": "부상자는 3명이다.", "src": [1]},
+            {"text": "부상자는 3명이다.", "src": [2]}, {"text": "출처가 없는 말이다.", "src": []}]}, a, b)
+        self.assertEqual(out["extra"], [{"text": "부상자는 3명이다.", "src": [2]}])
+
+    def test_growing_tolls_are_not_disagreements(self):
+        toll = {"what": "사망자 수", "values": [{"text": "11명", "src": [1]}, {"text": "20명", "src": [2]}]}
+        body = {"story": ["공장이 폭발했다."], "differs": [toll]}
+        self.assertEqual(normal(body, read("11명 사망", "2026-12-12"), read("20명 사망", "2026-12-22"))["differs"], [])
+        self.assertEqual(len(normal(body, read("11명 사망"), read("20명 사망"))["differs"]), 1)
+        height = {"what": "추락 높이", "values": [{"text": "5m", "src": [1]}, {"text": "5m", "src": [2]}]}
+        self.assertEqual(normal({**body, "differs": [height]}, read("5m 추락"), read("5m 아래로"))["differs"], [])
+
+    def test_progress_dates_must_be_real_past_and_supported(self):
+        entries = [{"date": d, "text": "작업을 멈췄다.", "src": [1]} for d in ("2026-07-XX", "2026-12-20", "2026-11-03", "2027-01-20", "2026-11")]
+        out = normal({"story": ["작업을 멈췄다."], "progress": entries}, read("11월 3일 작업을 멈췄다"))
+        self.assertEqual([p["date"] for p in out["progress"]], ["2026-11", "2026-11-03"])
+
+    def test_names_are_removed(self):
+        self.assertEqual(digest.clean("회사는 조민수 사장을 선임했다."), "회사는 사장을 선임했다.")
+        self.assertEqual(digest.clean("하청사 대표와 조선소 소장이 사과했다."), "하청사 대표와 조선소 소장이 사과했다.")
+
+    def test_foreign_articles_get_korean_lines(self):
+        out = normal({"story": ["펌프가 멈췄다."], "articles": [{"n": 1, "title_kr": "펌프 정지", "line": "펌프가 멈췄다."},
+                                                          {"n": 2, "title_kr": "국내 기사", "line": "펌프가 멈췄다."}]},
+                     read("pump stopped", title="Pump leak"), read("펌프가 멈췄다", title="펌프 정지"))
+        self.assertEqual([a["n"] for a in out["articles"]], [1])
+
+
+class RunTests(unittest.TestCase):
+    def setUp(self):
+        self.dir = Path(tempfile.mkdtemp())
+        self.rows = [row("a", "펌프 정지", "2026-12-20"), row("b", "펌프 정지", "2026-12-21", title="Pump stops", title_kr="Pump stops")]
+        self.calls = 0
+
+    def fetch(self, targets, max_fetch=0):
+        return {t["hash"]: "20일 펌프가 멈췄다" for t in targets if t["hash"] not in getattr(self, "blocked", ())}, {}
+
+    def call(self, system, user):
+        self.calls += 1
+        if system == digest.TITLE_PROMPT:
+            return {"items": [{"idx": i, "title_kr": "펌프 정지"} for i in range(user.count("[") )]}
+        return {"items": [{"idx": i, "story": ["20일 펌프가 멈췄다."], "lede": "펌프가 멈췄다."} for i in range(user.count("=== 사건"))]}
+
+    def go(self, now=NOW, **extra):
+        return digest.run(max_requests=5, body_fetcher=self.fetch, call=self.call, now=now, directory=self.dir, rows=self.rows, **extra)
+
+    def test_writes_once_and_translates_titles(self):
+        stats = self.go()
+        self.assertEqual((stats["written"], stats["titles"], stats["requests"]), (1, 1, 2))
+        self.assertEqual(self.go(now=NOW + timedelta(hours=3))["requests"], 0)
+        payload = web.build_payload(self.rows, now=NOW, fixes=NONE, digests=digest.load(self.dir))
+        issue = payload["issues"][0]
+        self.assertEqual((issue["summary"], issue["digest"]["story"]), ("펌프가 멈췄다.", ["20일 펌프가 멈췄다."]))
+        foreign = next(a for a in issue["related_articles"] if a["hash"] == "b")
+        self.assertEqual((foreign["title_kr"], foreign["original_title"], foreign["untranslated"]), ("펌프 정지", "Pump stops", False))
+        self.assertNotIn("20일 펌프가 멈췄다\"", (self.dir / "2026-12.jsonl").read_text(encoding="utf-8"))  # 본문은 남기지 않는다
+
+    def test_follow_up_waits_a_day_unless_the_toll_changes(self):
+        self.go()
+        self.rows.append(row("c", "펌프 정지", "2026-12-22"))
+        self.assertEqual(self.go(now=NOW + timedelta(hours=3))["written"], 0)
+        self.rows.append(row("d", "펌프 정지", "2026-12-22", deaths=1))
+        self.assertEqual(self.go(now=NOW + timedelta(hours=3))["written"], 1)
+
+    def test_unreadable_event_is_marked_and_retried_later(self):
+        self.blocked = {"a", "b"}
+        self.assertEqual(self.go()["no_body"], 1)
+        payload = web.build_payload(self.rows, now=NOW, fixes=NONE, digests=digest.load(self.dir))
+        self.assertEqual(payload["issues"][0]["digest"], {"status": "no_body"})
+        self.assertEqual(self.go(now=NOW + timedelta(hours=3))["todo"], 0)
+        self.assertEqual(self.go(now=NOW + timedelta(hours=21))["todo"], 1)
+
+    def test_budget_stops_everything(self):
+        self.assertEqual((self.go(spend=lambda: False)["requests"], self.calls), (0, 0))
+
+    def test_split_event_drops_the_mixed_digest(self):
+        self.go()
+        store = digest.load(self.dir)
+        self.assertIsNotNone(store.find(["a", "b", "z"]))
+        self.assertIsNone(store.find(["a"]))
+
+    def test_admin_can_edit_or_hide(self):
+        self.go()
+        store = digest.load(self.dir)
+        build = lambda text: web.build_payload(self.rows, now=NOW, fixes={**NONE, "text": {"a": text}}, digests=store)["issues"][0]  # noqa: E731
+        self.assertIsNone(build({"hide": True})["digest"])
+        fixed = build({"story": "고친 글"})["digest"]
+        self.assertEqual((fixed["story"], fixed["edited"], fixed["progress"]), (["고친 글"], True, []))
+
+
+class WiringTests(unittest.TestCase):
+    def test_crawl_commits_digests_with_union_merge(self):
+        self.assertIn("git add safety_digests/", (ROOT / ".github/workflows/crawl.yml").read_text(encoding="utf-8"))
+        self.assertIn("safety_digests/*.jsonl merge=union", (ROOT / ".gitattributes").read_text(encoding="utf-8"))
+
+    def test_console_kind_is_accepted_on_both_sides(self):
+        self.assertIn('"safety_text"', (ROOT / "functions/admin/api/overrides.js").read_text(encoding="utf-8"))
+        path = Path(tempfile.mkdtemp()) / "o.json"
+        path.write_text(json.dumps({"entries": [{"id": "1", "kind": "safety_text", "hashes": ["h"], "hide": True},
+                                                {"id": "2", "kind": "safety_text", "hashes": ["k"], "story": "글"}]}), encoding="utf-8")
+        self.assertEqual(admin_overrides.safety_corrections(path)["text"], {"h": {"hide": True}, "k": {"story": "글"}})
+
+    def test_inner_tabs_have_a_click_handler(self):
+        """「안전」 안의 공론화 탭이 눌리지 않던 고장(2026-12-24)."""
+        text = (ROOT / "web/public/app.js").read_bytes().decode("utf-8")
+        self.assertIn('querySelectorAll(".safety-tabs").forEach(tabs => tabs.addEventListener("click", viewHandler))', text)
+
+
+if __name__ == "__main__":
+    unittest.main()

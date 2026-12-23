@@ -101,7 +101,7 @@ const KIND_LABEL = {
   learned_term_add: "학습 검색어 추가", learned_term_remove: "학습 검색어 삭제",
   learned_term_keep: "학습 검색어 유지",
   safety_exclude: "안전 · 빼기", safety_edit: "안전 · 분야/구역", safety_join: "안전 · 합치기",
-  safety_split: "안전 · 나누기", safety_add: "안전 · 기사 추가",
+  safety_split: "안전 · 나누기", safety_add: "안전 · 기사 추가", safety_text: "안전 · 설명",
 };
 
 // 신규 이슈 탐색이 붙이는 유형. 화면에서 'plant' 를 그대로 보이면 관리자는
@@ -1914,7 +1914,7 @@ function entrySubject(entry) {
       side(entry.right_titles, entry.right_hashes)}`;
   }
   if (entry.hashes) {
-    const changed = [entry.field && safetyLabel(`field_${entry.field}`), entry.zone && safetyLabel(entry.zone)].filter(Boolean).join(" · ");
+    const changed = [entry.hide && "설명 숨김", (entry.lede || entry.story) && "설명 고침", entry.field && safetyLabel(`field_${entry.field}`), entry.zone && safetyLabel(entry.zone)].filter(Boolean).join(" · ");
     return `${entry.title || entry.hashes[0]}${changed ? ` → ${changed}` : ""}`;
   }
   if (entry.left_title || entry.right_title) {
@@ -1941,6 +1941,17 @@ function safetyIssue(issueId) {
 }
 
 function safetyHashes(issue) { return issue.articles.map(article => article.hash); }
+
+// 같은 사건의 앞선 설명 교정을 지운다 — 새 교정이 옛 교정과 겹치면 어느 쪽이 이기는지 알 수 없다.
+async function clearSafetyText(issue) {
+  const hashes = safetyHashes(issue);
+  try {
+    for (const old of entriesOf("safety_text").filter(entry => entry.hashes.some(hash => hashes.includes(hash)))) {
+      await api({ op: "delete", id: old.id });
+    }
+    return true;
+  } catch (error) { toast(String(error.message || error), "error"); return false; }
+}
 
 function safetyLabel(key) { return state.safety?.labels?.[key] || key; }
 
@@ -1972,6 +1983,14 @@ function safetyCard(issue) {
       ${joining ? `<button type="button" class="admin-mini primary" data-act="safety-join" data-issue="${id}">여기에 합치기</button>`
         : `<button type="button" class="admin-mini" data-act="safety-join-pick" data-issue="${id}">${state.safetyJoin ? "고르기 취소" : "합칠 사건으로 고르기"}</button>`}
     </div>
+    ${issue.story ? `<details><summary>설명 고치기</summary>
+      <form data-act="safety-text" data-issue="${id}">
+        <label class="admin-field"><span>목록 설명</span><textarea name="lede" rows="2" maxlength="200">${esc(issue.lede)}</textarea></label>
+        <label class="admin-field"><span>무슨 일이 있었나</span><textarea name="story" rows="6" maxlength="1500">${esc(issue.story)}</textarea></label>
+        <p class="admin-hint">본문을 고치면 자동으로 쓴 종합과 경과는 함께 내려갑니다.</p>
+        <button type="submit" class="admin-mini">고친 설명 저장</button>
+        <button type="button" class="admin-mini danger" data-act="safety-text-hide" data-issue="${id}">설명 숨기기</button>
+      </form></details>` : ""}
     ${issue.articles.length > 1 ? `<details><summary>기사 보기</summary>
       <form data-act="safety-split" data-issue="${id}"><ul class="admin-titles">${articles}</ul>
         <button type="submit" class="admin-mini">고른 기사 떼어 내기</button></form></details>` : ""}
@@ -2184,6 +2203,15 @@ async function onClick(event) {
     return;
   }
 
+  if (act === "safety-text-hide") {
+    const issue = safetyIssue(data.issue);
+    if (issue && await clearSafetyText(issue)) {
+      await submit({ op: "add", entry: { kind: "safety_text", hashes: safetyHashes(issue), title: issue.title, hide: true } },
+        "설명을 숨겼습니다 — 다음 수집부터 적용됩니다.");
+    }
+    return;
+  }
+
   if (act === "safety-join-pick") {
     state.safetyJoin = state.safetyJoin === data.issue ? "" : data.issue;
     renderSafety();
@@ -2315,6 +2343,20 @@ async function onSubmit(event) {
     } catch (error) { toast(String(error.message || error), "error"); return; }
     await submit({ op: "add", entry: { kind: "safety_edit", hashes, title: issue.title, field, zone } },
       "분야와 구역을 바꿨습니다 — 다음 수집부터 적용됩니다.");
+    return;
+  }
+
+  if (act === "safety-text") {
+    const issue = safetyIssue(form.dataset.issue);
+    if (!issue) return;
+    const lede = String(data.get("lede") || "").trim();
+    const story = String(data.get("story") || "").trim();
+    if (lede === issue.lede && story === issue.story) { toast("바뀐 글이 없습니다.", "error"); return; }
+    // 본문은 고쳤을 때만 보낸다(자동 종합이 함께 내려가므로). 앞서 고친 적이 있으면 그 글을 잃지 않게 다시 보낸다.
+    const hashes = safetyHashes(issue);
+    const before = entriesOf("safety_text").find(old => old.story && old.hashes.some(hash => hashes.includes(hash)));
+    const entry = { kind: "safety_text", hashes, title: issue.title, lede, story: before || story !== issue.story ? story : "" };
+    if (await clearSafetyText(issue)) await submit({ op: "add", entry }, "설명을 고쳤습니다 — 다음 수집부터 적용됩니다.");
     return;
   }
 
