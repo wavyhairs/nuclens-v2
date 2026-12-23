@@ -6,8 +6,9 @@ news_bot.main() 이 공론화 레인 뒤에 부른다. 메인 상태·큐는 읽
 Gemini 무료 한도
 ----------------
 이 레인은 메인 큐레이션과 같은 모델(하루 500회)을 쓴다. 아침 브리핑이 먼저이므로 레인은 **한도일(태평양 자정
-시작)마다 요청 수 상한**(DAILY_REQUESTS)을 두고, 넘친 기사는 이월한다. 실측 2026-12-23: 이 모델의 하루 사용량
-150~210회. 새 후보는 하루 약 190건(판정 20~25회)이라 상한 40 이면 넉넉하고, 더해도 한도의 절반이다.
+시작)마다 요청 수 상한**(DAILY_REQUESTS)을 두고, 넘친 기사는 이월한다. 실측 2026-12-20~22: 레인을 뺀 이 모델의
+하루 사용량은 104·211·154회다. 상한 120 을 다 써도 가장 바쁜 날 약 330회로 한도의 3분의 2다. 평소 쓰는 양은 하루
+약 30회(새 후보 190건 판정 20~25회 + 사건 설명)이고, 나머지는 사고로 기사가 몰리거나 밀린 날의 몫이다.
 
 판정을 아끼는 두 가지
   · 프리필터(제목에 사건 낱말이 있어야 통과)
@@ -32,8 +33,8 @@ ARCHIVE_DIR = Path(os.environ.get("SAFETY_ARCHIVE_DIR") or (BASE / "safety_archi
 STATE_FILE = Path(os.environ.get("SAFETY_STATE_FILE") or (BASE / "safety_state.json"))
 RECORD_VERSION = 1
 
-MAX_JUDGE_PER_RUN = int(os.environ.get("SAFETY_MAX_JUDGE") or 60)
-DAILY_REQUESTS = int(os.environ.get("SAFETY_DAILY_REQUESTS") or 40)
+MAX_JUDGE_PER_RUN = int(os.environ.get("SAFETY_MAX_JUDGE") or 100)
+DAILY_REQUESTS = int(os.environ.get("SAFETY_DAILY_REQUESTS") or 120)
 MAX_ATTEMPTS = 3
 WINDOW = timedelta(days=2)
 BACKLOG_TTL = timedelta(days=3)

@@ -184,6 +184,22 @@ class RunTests(unittest.TestCase):
     def test_budget_stops_everything(self):
         self.assertEqual((self.go(spend=lambda: False)["requests"], self.calls), (0, 0))
 
+    def test_long_waiting_events_get_a_turn_every_run(self):
+        """최근 사건이 계속 들어와도 오래 밀린 사건이 회차마다 처리된다(2026-12-24 11월 사건들이 뒤에 묶여 있었다)."""
+        days = [(datetime(2026, 12, 22) - timedelta(days=n)).date().isoformat() for n in range(12)]
+        groups = [[row(f"e{n:02}", f"사건 {n}", day)] for n, day in enumerate(days)]
+        order = [g[0]["hash"] for g in digest.plan(groups, digest.Store([]), NOW)]
+        self.assertEqual(order, ["e00", "e11", "e01", "e02", "e03", "e10", "e04", "e05", "e06", "e09", "e07", "e08"])
+        # 이미 설명이 있고 다시 쓸 차례인 사건은 오래 기다린 몫을 차지하지 않는다.
+        old = {"kind": "digest", "status": "ok", "v": digest.VERSION - 1, "at": "2026-12-12T00:00:00+00:00", "seen": ["e11"], "read": [{"hash": "e11"}]}
+        self.assertEqual([g[0]["hash"] for g in digest.plan(groups, digest.Store([old]), NOW)][:3], ["e00", "e10", "e01"])
+        self.assertEqual(len(digest.plan(groups, digest.Store([old]), NOW)), 12)
+
+    def test_one_request_always_reaches_the_long_waiting_slot(self):
+        self.assertLessEqual(digest.READ_LIMIT * 2, digest.ARTICLES_PER_CALL)
+        big = [[row(f"{n}-{i}", f"사건 {n}", "2026-12-20", publisher=f"매체{i}") for i in range(12)] for n in range(3)]
+        self.assertGreaterEqual(digest.take_chunk(big), 2)
+
     def test_split_event_drops_the_mixed_digest(self):
         self.go()
         store = digest.load(self.dir)
@@ -210,6 +226,18 @@ class WiringTests(unittest.TestCase):
         path.write_text(json.dumps({"entries": [{"id": "1", "kind": "safety_text", "hashes": ["h"], "hide": True},
                                                 {"id": "2", "kind": "safety_text", "hashes": ["k"], "story": "글"}]}), encoding="utf-8")
         self.assertEqual(admin_overrides.safety_corrections(path)["text"], {"h": {"hide": True}, "k": {"story": "글"}})
+
+    def test_limits_leave_the_briefing_its_share(self):
+        """레인을 뺀 하루 사용량은 많은 날 211회(2026-12-21), 무료 한도는 모델당 500회다."""
+        import safety_pipeline as pipe
+        self.assertLessEqual(pipe.DAILY_REQUESTS + 211, 500 * 0.7)
+        self.assertGreaterEqual(digest.RESERVE, 25)  # 하루 새 기사 약 190건을 판정할 몫
+        self.assertIn("SAFETY_LANE: 'off'", (ROOT / ".github/workflows/daily-brief.yml").read_text(encoding="utf-8"))
+
+    def test_waiting_note_does_not_promise_the_next_run(self):
+        text = (ROOT / "web/public/app.js").read_bytes().decode("utf-8")
+        self.assertIn("기사 본문 정리는 대기 중이며, 차례로 채웁니다.", text)
+        self.assertNotIn("다음 수집 때 순서대로 채웁니다", text)
 
     def test_inner_tabs_have_a_click_handler(self):
         """「안전」 안의 공론화 탭이 눌리지 않던 고장(2026-12-24)."""
