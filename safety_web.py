@@ -243,7 +243,8 @@ def digest_view(record: dict | None, fix: dict | None = None) -> dict | None:
             return {"status": "ok", "story": [fix["story"]], "lede": fix.get("lede") or "", "edited": True, "read": 0, "outlets": [],
                     "extra": [], "differs": [], "progress": [], "unknown": []}
         return {"status": "no_body"} if record and record.get("status") == "no_body" else None
-    style = safety_digest.plain_style
+    year = re.compile(rf"{str(record['at'])[:4]}년 (?=\d+월)")  # 올해 날짜에는 연도를 적지 않는다
+    style = lambda s: year.sub("", safety_digest.plain_style(safety_digest.clean(s, 2000)))  # noqa: E731
     names = [outlet(a["publisher"]) for a in record["read"]]
     said_by = lambda src: list(dict.fromkeys(names[n - 1] for n in src if 1 <= n <= len(names)))  # noqa: E731
     view = {

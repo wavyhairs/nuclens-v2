@@ -43,6 +43,26 @@ class GroundingTests(unittest.TestCase):
     def test_report_date_supplies_the_month(self):
         self.assertTrue(self.ok("12월 22일 정지했다.", "22일 정지했다", ["2026-12-22"]))
 
+    def test_dates_told_in_other_words_count(self):
+        for sentence, source, day in [
+            ("2025년 12월 11일에 붕괴했다.", "지난해 12월 11일 붕괴했다", "2026-12-12"), ("11월 26일 논의했다.", "전날 소위에서 논의했다", "2026-11-27"),
+            ("12월 7일 저녁 멈췄다.", "stopped on Monday evening", "2026-12-08"), ("작업자 15명이 노출됐다.", "Fifteen workers were exposed", "2026-12-08"),
+            ("경유 2,500리터가 샜다.", "2 500 litres de gazole", "2026-12-08"), ("오후 2시 52분께 불이 났다.", "14시 52분 화재", "2026-12-08"),
+            ("10월 29일 전북 정읍에서 피폭됐다.", "10 월 29 일 정읍", "2026-12-17")]:
+            self.assertTrue(self.ok(sentence, source, [day]), sentence)
+        self.assertFalse(self.ok("12월 9일에 멈췄다.", "stopped on Monday evening", ["2026-12-08"]))
+
+    def test_month_and_day_are_checked_together(self):
+        """12월 기사의 「지난달 20일」을 「10월 20일」로 쓴 오류 — 10과 20은 따로따로는 출처에 있었다."""
+        article = read("지난달 20일 추락했다. 10월 준공 예정이었다. 22일 압수수색했다", "2026-12-22")
+        out = normal({"story": ["10월 20일 추락했다.", "11월 20일 추락했다.", "12월 22일 압수수색했다."],
+                      "progress": [{"date": "2026-10-20", "text": "추락했다."}, {"date": "2026-11-20", "text": "추락했다."}]}, article)
+        self.assertEqual((out["story"], [p["date"] for p in out["progress"]]), (["11월 20일 추락했다.", "12월 22일 압수수색했다."], ["2026-11-20"]))
+        for source, day, pair in [("December 12 blast", "2026-12-13", (12, 12)), ("le 9 octobre 2026", "2026-11-30", (10, 9)),
+                                  ("２２日午前", "2026-11-25", (11, 22)), ("on Saturday", "2026-12-14", (12, 12)), ("2026. 11. 4. 전부개정", "2026-12-03", (11, 4)),
+                                  ("on the 26th of last month", "2026-12-02", (11, 26)), ("30일 사고", "2026-12-02", (11, 30))]:
+            self.assertIn(pair, digest.date_pairs(source, day), source)
+
     def test_relative_days_need_the_same_words_in_the_source(self):
         """시험에서 나온 오류 — 수출 예정일이 폭발 이틀 뒤인데 「이틀 전」이라고 썼다."""
         source = "the explosion occurred two days before 16 metric tons of explosives were scheduled for export"
@@ -89,6 +109,8 @@ class NormalizeTests(unittest.TestCase):
 
     def test_names_are_removed(self):
         self.assertEqual(digest.clean("회사는 조민수 사장을 선임했다."), "회사는 사장을 선임했다.")
+        self.assertEqual(digest.clean("노동부는 이해욱 DL그룹 회장 논란을 조사했다."), "노동부는 DL그룹 회장 논란을 조사했다.")
+        self.assertEqual(digest.clean("이번에 현대건설 대표가 사과했다."), "이번에 현대건설 대표가 사과했다.")
         self.assertEqual(digest.clean("하청사 대표와 조선소 소장이 사과했다."), "하청사 대표와 조선소 소장이 사과했다.")
 
     def test_foreign_articles_get_korean_lines(self):
