@@ -52,6 +52,18 @@ class GroundingTests(unittest.TestCase):
             self.assertTrue(self.ok(sentence, source, [day]), sentence)
         self.assertFalse(self.ok("12월 9일에 멈췄다.", "stopped on Monday evening", ["2026-12-08"]))
 
+    def test_joined_events_keep_the_fuller_description(self):
+        """두 사건이 합쳐지면 나중에 쓴 한 건짜리가 아니라 기사를 더 많이 본 설명을 쓴다."""
+        full = {"kind": "digest", "status": "ok", "at": "2026-12-23T16:25:13+00:00", "seen": ["a"], "read": [{"hash": "a"}, {"hash": "b"}, {"hash": "c"}]}
+        thin = {"kind": "digest", "status": "ok", "at": "2026-12-23T16:34:54+00:00", "seen": ["d"], "read": [{"hash": "d"}]}
+        again = {**full, "at": "2026-12-23T17:00:00+00:00"}
+        self.assertIs(digest.Store([full, thin]).find("abcd"), full)
+        self.assertIs(digest.Store([full, thin, again]).find("abcd"), again)
+        self.assertIs(digest.Store([full, thin]).find("d"), thin)
+        # 합친 뒤 새로 쓴 설명은 본문을 적게 읽었어도 이긴다(직접 판정한 기사를 모두 보았다).
+        fresh = {**thin, "at": "2026-12-24T12:00:00+00:00", "seen": ["a", "d"]}
+        self.assertIs(digest.Store([full, thin, fresh]).find("abcd"), fresh)
+
     def test_month_and_day_are_checked_together(self):
         """12월 기사의 「지난달 20일」을 「10월 20일」로 쓴 오류 — 10과 20은 따로따로는 출처에 있었다."""
         article = read("지난달 20일 추락했다. 10월 준공 예정이었다. 22일 압수수색했다", "2026-12-22")

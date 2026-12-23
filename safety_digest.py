@@ -95,12 +95,21 @@ class Store:
                 self.by_hash.setdefault(digest, []).append(record)
 
     def find(self, hashes: Iterable[str]) -> dict | None:
-        """이 사건의 설명. 읽은 기사가 **모두** 이 사건 안에 있어야 한다 — 관리자가 사건을 나누면 옛 설명은 버린다."""
+        """이 사건의 설명. 읽은 기사가 **모두** 이 사건 안에 있어야 한다 — 관리자가 사건을 나누면 옛 설명은 버린다.
+
+        갈라져 있던 두 사건이 합쳐지면 설명도 둘이 된다. 새 설명이 옛 설명의 기사를 다 보았으면 새 것을,
+        아니면 기사를 더 많이 본 쪽을 쓴다 — 나중에 쓴 한 건짜리가
+        여섯 건짜리를 밀어내고 틀린 사고일을 보였다(2026-12-24 가시와자키).
+        """
         own = set(hashes)
         found = {id(r): r for h in own for r in self.by_hash.get(h, ())}
         fits = [r for r in found.values() if {a["hash"] for a in r.get("read") or []} <= own]
         good = [r for r in fits if r.get("status") == "ok"]
-        return max(good or fits, key=lambda r: str(r.get("at") or ""), default=None)
+        seen = lambda r: set(r.get("seen") or [])  # noqa: E731
+        at = lambda r: str(r.get("at") or "")  # noqa: E731
+        pool = good or fits
+        live = [r for r in pool if not any(at(s) > at(r) and seen(r) <= seen(s) for s in pool)]
+        return max(live, key=lambda r: (len(seen(r) | {a["hash"] for a in r.get("read") or []}), at(r)), default=None)
 
 
 def load(directory: Path | None = None) -> Store:
