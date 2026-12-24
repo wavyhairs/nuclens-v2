@@ -10829,234 +10829,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-20T00:46:03.741816+00:00",
-   "backlog_in": 0,
-   "deferred": 0,
-   "duplicate": 539,
-   "excluded": 1,
-   "failed": 0,
-   "feeds": {
-    "공론화·Google 기타 지역지": {
-     "fetched": 82,
-     "fresh": 82
-    },
-    "공론화·Google 사설": {
-     "fetched": 58,
-     "fresh": 58
-    },
-    "공론화·Google 에너지 전문지": {
-     "fetched": 100,
-     "fresh": 100
-    },
-    "공론화·Google 영남 지역지": {
-     "fetched": 9,
-     "fresh": 9
-    },
-    "공론화·Google 원전 공론화": {
-     "fetched": 51,
-     "fresh": 51
-    },
-    "공론화·Google 지역": {
-     "fetched": 3,
-     "fresh": 3
-    },
-    "공유 풀": {
-     "candidates": 1,
-     "fetched": 1035,
-     "fresh": 1035,
-     "judged": 1
-    },
-    "네이버 「경주 공론화」": {
-     "fetched": 100,
-     "fresh": 16,
-     "pages": 1,
-     "total": 8918
-    },
-    "네이버 「공론화위원회 원전」": {
-     "fetched": 300,
-     "fresh": 242,
-     "pages": 3,
-     "total": 23004
-    },
-    "네이버 「기고 원전 공론화」": {
-     "fetched": 100,
-     "fresh": 2,
-     "pages": 1,
-     "total": 442
-    },
-    "네이버 「기장 공론화」": {
-     "fetched": 100,
-     "fresh": 7,
-     "pages": 1,
-     "total": 2006
-    },
-    "네이버 「기후에너지환경부 공론화」": {
-     "fetched": 200,
-     "fresh": 197,
-     "pages": 2,
-     "total": 3953
-    },
-    "네이버 「사설 공론화 원전」": {
-     "fetched": 100,
-     "fresh": 29,
-     "pages": 1,
-     "total": 1293
-    },
-    "네이버 「사설 원전 공론화」": {
-     "fetched": 100,
-     "fresh": 29,
-     "pages": 1,
-     "total": 1293
-    },
-    "네이버 「삼척 공론화」": {
-     "fetched": 100,
-     "pages": 1,
-     "total": 1453
-    },
-    "네이버 「시론 공론화」": {
-     "fetched": 100,
-     "fresh": 2,
-     "pages": 1,
-     "total": 1136
-    },
-    "네이버 「시민참여단 원전」": {
-     "fetched": 200,
-     "fresh": 196,
-     "pages": 2,
-     "total": 5628
-    },
-    "네이버 「신규 원전 공론화」": {
-     "fetched": 200,
-     "fresh": 128,
-     "pages": 2,
-     "total": 7344
-    },
-    "네이버 「신규원전 공론화」": {
-     "fetched": 200,
-     "fresh": 128,
-     "pages": 2,
-     "total": 7344
-    },
-    "네이버 「영광 공론화」": {
-     "fetched": 100,
-     "fresh": 11,
-     "pages": 1,
-     "total": 3311
-    },
-    "네이버 「영덕 공론화」": {
-     "fetched": 100,
-     "fresh": 8,
-     "pages": 1,
-     "total": 1620
-    },
-    "네이버 「울진 공론화」": {
-     "fetched": 100,
-     "fresh": 4,
-     "pages": 1,
-     "total": 2498
-    },
-    "네이버 「원전 공론조사」": {
-     "fetched": 200,
-     "fresh": 105,
-     "pages": 2,
-     "total": 12907
-    },
-    "네이버 「원전 공론화 국회」": {
-     "fetched": 100,
-     "fresh": 75,
-     "pages": 1,
-     "total": 10680
-    },
-    "네이버 「원전 공론화 권고안」": {
-     "fetched": 200,
-     "fresh": 189,
-     "pages": 2,
-     "total": 4681
-    },
-    "네이버 「원전 공론화 반발」": {
-     "fetched": 100,
-     "fresh": 25,
-     "pages": 1,
-     "total": 4515
-    },
-    "네이버 「원전 공론화 의제」": {
-     "fetched": 100,
-     "fresh": 25,
-     "pages": 1,
-     "total": 1768
-    },
-    "네이버 「원전 공론화 주민」": {
-     "fetched": 100,
-     "fresh": 17,
-     "pages": 1,
-     "total": 10933
-    },
-    "네이버 「원전 공론화 지역」": {
-     "fetched": 100,
-     "fresh": 62,
-     "pages": 1,
-     "total": 15490
-    },
-    "네이버 「원전 공론화 환경단체」": {
-     "fetched": 100,
-     "fresh": 18,
-     "pages": 1,
-     "total": 2873
-    },
-    "네이버 「원전 공론화」": {
-     "fetched": 300,
-     "fresh": 270,
-     "pages": 3,
-     "total": 33414
-    },
-    "네이버 「원전 공론화위」": {
-     "fetched": 200,
-     "fresh": 133,
-     "pages": 2,
-     "total": 9336
-    },
-    "네이버 「원전 숙의」": {
-     "fetched": 200,
-     "fresh": 176,
-     "pages": 2,
-     "total": 6332
-    },
-    "네이버 「전기본 공론화」": {
-     "fetched": 200,
-     "fresh": 127,
-     "pages": 2,
-     "total": 1629
-    },
-    "네이버 「전력수급기본계획 공론화」": {
-     "fetched": 300,
-     "fresh": 233,
-     "pages": 3,
-     "total": 4537
-    },
-    "네이버 「칼럼 원전 공론화」": {
-     "fetched": 100,
-     "fresh": 3,
-     "pages": 1,
-     "total": 672
-    },
-    "이번 회차 대표": {
-     "fetched": 34,
-     "fresh": 34
-    },
-    "접힌 기사": {
-     "fetched": 26,
-     "fresh": 26
-    }
-   },
-   "guarded": 0,
-   "included": 0,
-   "inherited": 0,
-   "judged": 1,
-   "pool": 3855,
-   "prefilter_out": 1165,
-   "seen": 2150
-  },
-  {
    "at": "2026-12-20T03:45:19.438540+00:00",
    "backlog_in": 0,
    "deferred": 0,
@@ -19953,6 +19725,232 @@
    "pool": 2034,
    "prefilter_out": 1572,
    "seen": 296
+  },
+  {
+   "at": "2026-12-24T00:47:33.536011+00:00",
+   "backlog_in": 0,
+   "deferred": 0,
+   "duplicate": 203,
+   "excluded": 0,
+   "failed": 0,
+   "feeds": {
+    "공론화·Google 기타 지역지": {
+     "fetched": 21,
+     "fresh": 21
+    },
+    "공론화·Google 사설": {
+     "fetched": 17,
+     "fresh": 17
+    },
+    "공론화·Google 에너지 전문지": {
+     "fetched": 88,
+     "fresh": 88
+    },
+    "공론화·Google 영남 지역지": {
+     "fetched": 14,
+     "fresh": 14
+    },
+    "공론화·Google 원전 공론화": {
+     "fetched": 49,
+     "fresh": 49
+    },
+    "공론화·Google 지역": {
+     "fetched": 2,
+     "fresh": 2
+    },
+    "공유 풀": {
+     "fetched": 1424,
+     "fresh": 1424
+    },
+    "네이버 「경주 공론화」": {
+     "fetched": 100,
+     "fresh": 6,
+     "pages": 1,
+     "total": 8929
+    },
+    "네이버 「공론화위원회 원전」": {
+     "fetched": 100,
+     "fresh": 34,
+     "pages": 1,
+     "total": 23047
+    },
+    "네이버 「기고 원전 공론화」": {
+     "fetched": 100,
+     "fresh": 2,
+     "pages": 1,
+     "total": 445
+    },
+    "네이버 「기장 공론화」": {
+     "fetched": 100,
+     "fresh": 7,
+     "pages": 1,
+     "total": 2013
+    },
+    "네이버 「기후에너지환경부 공론화」": {
+     "fetched": 100,
+     "fresh": 24,
+     "pages": 1,
+     "total": 3986
+    },
+    "네이버 「사설 공론화 원전」": {
+     "fetched": 100,
+     "fresh": 2,
+     "pages": 1,
+     "total": 1298
+    },
+    "네이버 「사설 원전 공론화」": {
+     "fetched": 100,
+     "fresh": 2,
+     "pages": 1,
+     "total": 1298
+    },
+    "네이버 「삼척 공론화」": {
+     "fetched": 100,
+     "fresh": 1,
+     "pages": 1,
+     "total": 1454
+    },
+    "네이버 「시론 공론화」": {
+     "fetched": 100,
+     "pages": 1,
+     "total": 1136
+    },
+    "네이버 「시민참여단 원전」": {
+     "fetched": 100,
+     "fresh": 17,
+     "pages": 1,
+     "total": 5653
+    },
+    "네이버 「신규 원전 공론화」": {
+     "fetched": 100,
+     "fresh": 21,
+     "pages": 1,
+     "total": 7372
+    },
+    "네이버 「신규원전 공론화」": {
+     "fetched": 100,
+     "fresh": 21,
+     "pages": 1,
+     "total": 7372
+    },
+    "네이버 「영광 공론화」": {
+     "fetched": 100,
+     "fresh": 7,
+     "pages": 1,
+     "total": 3320
+    },
+    "네이버 「영덕 공론화」": {
+     "fetched": 100,
+     "fresh": 2,
+     "pages": 1,
+     "total": 1622
+    },
+    "네이버 「울진 공론화」": {
+     "fetched": 100,
+     "fresh": 7,
+     "pages": 1,
+     "total": 2505
+    },
+    "네이버 「원전 공론조사」": {
+     "fetched": 100,
+     "fresh": 13,
+     "pages": 1,
+     "total": 12926
+    },
+    "네이버 「원전 공론화 국회」": {
+     "fetched": 100,
+     "fresh": 15,
+     "pages": 1,
+     "total": 10699
+    },
+    "네이버 「원전 공론화 권고안」": {
+     "fetched": 100,
+     "fresh": 17,
+     "pages": 1,
+     "total": 4705
+    },
+    "네이버 「원전 공론화 반발」": {
+     "fetched": 100,
+     "fresh": 10,
+     "pages": 1,
+     "total": 4526
+    },
+    "네이버 「원전 공론화 의제」": {
+     "fetched": 100,
+     "fresh": 4,
+     "pages": 1,
+     "total": 1775
+    },
+    "네이버 「원전 공론화 주민」": {
+     "fetched": 100,
+     "fresh": 18,
+     "pages": 1,
+     "total": 10953
+    },
+    "네이버 「원전 공론화 지역」": {
+     "fetched": 100,
+     "fresh": 24,
+     "pages": 1,
+     "total": 15515
+    },
+    "네이버 「원전 공론화 환경단체」": {
+     "fetched": 100,
+     "fresh": 8,
+     "pages": 1,
+     "total": 2882
+    },
+    "네이버 「원전 공론화」": {
+     "fetched": 100,
+     "fresh": 45,
+     "pages": 1,
+     "total": 33472
+    },
+    "네이버 「원전 공론화위」": {
+     "fetched": 100,
+     "fresh": 17,
+     "pages": 1,
+     "total": 9359
+    },
+    "네이버 「원전 숙의」": {
+     "fetched": 100,
+     "fresh": 16,
+     "pages": 1,
+     "total": 6358
+    },
+    "네이버 「전기본 공론화」": {
+     "fetched": 100,
+     "fresh": 10,
+     "pages": 1,
+     "total": 1642
+    },
+    "네이버 「전력수급기본계획 공론화」": {
+     "fetched": 100,
+     "fresh": 23,
+     "pages": 1,
+     "total": 4566
+    },
+    "네이버 「칼럼 원전 공론화」": {
+     "fetched": 100,
+     "fresh": 6,
+     "pages": 1,
+     "total": 679
+    },
+    "이번 회차 대표": {
+     "fetched": 67,
+     "fresh": 67
+    },
+    "접힌 기사": {
+     "fetched": 50,
+     "fresh": 50
+    }
+   },
+   "guarded": 0,
+   "included": 0,
+   "inherited": 0,
+   "judged": 0,
+   "pool": 2111,
+   "prefilter_out": 1620,
+   "seen": 288
   }
  ]
 }
