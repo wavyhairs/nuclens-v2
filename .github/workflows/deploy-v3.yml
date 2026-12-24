@@ -1,0 +1,99 @@
+name: Deploy V3 (안전 전용 사이트)
+
+# V3 는 자료를 싣지 않는다 — 화면이 V2 의 /data 를 읽는다. 그래서 크롤마다 올릴 필요가 없고,
+# 화면 코드가 main 에서 바뀔 때만 올린다(tools/build_v3_site.py).
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "web/public/app.js"
+      - "web/public/style.css"
+      - "web/public/index.html"
+      - "web/public/fonts/**"
+      - "web/public/manifest.webmanifest"
+      - "web/public/_headers"
+      - "tools/build_v3_site.py"
+      - ".github/workflows/deploy-v3.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-v3
+  cancel-in-progress: false
+
+env:
+  V3_PROJECT: ${{ vars.CLOUDFLARE_PAGES_PROJECT_V3 || 'nuclens-v3' }}
+  DATA_ORIGIN: ${{ vars.SITE_URL || 'https://nuclens-v2.pages.dev' }}
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check V3 in a real browser
+        run: |
+          node --check web/public/app.js
+          python -m unittest tests.test_v3_site
+          node web/tests/v3_dom.mjs
+
+      # 프로젝트가 없으면 만든다. 주소는 짐작하지 않고 Cloudflare 가 준 값을 쓴다 —
+      # nuclens-v3.pages.dev 를 이미 누가 쓰고 있으면 뒤에 글자가 붙은 주소가 온다.
+      - name: Find or create the Pages project
+        id: project
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          api="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects"
+          ask() { curl -sS --max-time 30 -o project.json -w "%{http_code}" -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "$@"; }
+          code=$(ask "$api/$V3_PROJECT")
+          if [ "$code" = "404" ]; then
+            code=$(ask -X POST -H "Content-Type: application/json" "$api" \
+              --data "{\"name\":\"$V3_PROJECT\",\"production_branch\":\"main\"}")
+          fi
+          if [ "$code" != "200" ]; then
+            echo "::error::Pages 프로젝트 $V3_PROJECT 를 열지 못했다 (HTTP $code)"
+            python -c 'import json; print(json.load(open("project.json")).get("errors"))' || true
+            exit 1
+          fi
+          host=$(python -c 'import json; print(json.load(open("project.json"))["result"]["subdomain"])')
+          echo "site=https://$host" >> "$GITHUB_OUTPUT"
+          echo "V3 주소: https://$host" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Build V3
+        run: python tools/build_v3_site.py --site-url "${{ steps.project.outputs.site }}" --data-origin "$DATA_ORIGIN"
+
+      # wrangler 는 실행한 폴더의 functions/ 를 함께 올린다. 저장소 뿌리에서 돌리면 운영 콘솔 창구까지
+      # V3 에 생기므로 만든 폴더 안에서 올린다.
+      - name: Deploy to Cloudflare Pages
+        working-directory: web/_v3
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx --yes wrangler@4 pages deploy . --project-name="$V3_PROJECT" --branch=main --commit-dirty=true
+
+      # 새 프로젝트의 첫 주소는 열리기까지 몇 분 걸릴 수 있다.
+      - name: Smoke test live site
+        env:
+          SITE: ${{ steps.project.outputs.site }}
+        run: |
+          for i in $(seq 1 20); do
+            if curl -fsS --max-time 20 "$SITE/?cb=$i" -o live.html && grep -q 'data-edition="safety"' live.html \
+              && curl -fsS --max-time 20 "$SITE/app.js?cb=$i" -o live.js && cmp -s live.js web/_v3/app.js; then
+              echo "V3 확인: $SITE"; break
+            fi
+            [ "$i" = 20 ] && { echo "::error::$SITE 에 방금 올린 V3 가 안 보인다"; exit 1; }
+            sleep 15
+          done
+          curl -fsS --max-time 30 -D headers.txt -o /dev/null -H "Origin: $SITE" "$DATA_ORIGIN/data/safety_issues.json"
+          grep -qi '^access-control-allow-origin:' headers.txt || {
+            echo "::error::V2 자료를 다른 주소에서 읽을 수 없다 — V3 화면이 비게 된다"; exit 1; }

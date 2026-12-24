@@ -6618,13 +6618,18 @@ const state = {
 const location = {origin: 'https://nuclens-v2.pages.dev'};
 const dateLabel = v => v;
 const issueMaterialPack = issue => '# ' + issue.title;
+const isLaneIssueId = id => id.startsWith('sf-');
+const laneIssues = [{issue_id: 'sf-1', title: '안전 사건', last_seen: '2026-08-12'}];
+const catalogIssueById = id => laneIssues.find(issue => issue.issue_id === id);
 """
 
     def _pack(self, extra: str = "") -> str:
         script = (ROOT / "public" / "app.js").read_text(encoding="utf-8")
         fn = re.search(r"^function savedIssuesPack\(\) \{.*?^\}", script, re.S | re.M)
         self.assertTrue(fn, "savedIssuesPack 을 못 찾았다")
-        body = (self.STUBS + fn.group(0) + extra
+        live = re.search(r"^function savedLiveIssues\(\) \{.*?^\}", script, re.S | re.M)
+        self.assertTrue(live, "savedLiveIssues 를 못 찾았다")
+        body = (self.STUBS + live.group(0) + "\n" + fn.group(0) + extra
                 + "\nprocess.stdout.write(savedIssuesPack());")
         with tempfile.NamedTemporaryFile("w", suffix=".mjs", delete=False,
                                          encoding="utf-8") as handle:
@@ -6656,6 +6661,12 @@ const issueMaterialPack = issue => '# ' + issue.title;
         """조립만 한다 — 여기서 형식을 새로 지으면 단건 팩과 두 벌이 되고 갈라진다."""
         pack = self._pack()
         self.assertEqual(pack.split("\n---\n").__len__(), 2)
+
+    def test_lane_issues_are_gathered_too(self):
+        # 해외 AI·공론화·안전 기사는 state.issues 에 없다. 저장해 두고도 팩에서 빠졌다(2026-12-24).
+        pack = self._pack("\nstate.savedIds.add('sf-1');")
+        self.assertTrue(pack.startswith("# 저장한 이슈 3건"))
+        self.assertIn("01. 안전 사건", pack)
 
     def test_nothing_saved_means_nothing_copied(self):
         pack = self._pack("\nstate.savedIds = new Set();")
@@ -8302,11 +8313,13 @@ class ArchiveScopeTests(unittest.TestCase):
         self.assertIn(".archive-scope {", self.css)
 
     def test_the_default_is_the_tracked_list(self):
-        self.assertIn('archiveScope: "stories",', self.script)
+        # 안전 전용 판(V3)만 기본 범위가 다르다.
+        self.assertIn('const HOME_SCOPE = SAFETY_EDITION ? "safety" : "stories";', self.script)
+        self.assertIn('archiveScope: HOME_SCOPE,', self.script)
         # 해외 AI(2026-10-14)가 세 번째, 신규원전 공론화(2026-10-15)가 네 번째 범위다.
         # 모르는 값은 여전히 '추적 중인 이슈'로 떨어진다.
-        self.assertIn('state.archiveScope = ["all", "ai", "deliberation", "safety"].includes(params.get("as")) ? params.get("as") : "stories";', self.script)
-        self.assertIn('if (state.archiveScope !== "stories") params.set("as", state.archiveScope);', self.script)
+        self.assertIn('state.archiveScope = ["all", "ai", "deliberation", "safety"].includes(params.get("as")) ? params.get("as") : HOME_SCOPE;', self.script)
+        self.assertIn('if (state.archiveScope !== HOME_SCOPE) params.set("as", state.archiveScope);', self.script)
 
     def test_scope_is_the_first_gate_not_another_filter(self):
         """범위를 필터 뒤에 두면 '자격 없는 이슈에 필터를 건' 교집합이 된다."""
