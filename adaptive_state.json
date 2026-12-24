@@ -796,6 +796,14 @@
       "type": "plant",
       "until": "2026-12-04T18:41:38.538889+00:00"
     },
+    "산진해경제자유구역청": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-24T03:41:25.245381+00:00",
+      "term": "산진해경제자유구역청",
+      "type": "org",
+      "until": "2027-01-07T03:41:25.245381+00:00"
+    },
     "선출전국": {
       "new_articles": 3,
       "reason": "기간 만료",
@@ -1444,6 +1452,14 @@
       "type": "org",
       "until": "2026-12-26T15:41:36.308253+00:00"
     },
+    "해양수산부": {
+      "new_articles": 0,
+      "reason": "기간 만료",
+      "retired_at": "2026-12-24T03:41:25.245381+00:00",
+      "term": "해양수산부",
+      "type": "org",
+      "until": "2027-01-07T03:41:25.245381+00:00"
+    },
     "행정원이탈": {
       "new_articles": 0,
       "reason": "성과 없음",
@@ -1682,54 +1698,6 @@
       "yields": 1,
       "zero_streak": 2
     },
-    "산진해경제자유구역청": {
-      "articles": 5,
-      "created_at": "2026-12-23T00:41:53.026869+00:00",
-      "domains": [
-        "sedaily.com",
-        "gndomin.com",
-        "industrynews.co.kr",
-        "newstown.co.kr",
-        "sentv.co.kr"
-      ],
-      "evidence": [
-        {
-          "domain": "sedaily.com",
-          "hash": "346410f76e63a1ab",
-          "importance": "nice_to_know",
-          "title": "부산진해경자청, 산업시설용지 공급가격 차등제 도입 추진"
-        },
-        {
-          "domain": "gndomin.com",
-          "hash": "0031ef0d7ae77775",
-          "importance": "nice_to_know",
-          "title": "부산진해경자청, 데이터센터 옥외 발전기 규제 개선 추진"
-        },
-        {
-          "domain": "industrynews.co.kr",
-          "hash": "4b8a86efff335e1b",
-          "importance": "nice_to_know",
-          "title": "부산진해경자청, 데이터센터 비상발전기 용적률 산정 제외 추진"
-        }
-      ],
-      "expires_at": "2026-12-24T00:41:53.026869+00:00",
-      "importance": "nice_to_know",
-      "last_result_count": 0,
-      "last_run": "2026-12-23T21:41:59.120989+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-23T21:41:55.327431+00:00",
-      "queries_run": 2,
-      "query": "산진해경제자유구역청 원자력",
-      "score": 3.4,
-      "status": "tracking",
-      "term": "산진해경제자유구역청",
-      "ttl_hours": 24,
-      "type": "org",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
-    },
     "정부가보르셀레": {
       "articles": 2,
       "created_at": "2026-12-23T16:26:30.269257+00:00",
@@ -1938,45 +1906,6 @@
       ],
       "yields": 1,
       "zero_streak": 0
-    },
-    "해양수산부": {
-      "articles": 2,
-      "created_at": "2026-12-23T00:41:53.026869+00:00",
-      "domains": [
-        "fnnews.com",
-        "newsis.com"
-      ],
-      "evidence": [
-        {
-          "domain": "fnnews.com",
-          "hash": "e546e658faca94bd",
-          "importance": "must_read",
-          "title": "해수부·원안위, 해양 SMR 안전 규제 체계 구축 협력"
-        },
-        {
-          "domain": "newsis.com",
-          "hash": "32b49087ae3deb34",
-          "importance": "nice_to_know",
-          "title": "해수부·원안위, 12월 23일 해양 SMR 시스템 업무협약 체결"
-        }
-      ],
-      "expires_at": "2026-12-24T00:41:53.026869+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-23T21:41:59.120989+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-23T21:41:55.327431+00:00",
-      "queries_run": 2,
-      "query": "해양수산부 원자력",
-      "score": 3.7,
-      "status": "tracking",
-      "term": "해양수산부",
-      "ttl_hours": 24,
-      "type": "org",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
     }
   },
   "version": 1
