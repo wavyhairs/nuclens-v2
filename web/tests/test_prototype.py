@@ -2485,7 +2485,8 @@ class GeneratedDataTests(unittest.TestCase):
         self.assertIn('href="/style.css"', root_html)
         self.assertIn('src="/app.js"', root_html)
         self.assertIn('dataBase: "/data"', script)
-        self.assertIn('fetch(`/data/${name}`', script)
+        # DATA_ORIGIN 은 V2 에서 빈 값이다(안전 전용 V3 만 V2 주소를 쓴다).
+        self.assertIn('fetch(`${DATA_ORIGIN}/data/${name}`', script)
         self.assertIn("new URL(issuePath(issueId), location.origin)", script)
         for issue in issues:
             page = issue_root / issue["issue_id"] / "index.html"
