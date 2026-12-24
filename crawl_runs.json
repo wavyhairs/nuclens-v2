@@ -2294,12 +2294,13 @@
       "attempt_id": "51671414273",
       "attempts": 1,
       "claimed_at": "2026-12-24T21:38:14.132093Z",
-      "finished_at": null,
+      "finished_at": "2026-12-24T21:47:29.871612Z",
       "event_name": "workflow_dispatch",
       "trigger_source": "backup_watchdog",
       "trigger_state": "schedule_missing_recovery",
-      "status": "running",
-      "new_article_count": null
+      "status": "success_with_articles",
+      "new_article_count": 14,
+      "collect_outcome": "success"
     }
   }
 }
