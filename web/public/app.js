@@ -96,6 +96,19 @@ const COUNTRY_MAP_LABELS = [
 ];
 
 const OFFICIAL_HINTS = ["go.kr", "khnp", "kaeri", "iaea.org", "energy.gov", "nrc.gov"];
+// ── 판(edition) ──
+// 화면 코드는 하나다. 안전 전용 사이트(V3)는 tools/build_v3_site.py 가 index.html 에
+// data-edition="safety" 를 찍어 만든다. V3 는 자료를 따로 짓지 않고 이 사이트의 /data 를 읽는다
+// (Pages 가 Access-Control-Allow-Origin: * 를 붙인다). 그래서 V3 는 화면 코드가 바뀔 때만 다시 올린다.
+//
+// index.html 의 nuclens-safety-site 에 V3 주소를 적으면 이 사이트는 산업·원자력안전 화면을 내리고
+// 「안전」 메뉴를 「신규원전 공론화」로 되돌린다. 비우면 지금처럼 여기서도 보인다.
+const SAFETY_EDITION = document.documentElement?.dataset?.edition === "safety";
+const siteMeta = name => (document.querySelector(`meta[name="${name}"]`)?.content || "").trim().replace(/\/+$/, "");
+const DATA_ORIGIN = SAFETY_EDITION ? siteMeta("nuclens-data-origin") : "";
+const SAFETY_SITE = SAFETY_EDITION ? "" : siteMeta("nuclens-safety-site");
+const HOME_VIEW = SAFETY_EDITION ? "safety" : "news";
+const HOME_SCOPE = SAFETY_EDITION ? "safety" : "stories";
 const VIEW_IDS = ["news", "safety", "deliberation", "ai", "trend", "search", "longterm", "report"];
 const ISSUE_ROUTE = /^\/issue\/([^/]+)\/?$/;
 const BRIEF_ROUTE = /^\/brief\/(\d{4}-\d{2}-\d{2})\/?$/;
@@ -120,12 +133,12 @@ const state = {
   news: [], briefings: [], issues: [], trend: null, insights: null, meta: null,
   pubs: null, pubsOrg: "전체", scraps: null,
   manifest: null, systemStatus: null, dataBase: "/data",
-  briefingDate: "", region: "전체", topic: "전체", view: "news",
+  briefingDate: "", region: "전체", topic: "전체", view: HOME_VIEW,
   issueSort: "importance", issueView: "card", issueId: "", railIssueId: "",
   agendas: null, precedents: null, agendaId: "",
   threads: null, threadId: "", longTermSort: "recent", longTermLimit: 20,
   archiveQuery: "", archiveRegion: "전체", archiveTopic: "전체", archiveDomain: "",
-  archiveScope: "stories",
+  archiveScope: HOME_SCOPE,
   archivePeriod: "all", archiveVerification: "전체", archiveSort: "updated", archiveLimit: 20,
   archiveEntity: "", entities: null,
   period: "7", keywordSort: "mentions", audioMode: "fast", audioFailures: new Set(), savedIds: new Set(), savedMeta: {}, follows: new Set(), followSeen: {},
@@ -176,6 +189,17 @@ function issuePath(issueId) {
   return `/issue/${encodeURIComponent(issueId)}`;
 }
 
+// 남에게 건네는 상세 주소. 레인 이슈(해외 AI·공론화·안전)에는 /issue/<id>/ 정적 페이지가 없어
+// 그 경로를 주면 404 다 — 화면 주소에 issue 를 실어 연다.
+function issueLink(issueId) {
+  if (!isLaneIssueId(issueId)) return new URL(issuePath(issueId), location.origin).href;
+  const view = isAiIssueId(issueId) ? "ai" : isDlIssueId(issueId) ? "deliberation" : "safety";
+  const params = new URLSearchParams();
+  if (view !== HOME_VIEW) params.set("view", view);
+  params.set("issue", issueId);
+  return `${location.origin}/?${params}`;
+}
+
 function briefDateFromLocation() {
   return location.pathname.match(BRIEF_ROUTE)?.[1] || "";
 }
@@ -185,7 +209,7 @@ function briefPath(briefingDate) {
 }
 
 async function loadJSON(name) {
-  const response = await fetch(`${state.dataBase}/${name}`, { cache: "no-cache" });
+  const response = await fetch(`${DATA_ORIGIN}${state.dataBase}/${name}`, { cache: "no-cache" });
   if (!response.ok) throw new Error(`${name} ${response.status}`);
   const ctype = response.headers.get("content-type") || "";
   if (!ctype.includes("json")) throw new Error(`${name} 응답이 JSON이 아님`);
@@ -193,7 +217,7 @@ async function loadJSON(name) {
 }
 
 async function loadRootJSON(name, optional = false) {
-  const response = await fetch(`/data/${name}`, { cache: "no-cache" });
+  const response = await fetch(`${DATA_ORIGIN}/data/${name}`, { cache: "no-cache" });
   if (!response.ok) {
     if (optional) return null;
     throw new Error(`${name} ${response.status}`);
@@ -717,12 +741,24 @@ function migrateSavedIds(savedIds, savedMeta, aliases, liveIds) {
   return { ids, meta, moved };
 }
 
+// 저장·공유·최근 본 이슈가 함께 쓰는 조회. 레인 이슈는 state.issues 에 없어서, 거기서만 찾으면
+// 저장 목록에 「제목을 알 수 없는 이슈」로 서고 공유 단추는 아무 일도 하지 않는다.
+function catalogIssueById(issueId) {
+  if (isLaneIssueId(issueId)) return currentIssueById(issueId);
+  return state.issues.find(issue => issue.issue_id === issueId) || null;
+}
+
+function savedLiveIssues() {
+  const lanes = [...state.savedIds].filter(isLaneIssueId).map(catalogIssueById).filter(Boolean);
+  return [...state.issues.filter(issue => state.savedIds.has(issue.issue_id)), ...lanes];
+}
+
 function persistSaved() {
   try {
     localStorage.setItem("nuclens-saved-issues", JSON.stringify([...state.savedIds]));
     const meta = {};
     state.savedIds.forEach(id => {
-      const issue = state.issues.find(item => item.issue_id === id);
+      const issue = catalogIssueById(id);
       meta[id] = issue
         ? { title: issue.title || "", last_seen: issue.last_seen || "" }
         : state.savedMeta?.[id] || { title: "", last_seen: "" };
@@ -855,7 +891,7 @@ function renderRecentIssues() {
   const panel = document.getElementById("recentPanel");
   if (!panel) return;
   const rows = loadRecentIssues()
-    .map(id => state.issues.find(issue => issue.issue_id === id))
+    .map(catalogIssueById)
     .filter(Boolean);
   panel.hidden = rows.length === 0;
   document.getElementById("recentIssueList").innerHTML = rows.map(issue => `<li>
@@ -926,21 +962,25 @@ function toggleSaved(issueId) {
   if (saved) state.savedIds.delete(issueId);
   else state.savedIds.add(issueId);
   persistSaved();
-  renderBriefing();
+  if (!SAFETY_EDITION) renderBriefing();
   renderArchiveSearch();
   renderSaved();
+  // 열려 있는 상세의 단추도 따라 바뀐다 — 「저장」인 채로 두면 다시 눌러 해제하게 된다.
+  document.querySelectorAll("#issueDialog [data-save-issue]").forEach(button => {
+    if (button.dataset.saveIssue === issueId) button.textContent = saved ? "저장" : "저장됨";
+  });
   showToast(saved ? "저장을 해제했습니다" : "이슈를 저장했습니다");
 }
 
 async function shareIssue(issueId) {
-  const issue = state.issues.find(item => item.issue_id === issueId)
+  const issue = catalogIssueById(issueId)
     || currentBriefing()?.issues.find(item => item.issue_id === issueId);
   if (!issue) return;
-  const url = new URL(issuePath(issueId), location.origin);
+  const url = issueLink(issueId);
   try {
-    if (navigator.share) await navigator.share({ title: issue.title, text: issue.title, url: url.href });
+    if (navigator.share) await navigator.share({ title: issue.title, text: issue.title, url });
     else {
-      await navigator.clipboard.writeText(url.href);
+      await navigator.clipboard.writeText(url);
       showToast("이슈 링크를 복사했습니다");
     }
   } catch (error) {
@@ -948,7 +988,39 @@ async function shareIssue(issueId) {
   }
 }
 
+// 안전 전용 판의 상태. 브리핑 발행이 아니라 **수집이 제때 돌았는가**만 말한다. 수집은 3시간마다다.
+const SAFETY_STALE_HOURS = 9;
+
+function renderSafetyStatus() {
+  const collectedAt = state.systemStatus?.collector_stamp || state.sf?.generated_at || state.meta?.generated_at;
+  const age = (Date.now() - new Date(collectedAt).getTime()) / 3600000;
+  const total = sfIssues().length;
+  const latest = sfRounds()[0];
+  let [status, lead, message] = ["ok", "정상", `마지막 수집 ${timeLabel(collectedAt)}`];
+  if (state.offline) [status, lead, message] = ["warning", "연결 끊김", "마지막으로 불러온 안전 소식을 보고 있습니다"];
+  else if (state.systemStatus?.state === "error") {
+    [status, lead, message] = ["error", "수집 오류", `마지막 수집 ${dateTimeLabel(collectedAt)} · 원인을 확인하고 있습니다`];
+  } else if (!(age <= SAFETY_STALE_HOURS)) {
+    [status, lead, message] = ["warning", "업데이트 지연", `마지막 수집 ${dateTimeLabel(collectedAt)}의 소식을 보고 있습니다`];
+  }
+  const strip = document.getElementById("systemStatus");
+  strip.className = `status-strip ${status}`;
+  strip.innerHTML = `<div class="wrap status-strip-inner"><span class="status-lead"><span class="status-dot" aria-hidden="true"></span><strong>${lead}</strong></span>${
+    message.split(" · ").map(part => `<span class="status-item">${esc(part)}</span>`).join("")}</div>`;
+  const header = document.getElementById("headerStatus");
+  header.className = `header-status ${status}`;
+  header.innerHTML = `<i aria-hidden="true"></i><span>${esc(timeLabel(collectedAt))} · 사건 ${total}</span>`;
+  header.setAttribute("aria-label", `데이터 상태 ${lead} · 마지막 수집 ${timeLabel(collectedAt)}`);
+  document.getElementById("footerStatus").textContent = `서비스 상태 ${lead} · 마지막 갱신 ${dateTimeLabel(collectedAt)}`;
+  const rows = [["상태", lead], ["마지막 수집", dateTimeLabel(collectedAt)],
+    ["최근 회차", latest ? `${dateLabel(latest.date)} · 사건 ${latest.issue_ids.length}건` : "—"],
+    ["모아 둔 사건", `${total}건`], ["갱신 주기", "3시간 간격"]];
+  document.getElementById("statusDialogContent").innerHTML = `<dl class="status-details">${
+    rows.map(([key, value]) => `<div><dt>${key}</dt><dd>${esc(value)}</dd></div>`).join("")}</dl>${status === "ok" ? "" : `<p>${esc(message)}</p>`}`;
+}
+
 function renderSystemStatus() {
+  if (SAFETY_EDITION) { renderSafetyStatus(); return; }
   const strip = document.getElementById("systemStatus");
   const header = document.getElementById("headerStatus");
   const footer = document.getElementById("footerStatus");
@@ -1041,7 +1113,7 @@ async function checkForNewGeneration() {
     const current = state.meta?.generated_at || "";
     if (meta?.generated_at && current && meta.generated_at > current && state.pendingGeneration !== meta.generated_at) {
       state.pendingGeneration = meta.generated_at;
-      showToast("새 브리핑이 추가됐습니다", "지금 보기", () => location.reload());
+      showToast(SAFETY_EDITION ? "새 안전 소식이 들어왔습니다" : "새 브리핑이 추가됐습니다", "지금 보기", () => location.reload());
       return;
     }
     const manifest = await loadRootJSON("manifest.json", true);
@@ -1049,7 +1121,7 @@ async function checkForNewGeneration() {
         && manifest.generation_id !== state.manifest.generation_id
         && state.pendingGeneration !== manifest.generation_id) {
       state.pendingGeneration = manifest.generation_id;
-      showToast("새 브리핑이 추가됐습니다", "지금 보기", () => location.reload());
+      showToast(SAFETY_EDITION ? "새 안전 소식이 들어왔습니다" : "새 브리핑이 추가됐습니다", "지금 보기", () => location.reload());
     }
   } catch {
     // 다음 확인 주기에서 다시 시도한다.
@@ -1061,7 +1133,7 @@ function syncUrl(mode = "replace") {
   if (state.briefingDate) params.set("date", state.briefingDate);
   if (state.region !== "전체") params.set("region", state.region);
   if (state.topic !== "전체") params.set("topic", state.topic);
-  if (state.view !== "news") params.set("view", state.view);
+  if (state.view !== HOME_VIEW) params.set("view", state.view);
   if (state.archiveQuery) params.set("q", state.archiveQuery);
   if (state.archiveEntity) params.set("ent", state.archiveEntity);
   if (state.agendaId) params.set("agenda", state.agendaId);
@@ -1081,7 +1153,7 @@ function syncUrl(mode = "replace") {
   if (state.archiveScope === "safety" && state.archiveField !== "all") params.set("af", state.archiveField);
   // AI·공론화·안전 이슈에는 /issue/<id>/ 정적 페이지가 없다 — 그 경로를 쓰면 새로고침이 404 다.
   if (state.issueId && isLaneIssueId(state.issueId)) params.set("issue", state.issueId);
-  if (state.archiveScope !== "stories") params.set("as", state.archiveScope);
+  if (state.archiveScope !== HOME_SCOPE) params.set("as", state.archiveScope);
   if (state.archiveRegion !== "전체") params.set("ar", state.archiveRegion);
   if (state.archiveTopic !== "전체") params.set("at", state.archiveTopic);
   if (state.archiveDomain) params.set("ad", state.archiveDomain);
@@ -1105,7 +1177,7 @@ function restoreUrlState() {
   if (["전체", "국내", "해외"].includes(requestedRegion)) state.region = requestedRegion;
   state.topic = params.get("topic") || "전체";
   const requestedView = ({ saved: "search", pubs: "report" })[params.get("view")] || params.get("view");
-  state.view = briefDateFromLocation() ? "news" : (VIEW_IDS.includes(requestedView) ? requestedView : "news");
+  state.view = briefDateFromLocation() ? "news" : (VIEW_IDS.includes(requestedView) ? requestedView : HOME_VIEW);
   state.issueId = issueIdFromLocation() || params.get("issue") || "";
   state.archiveQuery = normalizedSearch(params.get("q") || params.get("aq"));
   // ent 딥링크는 탐색 화면을 전제한다 — view 파라미터가 따로 없으면 그리로 간다.
@@ -1119,7 +1191,8 @@ function restoreUrlState() {
   state.threadId = resolveThreadId(params.get("th") || "");
   if (state.threadId && !params.get("view") && longTermReady()) state.view = "longterm";
   if (state.view === "longterm" && !longTermReady()) { state.view = "news"; state.threadId = ""; }
-  state.archiveScope = ["all", "ai", "deliberation", "safety"].includes(params.get("as")) ? params.get("as") : "stories";
+  state.archiveScope = ["all", "ai", "deliberation", "safety"].includes(params.get("as")) ? params.get("as") : HOME_SCOPE;
+  if (SAFETY_EDITION) state.archiveScope = HOME_SCOPE;
   state.archiveField = SF_FIELDS.includes(params.get("af")) ? params.get("af") : "all";
   state.sfDate = params.get("sd") || "";
   state.sfSpan = params.get("sw") === "1" ? "week" : (state.sfDate ? "day" : "");
@@ -2706,6 +2779,7 @@ function archiveIssueMatches(issue) {
     .map(country => COUNTRY_LABELS[country] || country).join(" ");
   return matchesQuery([
     issue.title, issue.summary, issue.implication, issue.why_important, issue.region,
+    isSfIssueId(issue.issue_id) ? sfSearchText(issue) : "",
     ...(issue.tags || []), ...(issue.topics || []).map(topic => TOPIC_LABELS[topic] || topic),
     articleText, countryText,
   ].join(" "), state.archiveQuery);
@@ -2886,7 +2960,7 @@ async function restoreSavedFromAliases() {
 function renderSaved() {
   renderFollowPanel();
   renderRecentIssues();
-  const issues = state.issues.filter(issue => state.savedIds.has(issue.issue_id));
+  const issues = savedLiveIssues();
   const liveIds = new Set(issues.map(issue => issue.issue_id));
   // 재클러스터로 사라진 저장 — 먼저 원장 별칭으로 되살려 보고, 그래도 못 찾으면
   // 스냅샷 묘비로 남긴다(조용한 소실 금지).
@@ -3773,7 +3847,7 @@ function issueMaterialPack(issue) {
     });
     lines.push("");
   }
-  lines.push(`출처: Nuclens ${location.origin}${issuePath(issue.issue_id)}`);
+  lines.push(`출처: Nuclens ${issueLink(issue.issue_id)}`);
   return lines.join("\n");
 }
 
@@ -3809,8 +3883,7 @@ async function copyIssuePack(button, issueId) {
 // 조립만 한다 — 각 이슈의 본문은 issueMaterialPack 그대로다. 여기서 형식을
 // 새로 지으면 단건 팩과 두 벌이 되고 금방 갈라진다.
 function savedIssuesPack() {
-  const issues = state.issues
-    .filter(issue => state.savedIds.has(issue.issue_id))
+  const issues = savedLiveIssues()
     .sort((a, b) => String(b.last_seen).localeCompare(String(a.last_seen)));
   if (!issues.length) return "";
   const today = state.meta?.latest_briefing_date || "";
@@ -6203,12 +6276,26 @@ function syncSfChrome() {
     button.hidden = button.closest("#mainTabs, #mobileTabs") ? !(ready || dlReady()) : !ready;
   });
   document.querySelectorAll(".safety-tabs").forEach(tabs => { tabs.hidden = !(ready && dlReady()); });
+  // 산업·원자력안전 자료가 없으면(V3 로 옮겼거나 못 받았거나) 메뉴 안에는 공론화 하나뿐이다 — 이름도 그렇게 부른다.
+  if (!ready && dlReady()) {
+    document.querySelectorAll('#mainTabs [data-view="safety"]').forEach(button => { button.textContent = "신규원전 공론화"; });
+    document.querySelectorAll('#mobileTabs [data-view="safety"] span').forEach(label => { label.textContent = "공론화"; });
+  }
+  document.querySelectorAll('#archiveScope [data-scope="safety"]').forEach(button => { button.hidden = !ready; });
   if (!ready && state.view === "safety") switchView("safety");
 }
 
 function sfMarks(issue) {
   const fields = issue.field === "both" ? ["industrial", "nuclear"] : [issue.field];
   return fields.map(field => `<span class="sf-mark sf-${esc(field)}">${esc(sfLabel(`field_${field}`))}</span>`).join("");
+}
+
+// 제목·요약에 없는 장소, 회사, 작업, 사고 유형으로도 찾히게 한다.
+function sfSearchText(issue) {
+  const type = ["none", "other"].includes(issue.accident_type || "none") ? "" : sfLabel(issue.accident_type);
+  return [issue.place, issue.country, issue.operator, issue.contractor, issue.work_type, type,
+    ...(issue.field === "both" ? ["industrial", "nuclear"] : [issue.field]).map(field => sfLabel(`field_${field}`)),
+  ].filter(Boolean).join(" ");
 }
 
 function sfToll(issue) {
@@ -6416,6 +6503,7 @@ function renderArchiveField() {
 
 function switchView(view, updateUrl = true) {
   if (!VIEW_IDS.includes(view)) return;
+  if (SAFETY_EDITION && view !== "search") view = "safety";   // 안전 전용 판에는 화면이 둘뿐이다
   // 딥링크·뒤로가기로도 닫힌 화면에 들어갈 수 없다. 게이트는 크롬 한 군데가
   // 아니라 진입 경로 전부에 서 있어야 안전장치다.
   if (view === "longterm" && !longTermReady()) view = "news";
@@ -6566,14 +6654,15 @@ function searchHit(text, variants) {
 function searchIssuesQuick(variants, limit) {
   const scored = [];
   // 해외 AI 이슈도 같은 검색창에서 찾힌다(탐색 탭의 '해외 AI' 범위와 같은 데이터).
-  [...state.issues, ...aiIssues()].forEach(issue => {
+  (SAFETY_EDITION ? sfIssues() : [...state.issues, ...aiIssues()]).forEach(issue => {
     const title = searchNormalize(issue.title);
     let score = 0;
     if (variants.some(v => title === v)) score = SEARCH_SCORE.issueTitleExact;
     else if (variants.some(v => title.startsWith(v))) score = SEARCH_SCORE.issueTitleStart;
     else if (variants.some(v => title.includes(v))) score = SEARCH_SCORE.issueTitleHas;
     else if ((issue.tags || []).some(tag => searchHit(tag, variants))) score = SEARCH_SCORE.issueTagHas;
-    else if (searchHit(issue.summary, variants) || searchHit(issue.implication, variants)) score = SEARCH_SCORE.issueSummaryHas;
+    else if (searchHit(issue.summary, variants) || searchHit(issue.implication, variants)
+      || (SAFETY_EDITION && searchHit(sfSearchText(issue), variants))) score = SEARCH_SCORE.issueSummaryHas;
     if (score) scored.push({ score, issue });
   });
   scored.sort((a, b) => b.score - a.score || String(b.issue.last_seen).localeCompare(String(a.issue.last_seen)));
@@ -6696,7 +6785,7 @@ function renderSearchResults() {
   const groups = [];
   const issues = searchIssuesQuick(variants, perGroup);
   if (issues.length) {
-    groups.push(`<div class="search-group"><h3>이슈</h3>${issues.map(({ issue }) => searchOptionRow(
+    groups.push(`<div class="search-group"><h3>${SAFETY_EDITION ? "사건" : "이슈"}</h3>${issues.map(({ issue }) => searchOptionRow(
       `sr-${optionIndex++}`,
       `<span>${esc(issue.title)}</span><small>${esc(dateLabel(issue.last_seen))} · ${esc(issue.region || "")}</small>`,
       { "search-issue": issue.issue_id })).join("")}</div>`);
@@ -6709,12 +6798,13 @@ function renderSearchResults() {
       + `<small>${entity.issue_count ? `이슈 ${entity.issue_count}건` : "관련 이슈 없음"}</small>`,
       { "search-entity": entity.id })).join("")}</div>`);
   }
-  const topics = searchLabelChips(variants, TOPIC_LABELS, narrowScreen.matches ? 3 : 4);
+  // 주제·국가 칩은 브리핑 카탈로그의 분류다. 안전 사건에는 그 값이 없어 누르면 0건이 된다.
+  const topics = SAFETY_EDITION ? [] : searchLabelChips(variants, TOPIC_LABELS, narrowScreen.matches ? 3 : 4);
   if (topics.length) {
     groups.push(`<div class="search-group"><h3>주제</h3>${topics.map(([key, label]) => searchOptionRow(
       `sr-${optionIndex++}`, `<span>${esc(label)}</span>`, { "search-topic": key })).join("")}</div>`);
   }
-  const countries = searchLabelChips(variants, COUNTRY_LABELS, narrowScreen.matches ? 3 : 4);
+  const countries = SAFETY_EDITION ? [] : searchLabelChips(variants, COUNTRY_LABELS, narrowScreen.matches ? 3 : 4);
   if (countries.length) {
     groups.push(`<div class="search-group"><h3>국가</h3>${countries.map(([, label]) => searchOptionRow(
       `sr-${optionIndex++}`, `<span>${esc(label)}</span>`, { "search-country": label })).join("")}</div>`);
@@ -6729,8 +6819,8 @@ function renderSearchResults() {
       { "search-pub": item.url })).join("")}</div>`);
   }
   box.innerHTML = groups.length ? groups.join("") : `<div class="search-empty">
-    <p>조건에 맞는 결과가 없습니다 — 주제나 국가명으로 시작해 보세요.</p>
-    <div class="hub-chips">${["SMR", "계속운전", "미국"].map(word =>
+    <p>조건에 맞는 결과가 없습니다 — ${SAFETY_EDITION ? "사고 유형이나 발전소 이름으로" : "주제나 국가명으로"} 시작해 보세요.</p>
+    <div class="hub-chips">${(SAFETY_EDITION ? ["추락", "질식", "월성"] : ["SMR", "계속운전", "미국"]).map(word =>
     `<button type="button" class="hub-chip" data-search-starter="${esc(word)}">${esc(word)}</button>`).join("")}</div>
   </div>`;
   input.setAttribute("aria-expanded", String(groups.length > 0));
@@ -7513,7 +7603,7 @@ function renderLoadError(error) {
   strip.innerHTML = `<div class="wrap status-strip-inner"><span class="status-lead"><span class="status-dot" aria-hidden="true"></span><strong>${esc(lead)}</strong></span><span class="status-item">${
     willRetry ? `${Math.round(delay / 1000)}초 뒤 다시 시도합니다` : "'다시 시도'를 눌러 주세요"
   }</span></div>`;
-  renderFailureCopy(lead, "브리핑을 불러오지 못했습니다");
+  renderFailureCopy(lead, SAFETY_EDITION ? "안전 소식을 불러오지 못했습니다" : "브리핑을 불러오지 못했습니다");
   // 오류 화면은 목차 자리(#tocList)에 그린다 — 여기서 안 걷으면
   // 실패했는데 스켈레톤만 계속 도는 화면이 된다.
   document.body.classList.remove("booting");
@@ -7522,7 +7612,9 @@ function renderLoadError(error) {
   const guidance = willRetry
     ? `${Math.round(delay / 1000)}초 뒤 자동으로 다시 시도합니다.`
     : "자동 재시도를 5회 모두 실패했습니다. 아래 버튼으로 다시 시도해 주세요.";
-  document.getElementById("tocList").innerHTML = `<div class="error-state"><strong>데이터를 불러오지 못했습니다</strong><p>${guidance}</p><small>${esc(error.message)}</small><div><button type="button" id="retryInit">다시 시도</button><a href="mailto:policy174@naver.com">문의</a></div></div>`;
+  const failed = document.getElementById(SAFETY_EDITION ? "sfTocList" : "tocList");
+  if (SAFETY_EDITION) document.getElementById("sfLede").textContent = "";
+  failed.innerHTML = `<div class="error-state"><strong>데이터를 불러오지 못했습니다</strong><p>${guidance}</p><small>${esc(error.message)}</small><div><button type="button" id="retryInit">다시 시도</button><a href="mailto:policy174@naver.com">문의</a></div></div>`;
   document.getElementById("retryInit")?.addEventListener("click", () => { initRetryCount = 0; init(); });
   if (willRetry) initRetryTimer = window.setTimeout(init, delay);
 }
@@ -7565,7 +7657,8 @@ function loadFullData() {
       // 신규원전 공론화 탭도 부가 데이터 — 없으면 탭이 숨고 나머지는 산다.
       loadJSON("deliberation_issues.json").catch(() => null),
       // 산업·원자력안전 탭도 부가 데이터 — 없으면 「안전」 메뉴가 공론화 탭으로 열린다.
-      loadJSON("safety_issues.json").catch(() => null),
+      // V3 로 옮긴 뒤(SAFETY_SITE)에는 받지 않는다.
+      SAFETY_SITE ? null : loadJSON("safety_issues.json").catch(() => null),
     ]);
   }
   return fullDataRequest;
@@ -7618,6 +7711,25 @@ function assertDataContract() {
   }
 }
 
+// 안전 전용 판의 자료. 브리핑 묶음은 받지 않는다 — meta.json 과 안전 자료 두 개면 화면이 선다.
+// 여기서는 안전 자료가 본문이라, 없거나 모양이 다르면 숨기지 않고 실패로 알린다.
+const SAFETY_SCHEMA = "nuclens-safety-v1";
+
+async function loadSafetyEdition() {
+  [state.meta, state.sf] = await Promise.all([loadJSON("meta.json"), loadJSON("safety_issues.json")]);
+  if (state.sf?.schema !== SAFETY_SCHEMA) throw new Error(`안전 자료 형식이 다름: ${state.sf?.schema || "없음"}`);
+  if (!sfReady()) throw new Error("안전 자료가 비어 있음");
+}
+
+// 옮기기 전에 나간 안전 화면 주소를 V3 로 넘긴다.
+function movedToSafetySite() {
+  if (!SAFETY_SITE) return false;
+  const params = new URLSearchParams(location.search);
+  if (params.get("view") !== "safety" && params.get("as") !== "safety" && !isSfIssueId(params.get("issue"))) return false;
+  location.replace(`${SAFETY_SITE}/${location.search}`);
+  return true;
+}
+
 // 두 경로가 공유하는 준비. 화면을 그리기 전에 한 번만 돈다.
 function startBoot() {
   window.clearTimeout(initRetryTimer);
@@ -7626,8 +7738,38 @@ function startBoot() {
   loadFollows();
   const savedAudioMode = localStorage.getItem("nuclens-audio-mode");
   state.audioMode = ["fast", "expert"].includes(savedAudioMode) ? savedAudioMode : "fast";
-  state.briefingDate = state.meta.latest_briefing_date || state.briefings[0]?.date || "";
+  state.briefingDate = SAFETY_EDITION ? "" : state.meta.latest_briefing_date || state.briefings[0]?.date || "";
   restoreUrlState();
+}
+
+// 탐색 화면의 입력 칸을 주소에서 읽은 상태에 맞춘다.
+function syncArchiveControls() {
+  renderTopicSelects();
+  document.getElementById("archiveRegion").value = state.archiveRegion;
+  document.getElementById("archiveTopic").value = state.archiveTopic;
+  document.getElementById("archiveVerification").value = state.archiveVerification;
+  document.getElementById("globalSearch").value = state.archiveQuery;
+  setPressed(document.getElementById("archivePeriod"), document.querySelector(`#archivePeriod [data-period="${state.archivePeriod}"]`));
+  setPressed(document.getElementById("archiveScope"), document.querySelector(`#archiveScope [data-scope="${state.archiveScope}"]`));
+}
+
+function finishSafetyBoot() {
+  document.body.classList.remove("booting");
+  syncArchiveControls();
+  const issues = sfIssues();
+  const oldest = issues.reduce((date, issue) => (!date || issue.first_seen < date ? issue.first_seen : date), "");
+  document.getElementById("archiveCatalogMeta").textContent =
+    `사건 ${issues.length}건 · 기사 ${issues.reduce((sum, issue) => sum + (issue.article_count || 0), 0)}건 · ${dateLabel(oldest)}–${dateLabel(state.sf.latest_round)}`;
+  syncSfChrome();
+  renderSystemStatus();
+  renderArchiveSearch();
+  renderSaved();
+  switchView(state.view, false);
+  if (state.issueId) openIssueDialog(state.issueId, false);
+  syncUrl();
+  appReady = true;
+  initLoading = false;
+  if (!generationTimer) generationTimer = window.setInterval(checkForNewGeneration, 60000);
 }
 
 // 2단계가 도착한 뒤. 1단계가 이미 그린 화면은 **다시 그리지 않는다** — 다시
@@ -7638,13 +7780,7 @@ function finishBoot(painted) {
   for (const id of ["dateSel", "prevDay", "nextDay"]) {
     document.getElementById(id)?.removeAttribute("disabled");
   }
-  renderTopicSelects();
-  document.getElementById("archiveRegion").value = state.archiveRegion;
-  document.getElementById("archiveTopic").value = state.archiveTopic;
-  document.getElementById("archiveVerification").value = state.archiveVerification;
-  document.getElementById("globalSearch").value = state.archiveQuery;
-  setPressed(document.getElementById("archivePeriod"), document.querySelector(`#archivePeriod [data-period="${state.archivePeriod}"]`));
-  setPressed(document.getElementById("archiveScope"), document.querySelector(`#archiveScope [data-scope="${state.archiveScope}"]`));
+  syncArchiveControls();
   const firstIssueDate = state.issues.reduce((oldest, issue) => !oldest || issue.first_seen < oldest ? issue.first_seen : oldest, "");
   // 이슈 수와 원문 수는 다른 단위다. 한 숫자로 뭉치면 규모를 오해한다.
   const catalogArticles = state.issues.reduce((sum, issue) => sum + (issue.article_count || 0), 0);
@@ -7684,6 +7820,7 @@ function finishBoot(painted) {
 }
 
 async function init() {
+  if (movedToSafetySite()) return;
   if (!eventsBound) {
     bind();
     eventsBound = true;
@@ -7696,6 +7833,12 @@ async function init() {
   let painted = false;
   try {
     await initializeDataBase();
+    if (SAFETY_EDITION) {
+      await loadSafetyEdition();
+      startBoot();
+      finishSafetyBoot();
+      return;
+    }
     // today.json 이 없거나 깨진 세대에서도 사이트는 서야 한다 — 실패하면 조용히
     // 종전 경로로 떨어진다(빈 화면 사고 계약과 같은 어법).
     const [today, audio] = firstScreenPossible()
@@ -7729,4 +7872,4 @@ initializeTheme();
 init();
 // 첫 화면과 경쟁시키지 않는다 — 알림 버튼 하나 때문에 브리핑이 늦게 서면 안 된다.
 // 실패해도 아무 일도 일어나지 않아야 하므로 여기서 사슬을 끊는다.
-initPush().catch(() => {});
+if (!SAFETY_EDITION) initPush().catch(() => {});

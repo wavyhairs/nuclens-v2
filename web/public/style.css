@@ -4450,3 +4450,21 @@ button.agenda-head[aria-expanded="true"]::after { content: "▾"; }
 .trend-ai-bar { display: block; flex: 0 0 auto; height: 10px; background: var(--c-chart-1); border-radius: 0 var(--r-1) var(--r-1) 0; }
 .trend-ai-n { font-size: 13px; font-weight: 700; color: var(--c-text); font-variant-numeric: tabular-nums; }
 .trend-ai .brief-more { margin-top: var(--sp-3); }
+
+/* 메뉴가 일곱 개이고 그중 하나가 「신규원전 공론화」면 1280px 노트북에서 오른쪽 끝 단추가 잘린다.
+   메뉴 이름은 줄이지 않고 검색 칸을 돋보기로 접는다(이름은 aria-label 에 있다). */
+@media (min-width: 1101px) and (max-width: 1340px) {
+  html:not([data-edition="safety"]) .main-tabs { gap: 16px; }
+  html:not([data-edition="safety"]) .global-search-trigger { width: 44px; padding: 0; justify-content: center; }
+  html:not([data-edition="safety"]) .global-search-trigger :is(span, kbd) { display: none; }
+}
+/* 더 좁으면 1100px 이하와 같은 방법으로 줄인다 — 부제와 상태 글자를 뺀다. */
+@media (min-width: 1101px) and (max-width: 1260px) {
+  html:not([data-edition="safety"]) .topbar-inner { grid-template-columns: minmax(150px, 1fr) auto auto; gap: 14px; }
+  html:not([data-edition="safety"]) :is(.brand-copy small, .header-status) { display: none; }
+}
+
+/* ── 안전 전용 판(V3) ── 브리핑 카탈로그에만 있는 분류(대상·주제)와 범위 단추를 뺀다.
+   안전 사건에는 그 값이 없어 남겨 두면 눌러도 0건이다. */
+html[data-edition="safety"] :is(#exploreHub, #followPanel, #archiveScope, #search-saved .sec-no,
+  .archive-filters label:has(> #archiveTopic)) { display: none; }
