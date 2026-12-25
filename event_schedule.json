@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T00:51:36+09:00",
+ "generated_at": "2026-12-26T00:51:11+09:00",
  "events": [
   {
    "id": "of-17ee7a31368c",
@@ -127,7 +127,7 @@
  ],
  "last_checked": {
   "kns_notice": {
-   "at": "2026-12-25T00:51:36+09:00",
+   "at": "2026-12-26T00:51:11+09:00",
    "ok": true,
    "parsed": 1,
    "kept": 1,
@@ -135,7 +135,7 @@
    "dropped": {}
   },
   "kaif_notice": {
-   "at": "2026-12-25T00:51:36+09:00",
+   "at": "2026-12-26T00:51:11+09:00",
    "ok": true,
    "parsed": 7,
    "kept": 1,
@@ -146,7 +146,7 @@
    }
   },
   "kaif_calendar": {
-   "at": "2026-12-25T00:51:36+09:00",
+   "at": "2026-12-26T00:51:11+09:00",
    "ok": true,
    "parsed": 60,
    "kept": 36,
@@ -159,7 +159,7 @@
    }
   },
   "niftep_notice": {
-   "at": "2026-12-25T00:51:36+09:00",
+   "at": "2026-12-26T00:51:11+09:00",
    "ok": true,
    "parsed": 0,
    "kept": 0,
@@ -167,12 +167,17 @@
    "dropped": {}
   },
   "assembly_events": {
-   "at": "2026-12-25T00:51:36+09:00",
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.assembly.go.kr', port=443): Max retries exceeded with url: /portal/noti/seminar/scheduleSmn.do?menuNo=600102 (Caused by ConnectTimeoutError(<HTTPSConnecti"
+   "at": "2026-12-26T00:51:11+09:00",
+   "ok": true,
+   "parsed": 12,
+   "kept": 0,
+   "new": 0,
+   "dropped": {
+    "no_interest_match": 12
+   }
   },
   "kpx_notice": {
-   "at": "2026-12-25T00:51:36+09:00",
+   "at": "2026-12-26T00:51:11+09:00",
    "ok": true,
    "parsed": 20,
    "kept": 2,
