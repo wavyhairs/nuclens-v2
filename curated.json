@@ -1,1416 +1,4 @@
 {
-  "950821c5574d9c92": {
-    "features": {
-      "event_type": "market_signal",
-      "korea_relevance": 0,
-      "market_materiality": 2,
-      "policy_materiality": 1,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 0
-    },
-    "importance": "nice_to_know",
-    "section": "international",
-    "scope": "overseas",
-    "category": "시장",
-    "topics": [
-      "power_market",
-      "datacenter_ai"
-    ],
-    "countries": [
-      "US"
-    ],
-    "article_type": "news",
-    "title_kr": "텍사스 데이터센터 투자 계획 4조달러…전체 67%는 고객 미확보",
-    "summary": "텍사스주 데이터센터 전력망 연결 신청 시설 429곳 중 286곳이 고객을 확보하지 못한 것으로 나타났다.",
-    "detail": "",
-    "implication": "",
-    "why_important": "",
-    "why_short": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#데이터센터",
-      "#전력수요",
-      "#텍사스"
-    ],
-    "related_reports": [],
-    "event_date": "2026-12-11",
-    "event_date_type": "announcement",
-    "event_date_precision": "day",
-    "event_date_source": "article_text",
-    "topic_verdict": "on_topic",
-    "curation_status": "reviewed",
-    "curation_source": "gemini",
-    "cached_at": "2026-12-12T15:39:19.717519+00:00",
-    "title": "텍사스 데이터센터 투자 계획 4조달러…사업 3건 중 2건은 고객도 없어",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218378",
-    "feed": "정책",
-    "domain": "aitimes.com",
-    "matched": "데이터센터 전력",
-    "verified_evidence": {
-      "version": 2,
-      "article_hash": "950821c5574d9c92",
-      "source_components": {
-        "article_hash": "950821c5574d9c92",
-        "title": "b931e9ab29fb92121bea9c22a52d96bd8f0948a38a919d76f01dc4eed3798221",
-        "source_excerpt": "7498a511ff4247bf466206a3901f9706fd0dc5ca60fef5b0a38027a05ce13515",
-        "published_at": "2d3267ae9296e964f4c0c7eadaf32a7b818a62e38fa0b52bed0c5858e8ca860f"
-      },
-      "source_fingerprint": "734ab1760bc3268dd711fb57125b5f5e282fd63c1f914eda4bbb6c622184130b",
-      "entities": [],
-      "countries": [
-        "US"
-      ],
-      "topics": [
-        "fuel_supply",
-        "grid",
-        "reactor_operation",
-        "reactor_project"
-      ],
-      "stages": [
-        "approval",
-        "cancellation",
-        "completion",
-        "contract",
-        "review"
-      ],
-      "claims": [
-        "3건",
-        "2건",
-        "9일",
-        "5300조원",
-        "61%",
-        "11일",
-        "67%",
-        "24%",
-        "9%",
-        "2028년",
-        "8월",
-        "10월",
-        "177.4기",
-        "91.1gw",
-        "344개",
-        "11.2gw",
-        "18개"
-      ],
-      "quantities": {
-        "%": [
-          "24",
-          "61",
-          "67",
-          "9"
-        ],
-        "mw": [
-          "11200",
-          "177400",
-          "400",
-          "91100"
-        ],
-        "개": [
-          "18",
-          "344"
-        ],
-        "건": [
-          "2",
-          "3"
-        ],
-        "년": [
-          "2026",
-          "2028"
-        ],
-        "달러": [
-          "4000000000000"
-        ],
-        "월": [
-          "10",
-          "12",
-          "8"
-        ],
-        "일": [
-          "11",
-          "9"
-        ],
-        "조원": [
-          "5300"
-        ]
-      },
-      "quantity_rules": 3,
-      "verified_event_date": {
-        "value": "2026-12-11",
-        "type": "announcement",
-        "precision": "day",
-        "source": "article_text"
-      },
-      "manifest_fingerprint": "b922bbc4e05809df90e2adaead684332e7484155bf814d3ee4e588bc98527bbb"
-    },
-    "verified_source_components": {
-      "article_hash": "950821c5574d9c92",
-      "title": "b931e9ab29fb92121bea9c22a52d96bd8f0948a38a919d76f01dc4eed3798221",
-      "source_excerpt": "7498a511ff4247bf466206a3901f9706fd0dc5ca60fef5b0a38027a05ce13515",
-      "published_at": "2d3267ae9296e964f4c0c7eadaf32a7b818a62e38fa0b52bed0c5858e8ca860f"
-    },
-    "hash": "950821c5574d9c92",
-    "published_at": "2026-12-12T10:42:00+00:00"
-  },
-  "b9f7667658a7831d": {
-    "features": {
-      "event_type": "other",
-      "korea_relevance": 0,
-      "market_materiality": 1,
-      "policy_materiality": 0,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 0
-    },
-    "importance": "noise",
-    "section": "international",
-    "scope": "overseas",
-    "category": "기술",
-    "topics": [
-      "datacenter_ai"
-    ],
-    "countries": [
-      "JP"
-    ],
-    "article_type": "analysis",
-    "title_kr": "AI 데이터센터 전력 효율 위한 코패키지드 옵틱스(CPO) 기술 동향",
-    "summary": "AI 데이터센터의 데이터 전송 전력 소모를 줄이기 위해 광엔진을 칩 패키지 내부에 배치하는 CPO 기술이 주목받고 있다.",
-    "detail": "",
-    "implication": "",
-    "why_important": "",
-    "why_short": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#AI반도체",
-      "#데이터센터",
-      "#CPO"
-    ],
-    "related_reports": [],
-    "event_date": "2026-12-10",
-    "event_date_type": "occurrence",
-    "event_date_precision": "day",
-    "event_date_source": "article_text",
-    "topic_verdict": "on_topic",
-    "curation_status": "reviewed",
-    "curation_source": "gemini",
-    "cached_at": "2026-12-12T15:39:19.717519+00:00",
-    "title": "AI 반도체는 왜 빛으로 데이터를 주고받을까 -⑥",
-    "link": "https://www.mfgkr.com/news/articleView.html?idxno=28594",
-    "feed": "정책",
-    "domain": "mfgkr.com",
-    "matched": "데이터센터 전력",
-    "verified_evidence": {
-      "version": 2,
-      "article_hash": "b9f7667658a7831d",
-      "source_components": {
-        "article_hash": "b9f7667658a7831d",
-        "title": "d757e53c08b3b40981d17265ce858361dced420a01f0a89f860c0f2021d6657e",
-        "source_excerpt": "e07b52be75b838eb09f1ee35501320786bcb4e12c537df19b006e0ca6c577097",
-        "published_at": "748f6401f0a079fb7503baa74e17c6d60d9dfe2dced3bb82da6c47c4134d3cfe"
-      },
-      "source_fingerprint": "47a6bd88a2c361002d45752f09cbaa123704f988a6746f7a362b5100635b1af9",
-      "entities": [],
-      "countries": [],
-      "topics": [],
-      "stages": [
-        "approval"
-      ],
-      "claims": [
-        "2026년",
-        "12월",
-        "10일"
-      ],
-      "quantities": {
-        "년": [
-          "2026"
-        ],
-        "월": [
-          "12"
-        ],
-        "일": [
-          "10"
-        ]
-      },
-      "quantity_rules": 3,
-      "verified_event_date": {
-        "value": "2026-12-10",
-        "type": "occurrence",
-        "precision": "day",
-        "source": "article_text"
-      },
-      "manifest_fingerprint": "c641008fb372cd8dcd60371b0449b6bd1506beffbc389f4641b0f8b27ff16a35"
-    },
-    "verified_source_components": {
-      "article_hash": "b9f7667658a7831d",
-      "title": "d757e53c08b3b40981d17265ce858361dced420a01f0a89f860c0f2021d6657e",
-      "source_excerpt": "e07b52be75b838eb09f1ee35501320786bcb4e12c537df19b006e0ca6c577097",
-      "published_at": "748f6401f0a079fb7503baa74e17c6d60d9dfe2dced3bb82da6c47c4134d3cfe"
-    },
-    "hash": "b9f7667658a7831d",
-    "published_at": "2026-12-12T12:02:00+00:00"
-  },
-  "f0369e609358ad3d": {
-    "features": {
-      "event_type": "corporate_move",
-      "korea_relevance": 3,
-      "market_materiality": 1,
-      "policy_materiality": 1,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 0
-    },
-    "importance": "noise",
-    "section": "khnp",
-    "scope": "kr",
-    "category": "정책",
-    "topics": [],
-    "countries": [
-      "KR"
-    ],
-    "article_type": "corporate",
-    "title_kr": "한국수력원자력, 원전 공급망 금융지원 및 재난안전관리 협력 강화",
-    "summary": "한국수력원자력이 관계기관과 재난안전관리 협력을 강화하고 원전 공급망 기업의 금융 부담 완화를 지원한다.",
-    "detail": "",
-    "implication": "",
-    "why_important": "",
-    "why_short": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#한수원",
-      "#공급망",
-      "#금융지원"
-    ],
-    "related_reports": [],
-    "event_date": null,
-    "event_date_type": "unknown",
-    "event_date_precision": "unknown",
-    "event_date_source": "unknown",
-    "topic_verdict": "on_topic",
-    "curation_status": "reviewed",
-    "curation_source": "gemini",
-    "cached_at": "2026-12-12T15:39:19.717519+00:00",
-    "title": "한국수력원자력, 원전 공급망 금융지원 확대…재난안전관리 및 지역사회...",
-    "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2412336",
-    "feed": "정책",
-    "domain": "webeconomy.co.kr",
-    "matched": "한국수력원자력",
-    "verified_evidence": {
-      "version": 2,
-      "article_hash": "f0369e609358ad3d",
-      "source_components": {
-        "article_hash": "f0369e609358ad3d",
-        "title": "f61090c9432a500e3007b5da715ce0b9afe6cbad6f03bcf49344e8c70154de4d",
-        "source_excerpt": "d92cd651c77f73065d184f6a9a268eeaf14be3d0c2044f3de357e4ea13a85742",
-        "published_at": "f64c59d9105f80e9315181937ed29a9f2de52a92b0b6c528d28155a231985839"
-      },
-      "source_fingerprint": "51e66d75eb979575d20a7bf02e19966f9dc89ff5afe5d920a3a86a5eec882e5d",
-      "entities": [
-        "khnp"
-      ],
-      "countries": [
-        "KR"
-      ],
-      "topics": [
-        "reactor_project"
-      ],
-      "stages": [
-        "shutdown"
-      ],
-      "claims": [
-        "12일"
-      ],
-      "quantities": {
-        "일": [
-          "12"
-        ]
-      },
-      "quantity_rules": 3,
-      "manifest_fingerprint": "8d2d7ad8ad82e704d6601e1fe712de3597cc7f8d3899816669a335e018f5fff2"
-    },
-    "verified_source_components": {
-      "article_hash": "f0369e609358ad3d",
-      "title": "f61090c9432a500e3007b5da715ce0b9afe6cbad6f03bcf49344e8c70154de4d",
-      "source_excerpt": "d92cd651c77f73065d184f6a9a268eeaf14be3d0c2044f3de357e4ea13a85742",
-      "published_at": "f64c59d9105f80e9315181937ed29a9f2de52a92b0b6c528d28155a231985839"
-    },
-    "hash": "f0369e609358ad3d",
-    "published_at": "2026-12-12T12:42:00+00:00"
-  },
-  "f87af3d3a598b106": {
-    "features": {
-      "event_type": "opinion",
-      "korea_relevance": 2,
-      "market_materiality": 1,
-      "policy_materiality": 1,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 0
-    },
-    "importance": "noise",
-    "section": "domestic",
-    "scope": "kr",
-    "category": "시장",
-    "topics": [],
-    "countries": [
-      "KR"
-    ],
-    "article_type": "opinion",
-    "title_kr": "국산 AI 반도체 산업, 공공 구매 넘어 민간 시장 경쟁력 확보 필요",
-    "summary": "정부의 공공기관 구매 정책보다 민간 기업의 자발적인 반복 구매가 국산 AI 반도체의 실질적인 경쟁력 지표가 될 것이다.",
-    "detail": "",
-    "implication": "",
-    "why_important": "",
-    "why_short": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#AI반도체",
-      "#산업정책",
-      "#국산화"
-    ],
-    "related_reports": [],
-    "event_date": null,
-    "event_date_type": "unknown",
-    "event_date_precision": "unknown",
-    "event_date_source": "unknown",
-    "topic_verdict": "on_topic",
-    "curation_status": "reviewed",
-    "curation_source": "gemini",
-    "cached_at": "2026-12-12T15:39:19.717519+00:00",
-    "title": "[데스크칼럼] 리벨리온·퓨리오사AI, 진짜 승부는 두 번째 계약",
-    "link": "https://sateconomy.co.kr/news/view/1065615470279997",
-    "feed": "정책",
-    "domain": "sateconomy.co.kr",
-    "matched": "데이터센터 전력",
-    "verified_evidence": {
-      "version": 2,
-      "article_hash": "f87af3d3a598b106",
-      "source_components": {
-        "article_hash": "f87af3d3a598b106",
-        "title": "6c6664ad0ed8598716fc125cb522b81dcb01c5cff4d9e63aaa3e647c5da1cfb5",
-        "source_excerpt": "a726a731a89b9452c03013e06ef56e5429c41b72e257a506511c2f5b616b87a2",
-        "published_at": "6f2c9c7ed96eb446ea7fa34a6f8d4993b96a77a07aae1e7a3c540c0d6a6fe476"
-      },
-      "source_fingerprint": "ac9435dc38e2b9389098d5dfdc618e4403d9f2864e9d19f37d01cf47ca30bcc9",
-      "entities": [],
-      "countries": [],
-      "topics": [
-        "reactor_operation",
-        "reactor_project"
-      ],
-      "stages": [
-        "approval",
-        "contract"
-      ],
-      "claims": [
-        "14.2%",
-        "7월",
-        "9일"
-      ],
-      "quantities": {
-        "%": [
-          "14.2"
-        ],
-        "월": [
-          "7"
-        ],
-        "일": [
-          "9"
-        ]
-      },
-      "quantity_rules": 3,
-      "manifest_fingerprint": "db471944f5e2d6e69c6744bb85558bf2c0a777c0b7037d1a9f6fbfb32610b8b0"
-    },
-    "verified_source_components": {
-      "article_hash": "f87af3d3a598b106",
-      "title": "6c6664ad0ed8598716fc125cb522b81dcb01c5cff4d9e63aaa3e647c5da1cfb5",
-      "source_excerpt": "a726a731a89b9452c03013e06ef56e5429c41b72e257a506511c2f5b616b87a2",
-      "published_at": "6f2c9c7ed96eb446ea7fa34a6f8d4993b96a77a07aae1e7a3c540c0d6a6fe476"
-    },
-    "hash": "f87af3d3a598b106",
-    "published_at": "2026-12-12T13:00:00+00:00"
-  },
-  "ac5cadf6c110ee41": {
-    "features": {
-      "event_type": "policy_decision",
-      "korea_relevance": 0,
-      "market_materiality": 1,
-      "policy_materiality": 1,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 0
-    },
-    "importance": "noise",
-    "section": "international",
-    "scope": "overseas",
-    "category": "정책",
-    "topics": [
-      "smr"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "article_type": "news",
-    "title_kr": "프랑스, 소형모듈원자로(SMR) 개발 및 도입 추진 동향",
-    "summary": "프랑스 정부가 대형 원전 건설과 병행하여 열 생산 등을 목적으로 하는 5개의 SMR 프로젝트를 추진하고 있다.",
-    "detail": "",
-    "implication": "",
-    "why_important": "",
-    "why_short": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#SMR",
-      "#프랑스",
-      "#원자력정책"
-    ],
-    "related_reports": [],
-    "event_date": null,
-    "event_date_type": "unknown",
-    "event_date_precision": "unknown",
-    "event_date_source": "unknown",
-    "topic_verdict": "on_topic",
-    "curation_status": "reviewed",
-    "curation_source": "gemini",
-    "cached_at": "2026-12-12T15:39:19.717519+00:00",
-    "title": "En France, la difficile course aux petits réacteurs nucléaires",
-    "link": "https://www.lemonde.fr/economie/article/2026/12/12/en-france-la-difficile-course-aux-petits-reacteurs-nucleaires_6821166_3234.html",
-    "feed": "정책",
-    "domain": "lemonde.fr",
-    "matched": "Le Monde 에너지",
-    "verified_evidence": {
-      "version": 2,
-      "article_hash": "ac5cadf6c110ee41",
-      "source_components": {
-        "article_hash": "ac5cadf6c110ee41",
-        "title": "5f8f8b21850283004bfabb641dbb1733ef5b9fb36ee2cd21933d7eed7eb99573",
-        "source_excerpt": "b1ae732ee793fd974888c19752efb117207cb8b04b56404e730cf5f22f389a83",
-        "published_at": "ef736389f9fa8f89de5e798560940c99e306a84227f89f807b0bc375d2ceeac0"
-      },
-      "source_fingerprint": "c50121e38161e71d95249777bc78ecb7135f402f777114113478b64c4224309f",
-      "entities": [],
-      "countries": [
-        "FR"
-      ],
-      "topics": [],
-      "stages": [],
-      "claims": [],
-      "quantities": {},
-      "quantity_rules": 3,
-      "manifest_fingerprint": "5c22e5d5226e583f001c42b141ed7b482fe404080823234e7dde6026df108abb"
-    },
-    "verified_source_components": {
-      "article_hash": "ac5cadf6c110ee41",
-      "title": "5f8f8b21850283004bfabb641dbb1733ef5b9fb36ee2cd21933d7eed7eb99573",
-      "source_excerpt": "b1ae732ee793fd974888c19752efb117207cb8b04b56404e730cf5f22f389a83",
-      "published_at": "ef736389f9fa8f89de5e798560940c99e306a84227f89f807b0bc375d2ceeac0"
-    },
-    "hash": "ac5cadf6c110ee41",
-    "published_at": "2026-12-12T13:00:20+00:00"
-  },
-  "70da7fc04ac4bed4": {
-    "features": {
-      "event_type": "corporate_move",
-      "korea_relevance": 0,
-      "market_materiality": 2,
-      "policy_materiality": 0,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 0
-    },
-    "importance": "nice_to_know",
-    "section": "international",
-    "scope": "overseas",
-    "category": "시장",
-    "topics": [
-      "datacenter_ai"
-    ],
-    "countries": [
-      "US"
-    ],
-    "article_type": "news",
-    "title_kr": "마이크론, AI 메모리 사업 영역 자율주행차 및 로봇으로 확대",
-    "summary": "마이크론이 데이터센터 중심의 AI 메모리 사업을 자율주행차와 로봇 등 피지컬 AI 분야로 확장하고 있다.",
-    "detail": "마이크론은 차량용 차세대 저전력 메모리인 LPDDR6 샘플을 업계 최초로 공급하며 자율주행차 및 로봇 시장 공략을 본격화했다. 데이터센터에 집중된 AI 반도체 수요가 물리적 기기로 확산됨에 따라 포트폴리오를 다변화하려는 전략이다. 자동차 및 임베디드 사업 부문의 최근 분기 매출은 전년 동기 대비 4배 이상 증가했다.",
-    "implication": "",
-    "why_important": "",
-    "why_short": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#마이크론",
-      "#AI메모리",
-      "#자율주행"
-    ],
-    "related_reports": [],
-    "event_date": null,
-    "event_date_type": "unknown",
-    "event_date_precision": "unknown",
-    "event_date_source": "unknown",
-    "topic_verdict": "adjacent",
-    "curation_status": "reviewed",
-    "curation_source": "gemini",
-    "cached_at": "2026-12-12T15:39:19.717519+00:00",
-    "title": "마이크론, AI 메모리 시장 영토 확장…데이터센터 넘어 차세대 수요 공...",
-    "link": "https://www.jemin.com/news/articleView.html?idxno=851464",
-    "feed": "정책",
-    "domain": "jemin.com",
-    "matched": "데이터센터 전력",
-    "verified_evidence": {
-      "version": 2,
-      "article_hash": "70da7fc04ac4bed4",
-      "source_components": {
-        "article_hash": "70da7fc04ac4bed4",
-        "title": "f6e199ff74c9ce0f8cb610baa8296a255496b2e8bc64781799fbf77810dbec1b",
-        "source_excerpt": "0763bcdf7f3f7184e7df2a283a730f857b9529a48538046cd1536036a1c667ef",
-        "published_at": "2c2a758c0a3f49fc295a13acde7521d12756c7df72b0b1dbd5bf09c3823958ff"
-      },
-      "source_fingerprint": "14297a3fb5bb0a16a5335cb51f2c4476d016ac3b4551a2fc653f1c5fcd4f0bec",
-      "entities": [],
-      "countries": [
-        "US"
-      ],
-      "topics": [
-        "reactor_operation",
-        "reactor_project"
-      ],
-      "stages": [
-        "approval",
-        "review"
-      ],
-      "claims": [
-        "68억2000만달러",
-        "11일",
-        "10월",
-        "352억달러",
-        "6.6%",
-        "756.75달러",
-        "4.1%",
-        "17일"
-      ],
-      "quantities": {
-        "%": [
-          "4.1",
-          "6.6"
-        ],
-        "달러": [
-          "35200000000",
-          "6820000000",
-          "756.75"
-        ],
-        "월": [
-          "10"
-        ],
-        "일": [
-          "11",
-          "17"
-        ]
-      },
-      "quantity_rules": 3,
-      "manifest_fingerprint": "0fffadfec2ba367bd6f6f7d883a9327a9b175ba658c775780bdf194b9ddb8a49"
-    },
-    "verified_source_components": {
-      "article_hash": "70da7fc04ac4bed4",
-      "title": "f6e199ff74c9ce0f8cb610baa8296a255496b2e8bc64781799fbf77810dbec1b",
-      "source_excerpt": "0763bcdf7f3f7184e7df2a283a730f857b9529a48538046cd1536036a1c667ef",
-      "published_at": "2c2a758c0a3f49fc295a13acde7521d12756c7df72b0b1dbd5bf09c3823958ff"
-    },
-    "hash": "70da7fc04ac4bed4",
-    "published_at": "2026-12-12T13:04:00+00:00"
-  },
-  "d457cbc250e71017": {
-    "features": {
-      "event_type": "market_signal",
-      "korea_relevance": 0,
-      "market_materiality": 2,
-      "policy_materiality": 0,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 0
-    },
-    "importance": "nice_to_know",
-    "section": "international",
-    "scope": "overseas",
-    "category": "시장",
-    "topics": [
-      "finance",
-      "datacenter_ai"
-    ],
-    "countries": [
-      "US"
-    ],
-    "article_type": "analysis",
-    "title_kr": "버크셔해서웨이, 막대한 현금 자산 활용한 AI 인프라 투자 가능성",
-    "summary": "버크셔해서웨이가 보유한 3,500억 달러 규모의 현금 자산을 바탕으로 AI 인프라 및 에너지 사업 투자를 확대할 가능성이 제기되었다.",
-    "detail": "버크셔해서웨이는 알파벳 지분을 보유하고 있으며, 자회사 버크셔해서웨이에너지를 통해 AI 데이터센터 확충에 따른 전력 수요 증가의 수혜를 기대하고 있다. 배런스는 버크셔해서웨이가 자금 조달 부담이 커진 AI 산업에서 알파벳 등 주요 기업과 투자 협력을 강화할 가능성을 분석했다. 다만 이는 분석일 뿐 확정된 계약은 아니다.",
-    "implication": "AI 데이터센터 확충에 따른 전력 수요 증가가 에너지 기업의 자본 배분 전략에 직접적인 영향을 미치고 있다.",
-    "why_important": "",
-    "why_short": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#버크셔해서웨이",
-      "#AI투자",
-      "#에너지"
-    ],
-    "related_reports": [],
-    "event_date": null,
-    "event_date_type": "unknown",
-    "event_date_precision": "unknown",
-    "event_date_source": "unknown",
-    "topic_verdict": "on_topic",
-    "curation_status": "reviewed",
-    "curation_source": "gemini",
-    "cached_at": "2026-12-12T15:39:19.717519+00:00",
-    "title": "버크셔해서웨이, 막대한 현금 자산 어디로…알파벳과 AI 투자 협력 가능...",
-    "link": "https://www.jemin.com/news/articleView.html?idxno=851465",
-    "feed": "정책",
-    "domain": "jemin.com",
-    "matched": "데이터센터 전력",
-    "verified_evidence": {
-      "version": 2,
-      "article_hash": "d457cbc250e71017",
-      "source_components": {
-        "article_hash": "d457cbc250e71017",
-        "title": "ab69e5fdcd4f5ce5935761fed2f9320e6f730dc6524acdeec5122cd8866c4021",
-        "source_excerpt": "f9cf5b2bc0e07c1a578df106fd3fac7d773a362b1324f78a26f245f9aba204db",
-        "published_at": "c18cc75d0a77543ae6bc7175cfa5496411ade70d057ba526d29fd5bc311b7c52"
-      },
-      "source_fingerprint": "2444eb6ce56486d1d23ce8dba94bdff9d74d414e8f58ddc66a0568eb661752a7",
-      "entities": [],
-      "countries": [
-        "US"
-      ],
-      "topics": [],
-      "stages": [
-        "approval",
-        "review"
-      ],
-      "claims": [
-        "12일",
-        "3500억달러",
-        "6월",
-        "100억달러",
-        "378억달러",
-        "9월",
-        "2008년"
-      ],
-      "quantities": {
-        "년": [
-          "2008"
-        ],
-        "달러": [
-          "10000000000",
-          "350000000000",
-          "37800000000"
-        ],
-        "월": [
-          "6",
-          "9"
-        ],
-        "일": [
-          "12"
-        ]
-      },
-      "quantity_rules": 3,
-      "manifest_fingerprint": "388a905c7256a3ae02eb173a02898cce5d435c883d613bc7d916b3359d8c7ba8"
-    },
-    "verified_source_components": {
-      "article_hash": "d457cbc250e71017",
-      "title": "ab69e5fdcd4f5ce5935761fed2f9320e6f730dc6524acdeec5122cd8866c4021",
-      "source_excerpt": "f9cf5b2bc0e07c1a578df106fd3fac7d773a362b1324f78a26f245f9aba204db",
-      "published_at": "c18cc75d0a77543ae6bc7175cfa5496411ade70d057ba526d29fd5bc311b7c52"
-    },
-    "hash": "d457cbc250e71017",
-    "published_at": "2026-12-12T13:16:00+00:00"
-  },
-  "4774685f58c7b2bf": {
-    "features": {
-      "event_type": "market_signal",
-      "korea_relevance": 3,
-      "market_materiality": 2,
-      "policy_materiality": 1,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 0
-    },
-    "importance": "nice_to_know",
-    "section": "khnp",
-    "scope": "kr",
-    "category": "시장",
-    "topics": [
-      "newbuild"
-    ],
-    "countries": [
-      "KR",
-      "US"
-    ],
-    "article_type": "news",
-    "title_kr": "국내 건설사 해외 수주, 북미·아시아 비중 69%로 확대",
-    "summary": "올해 국내 건설사의 해외 수주가 중동 감소분을 북미·아시아 지역의 증가세로 상쇄하며 지역 다변화를 보였다.",
-    "detail": "올해 1~11월 북미·태평양 지역 수주액은 99억 2,200만 달러로 전년 동기 대비 75.4% 증가했으며, 아시아는 84억 4,200만 달러로 53.9% 늘었다. 반면 중동은 46.3% 감소했다. 지난해 체코 원전 수주에 따른 기저효과로 전체 수주액은 40.6% 감소했으나, 유럽을 제외한 지역의 합산 수주액은 증가했다. 현대건설의 미국 제철소 사업 등 산업시설 투자가 주요 동력으로 작용했다.",
-    "implication": "",
-    "why_important": "",
-    "why_short": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#해외건설",
-      "#수주",
-      "#북미"
-    ],
-    "related_reports": [],
-    "event_date": "2026-11-30",
-    "event_date_type": "deadline",
-    "event_date_precision": "day",
-    "event_date_source": "article_text",
-    "topic_verdict": "on_topic",
-    "curation_status": "reviewed",
-    "curation_source": "gemini",
-    "cached_at": "2026-12-12T15:39:19.717519+00:00",
-    "title": "K건설 해외수주, 북미·태평양·아시아 비중 69%…중동 감소분 상쇄",
-    "link": "https://sateconomy.co.kr/news/view/1065619101169373",
-    "feed": "정책",
-    "domain": "sateconomy.co.kr",
-    "matched": "한국수력원자력",
-    "verified_evidence": {
-      "version": 2,
-      "article_hash": "4774685f58c7b2bf",
-      "source_components": {
-        "article_hash": "4774685f58c7b2bf",
-        "title": "7da3bcc0d88d838546b17869681a17b64405161bfff9f6a0e6065627618cfb2a",
-        "source_excerpt": "77edc108b5bf86b10d5811cd0b266280c64dd92f3c74f9ba8ce0d174a866a00d",
-        "published_at": "69ed1f0a96002148587e4e3016d87456b9704589e773491b4b98bb7205540174"
-      },
-      "source_fingerprint": "649d38516f1bf041e4403a98419382304d2d345396f7f3e7861bd751c2533e7b",
-      "entities": [
-        "dukovany",
-        "khnp"
-      ],
-      "countries": [
-        "CZ",
-        "KR",
-        "US"
-      ],
-      "topics": [
-        "reactor_project"
-      ],
-      "stages": [
-        "contract"
-      ],
-      "claims": [
-        "187억2000만달러",
-        "247억8500만달러",
-        "253억9800만달러",
-        "99억2200만달러",
-        "84억4200만달러",
-        "62억9600만달러",
-        "72억2000만달러",
-        "54억2200만달러",
-        "265억700만달러",
-        "169억9800만달러",
-        "68억2900만달러",
-        "21억5000만달러",
-        "69%",
-        "12일",
-        "11월",
-        "75.4%",
-        "53.9%",
-        "25.0%",
-        "69.3%",
-        "46.3%",
-        "18억달러",
-        "40.6%",
-        "51.9%",
-        "26.4%",
-        "9월",
-        "509건",
-        "9.8%",
-        "30일",
-        "12월"
-      ],
-      "quantities": {
-        "%": [
-          "25",
-          "26.4",
-          "40.6",
-          "46.3",
-          "51.9",
-          "53.9",
-          "69",
-          "69.3",
-          "75.4",
-          "9.8"
-        ],
-        "개": [
-          "103",
-          "94"
-        ],
-        "건": [
-          "509",
-          "559"
-        ],
-        "년": [
-          "2026"
-        ],
-        "달러": [
-          "16998000000",
-          "1800000000",
-          "18720000000",
-          "2150000000",
-          "24785000000",
-          "25398000000",
-          "26507000000",
-          "5422000000",
-          "6296000000",
-          "6829000000",
-          "7220000000",
-          "8442000000",
-          "9922000000"
-        ],
-        "월": [
-          "11",
-          "12",
-          "9"
-        ],
-        "일": [
-          "12",
-          "30"
-        ]
-      },
-      "quantity_rules": 3,
-      "verified_event_date": {
-        "value": "2026-11-30",
-        "type": "deadline",
-        "precision": "day",
-        "source": "article_text"
-      },
-      "manifest_fingerprint": "e85db0f0a3fbcf9b75222a361570032dc7761e0590403107798333cbc9b7087e"
-    },
-    "verified_source_components": {
-      "article_hash": "4774685f58c7b2bf",
-      "title": "7da3bcc0d88d838546b17869681a17b64405161bfff9f6a0e6065627618cfb2a",
-      "source_excerpt": "77edc108b5bf86b10d5811cd0b266280c64dd92f3c74f9ba8ce0d174a866a00d",
-      "published_at": "69ed1f0a96002148587e4e3016d87456b9704589e773491b4b98bb7205540174"
-    },
-    "hash": "4774685f58c7b2bf",
-    "published_at": "2026-12-12T13:26:00+00:00"
-  },
-  "baf57f10bf36a847": {
-    "features": {
-      "event_type": "other",
-      "korea_relevance": 1,
-      "market_materiality": 1,
-      "policy_materiality": 0,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 0
-    },
-    "importance": "noise",
-    "section": "international",
-    "scope": "overseas",
-    "category": "시장",
-    "topics": [
-      "datacenter_ai",
-      "power_market"
-    ],
-    "countries": [
-      "KR"
-    ],
-    "article_type": "news",
-    "title_kr": "통신사, AI 데이터센터 전력·냉각 인프라 수익 모델 모색",
-    "summary": "통신사들이 데이터 전송을 넘어 AI 데이터센터의 전력, 냉각, 클라우드 추론 등 인프라 제공을 통한 수익 창출을 추진하고 있다.",
-    "detail": "",
-    "implication": "",
-    "why_important": "",
-    "why_short": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [],
-    "related_reports": [],
-    "event_date": null,
-    "event_date_type": "unknown",
-    "event_date_precision": "unknown",
-    "event_date_source": "unknown",
-    "topic_verdict": "on_topic",
-    "curation_status": "reviewed",
-    "curation_source": "gemini",
-    "cached_at": "2026-12-12T15:39:19.717519+00:00",
-    "title": "[요즘 테크+/⑯]'뮤즈' 등장에 본격화된 AI 비서 경쟁…승부처는 서비스...",
-    "link": "https://www.businessplus.kr/news/articleView.html?idxno=121369",
-    "feed": "정책",
-    "domain": "businessplus.kr",
-    "matched": "데이터센터 전력",
-    "verified_evidence": {
-      "version": 2,
-      "article_hash": "baf57f10bf36a847",
-      "source_components": {
-        "article_hash": "baf57f10bf36a847",
-        "title": "4864b2db7ca07b70fe2f3631e7bcabe8c0196cbc35549cf12aa3d1b29dbc0b00",
-        "source_excerpt": "68452f24f8ccbd81ff7b7428561da38f82068fc9b71a8cbfcb17487b36d4b6c1",
-        "published_at": "94809300ae675f75fd8a17f9f4cbf2609ade29285bcee49ab6048d961f3826e1"
-      },
-      "source_fingerprint": "7945812b4920c276e78ee2ee9e4819e2262b1030e099eec18716c08fefe3efd9",
-      "entities": [],
-      "countries": [],
-      "topics": [],
-      "stages": [],
-      "claims": [],
-      "quantities": {},
-      "quantity_rules": 3,
-      "manifest_fingerprint": "a56b5eefa149908effff6566429a1e638f296b6866735a1e0b01427049e49e39"
-    },
-    "verified_source_components": {
-      "article_hash": "baf57f10bf36a847",
-      "title": "4864b2db7ca07b70fe2f3631e7bcabe8c0196cbc35549cf12aa3d1b29dbc0b00",
-      "source_excerpt": "68452f24f8ccbd81ff7b7428561da38f82068fc9b71a8cbfcb17487b36d4b6c1",
-      "published_at": "94809300ae675f75fd8a17f9f4cbf2609ade29285bcee49ab6048d961f3826e1"
-    },
-    "hash": "baf57f10bf36a847",
-    "published_at": "2026-12-12T14:02:00+00:00"
-  },
-  "e6450fcaa92bced7": {
-    "features": {
-      "event_type": "policy_decision",
-      "korea_relevance": 1,
-      "market_materiality": 1,
-      "policy_materiality": 2,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 0
-    },
-    "importance": "nice_to_know",
-    "section": "international",
-    "scope": "overseas",
-    "category": "정책",
-    "topics": [
-      "fuel_cycle",
-      "security_trade"
-    ],
-    "countries": [
-      "KZ",
-      "US"
-    ],
-    "article_type": "policy",
-    "title_kr": "카자흐스탄, 미국과 에너지·핵심광물 협력 강화 추진",
-    "summary": "토카예프 카자흐스탄 대통령이 미국과의 수교 35주년을 맞아 에너지, 핵심광물, 인프라 분야의 전략적 협력 확대를 제안했다.",
-    "detail": "카심조마르트 토카예프 카자흐스탄 대통령은 11일(현지시간) 기고문을 통해 미국과의 경제협력 강화를 공식화했다. 카자흐스탄은 미국 민간 원전 사업자 우라늄 공급의 28%를 차지하는 주요 파트너로, 향후 인프라 현대화 사업인 '국민 건설' 프로젝트에 미국 기업의 참여를 요청했다. 양국은 에너지와 첨단기술 결합을 통해 공급망 파트너십을 공고히 할 계획이다.",
-    "implication": "미국 원전 산업의 우라늄 공급망에서 카자흐스탄의 비중이 28%에 달해, 양국 간 전략적 협력 강화는 향후 원전 연료 수급 안정성에 영향을 미칠 수 있다.",
-    "why_important": "",
-    "why_short": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#우라늄공급망",
-      "#에너지안보"
-    ],
-    "related_reports": [],
-    "event_date": null,
-    "event_date_type": "unknown",
-    "event_date_precision": "unknown",
-    "event_date_source": "unknown",
-    "topic_verdict": "on_topic",
-    "curation_status": "reviewed",
-    "curation_source": "gemini",
-    "cached_at": "2026-12-12T15:39:19.717519+00:00",
-    "title": "토카예프 카자흐 대통령, 美에 투자 확대 손짓...에너지 넘어 핵심광물...",
-    "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=275741",
-    "feed": "정책",
-    "domain": "asiaa.co.kr",
-    "matched": "민간 원전 사업자",
-    "verified_evidence": {
-      "version": 2,
-      "article_hash": "e6450fcaa92bced7",
-      "source_components": {
-        "article_hash": "e6450fcaa92bced7",
-        "title": "9ab1a5fe256862e426be04ee17593a1a1e4ccb57caf06365dae7702e5425e5b7",
-        "source_excerpt": "829b20f9a06d5aa0243e150d2a95e9f2a2a936ccb7fefd994ae58f5b3472cbdc",
-        "published_at": "933a9afc422c9a2901e40471241875dfbaa93b8bec77457eb5c69400b35ee3ab"
-      },
-      "source_fingerprint": "05ec45fb8565b1466214334d7cda46a002338e66e444acef7ca60b1177257c11",
-      "entities": [
-        "eia"
-      ],
-      "countries": [
-        "AU",
-        "CA",
-        "IN",
-        "KZ",
-        "US"
-      ],
-      "topics": [
-        "fuel_supply",
-        "reactor_project"
-      ],
-      "stages": [
-        "contract"
-      ],
-      "claims": [
-        "28%",
-        "32%",
-        "11일",
-        "35년",
-        "15일",
-        "70%",
-        "42억달러",
-        "1993년",
-        "610억달러",
-        "15%",
-        "7%",
-        "11월",
-        "170억달러",
-        "29건",
-        "11억달러",
-        "9월",
-        "3일"
-      ],
-      "quantities": {
-        "%": [
-          "15",
-          "28",
-          "32",
-          "7",
-          "70"
-        ],
-        "개": [
-          "20"
-        ],
-        "건": [
-          "29"
-        ],
-        "년": [
-          "1",
-          "1993",
-          "35",
-          "9"
-        ],
-        "달러": [
-          "1100000000",
-          "17000000000",
-          "4200000000",
-          "61000000000"
-        ],
-        "월": [
-          "11",
-          "9"
-        ],
-        "일": [
-          "11",
-          "15",
-          "3"
-        ]
-      },
-      "quantity_rules": 3,
-      "manifest_fingerprint": "2b27c29e699ac381d2243ef9dad8ad14220e4f638251b758083f0952a952d6ad"
-    },
-    "verified_source_components": {
-      "article_hash": "e6450fcaa92bced7",
-      "title": "9ab1a5fe256862e426be04ee17593a1a1e4ccb57caf06365dae7702e5425e5b7",
-      "source_excerpt": "829b20f9a06d5aa0243e150d2a95e9f2a2a936ccb7fefd994ae58f5b3472cbdc",
-      "published_at": "933a9afc422c9a2901e40471241875dfbaa93b8bec77457eb5c69400b35ee3ab"
-    },
-    "hash": "e6450fcaa92bced7",
-    "published_at": "2026-12-12T14:48:00+00:00"
-  },
-  "9c50385821b1b0f3": {
-    "features": {
-      "event_type": "policy_decision",
-      "korea_relevance": 1,
-      "market_materiality": 2,
-      "policy_materiality": 3,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 0
-    },
-    "importance": "nice_to_know",
-    "section": "international",
-    "scope": "overseas",
-    "category": "규제",
-    "topics": [
-      "datacenter_ai",
-      "regulation",
-      "power_market"
-    ],
-    "countries": [
-      "US"
-    ],
-    "article_type": "policy",
-    "title_kr": "미 상원 은행위원장 내정자, AI 산업 전방위 규제 예고",
-    "summary": "엘리자베스 워런 차기 미 상원 은행위원장이 AI 모델의 자가개선 기술 금지 및 빅테크 기업에 대한 연방 정부의 직접 감독 강화를 예고했다.",
-    "detail": "워런 의원은 AI 기술이 국가 안보와 시민 안전에 미치는 파급력을 고려해, 개발 단계부터 상용화까지 전 주기를 통제하는 강력한 규제 로드맵을 제시했다. 특히 '재귀적 자가개선' 기술 개발 금지, AI 연구소 내 연방 감독관 상주, 독립적 규제기관 설립 등을 추진한다. 또한 AI 데이터센터의 전력·수자원 소비에 대한 환경·에너지세 부과와 대중국 수출 통제 법제화도 핵심 과제로 포함했다.",
-    "implication": "",
-    "why_important": "",
-    "why_short": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#AI규제",
-      "#데이터센터",
-      "#에너지세"
-    ],
-    "related_reports": [],
-    "event_date": null,
-    "event_date_type": "unknown",
-    "event_date_precision": "unknown",
-    "event_date_source": "unknown",
-    "topic_verdict": "on_topic",
-    "curation_status": "reviewed",
-    "curation_source": "gemini",
-    "cached_at": "2026-12-12T15:39:19.717519+00:00",
-    "title": "[김대호 인물] 엘리자베스 워런.. 상원 은행위원장",
-    "link": "https://www.g-enews.com/view.php?ud=202612101324589617906806b77b_1",
-    "feed": "정책",
-    "domain": "g-enews.com",
-    "matched": "데이터센터 전력",
-    "verified_evidence": {
-      "version": 2,
-      "article_hash": "9c50385821b1b0f3",
-      "source_components": {
-        "article_hash": "9c50385821b1b0f3",
-        "title": "424a1a6e861073fd3e827368d4efa289d844abc37fc19bcb367fda2607947afd",
-        "source_excerpt": "3f929a0cf32f488d444a168aa95d5bf137792cc780f66743d59f2028f01379d2",
-        "published_at": "265a31fb55b801a1ce3ca998e995d7290c8220b20d48b362fa39b666d35b6302"
-      },
-      "source_fingerprint": "3d0796313fe135698e7f85dea21510bc6e00ea416ab0e313f2e5609bc6cb2676",
-      "entities": [],
-      "countries": [
-        "CN",
-        "IN",
-        "KR",
-        "US"
-      ],
-      "topics": [
-        "safety"
-      ],
-      "stages": [
-        "approval",
-        "contract",
-        "incident",
-        "investigation",
-        "review"
-      ],
-      "claims": [
-        "9일",
-        "2030년",
-        "50%",
-        "5%",
-        "50년",
-        "39%",
-        "30%",
-        "93.5%",
-        "1333억원",
-        "75%",
-        "2012년",
-        "8월",
-        "dex2026",
-        "cle53"
-      ],
-      "quantities": {
-        "%": [
-          "30",
-          "39",
-          "5",
-          "50",
-          "75",
-          "93.5"
-        ],
-        "년": [
-          "2012",
-          "2030",
-          "50"
-        ],
-        "억원": [
-          "1333"
-        ],
-        "월": [
-          "8"
-        ],
-        "일": [
-          "9"
-        ],
-        "호기": [
-          "53"
-        ]
-      },
-      "quantity_rules": 3,
-      "manifest_fingerprint": "f32b7720f5bd9448abd84716fb26234ce430fbf709c3c91b4143cdd74f31d0b9"
-    },
-    "verified_source_components": {
-      "article_hash": "9c50385821b1b0f3",
-      "title": "424a1a6e861073fd3e827368d4efa289d844abc37fc19bcb367fda2607947afd",
-      "source_excerpt": "3f929a0cf32f488d444a168aa95d5bf137792cc780f66743d59f2028f01379d2",
-      "published_at": "265a31fb55b801a1ce3ca998e995d7290c8220b20d48b362fa39b666d35b6302"
-    },
-    "hash": "9c50385821b1b0f3",
-    "published_at": "2026-12-12T14:56:00+00:00"
-  },
-  "85cb3538c0740c91": {
-    "features": {
-      "event_type": "market_signal",
-      "korea_relevance": 3,
-      "market_materiality": 3,
-      "policy_materiality": 0,
-      "novelty": 0,
-      "evidence_strength": 0,
-      "report_worthiness": 0
-    },
-    "importance": "market",
-    "section": "khnp",
-    "scope": "kr",
-    "category": "시장",
-    "topics": [],
-    "countries": [
-      "KR"
-    ],
-    "article_type": "news",
-    "title_kr": "국내 원전 관련주, 코스피 급락 여파로 동반 약세",
-    "summary": "11일 코스피 급락의 영향으로 두산에너빌리티, 한전기술 등 주요 원전 관련주가 일제히 하락 마감했다.",
-    "detail": "",
-    "implication": "",
-    "why_important": "",
-    "why_short": "",
-    "open_question": "",
-    "open_question_source": "unknown",
-    "open_question_reject": "",
-    "watch_next": "",
-    "tags": [
-      "#원전주",
-      "#주식시장"
-    ],
-    "related_reports": [],
-    "event_date": null,
-    "event_date_type": "unknown",
-    "event_date_precision": "unknown",
-    "event_date_source": "unknown",
-    "topic_verdict": "on_topic",
-    "curation_status": "reviewed",
-    "curation_source": "gemini",
-    "cached_at": "2026-12-12T15:39:19.717519+00:00",
-    "title": "원전주 일제히 약세…두산에너빌리티 4%대 하락, 애프터마켓선 낙폭 줄...",
-    "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635826",
-    "feed": "정책",
-    "domain": "cbci.co.kr",
-    "matched": "원전 전력시장",
-    "verified_evidence": {
-      "version": 2,
-      "article_hash": "85cb3538c0740c91",
-      "source_components": {
-        "article_hash": "85cb3538c0740c91",
-        "title": "5914d070f4c5b8ed79803975091a8a46aa2ce7b90fa6da3afbafd1f32086c0a2",
-        "source_excerpt": "4b2545d54ed2a0f974e690eb95bbaef4668dfabfe3f55fee4f95bf4e03356a16",
-        "published_at": "5adc9eced9b44dcc8deeccdf0d9c14220192a7c11f56323497dfe458903f4479"
-      },
-      "source_fingerprint": "1e14607459a46436673ee3ebe5ebe34e7d93e2e3d071825882d55dfa800330e2",
-      "entities": [
-        "doosan",
-        "kepco",
-        "kepco-en",
-        "kepco-kps"
-      ],
-      "countries": [
-        "KR"
-      ],
-      "topics": [
-        "reactor_project"
-      ],
-      "stages": [
-        "approval"
-      ],
-      "claims": [
-        "4%",
-        "2.75%",
-        "11일",
-        "5%",
-        "4.40%",
-        "2.90%",
-        "5.20%",
-        "4.55%",
-        "2.21%",
-        "1.11%",
-        "0.73%",
-        "6.80%",
-        "5.48%",
-        "5.67%",
-        "5.03%",
-        "1.69%",
-        "0.67%",
-        "1.97%",
-        "0.61%",
-        "2.39%",
-        "0.84%",
-        "4.50%",
-        "4.18%",
-        "5.36%",
-        "3.53%"
-      ],
-      "quantities": {
-        "%": [
-          "0.61",
-          "0.67",
-          "0.73",
-          "0.84",
-          "1.11",
-          "1.69",
-          "1.97",
-          "2.21",
-          "2.39",
-          "2.75",
-          "2.9",
-          "3.53",
-          "4",
-          "4.18",
-          "4.4",
-          "4.5",
-          "4.55",
-          "5",
-          "5.03",
-          "5.2",
-          "5.36",
-          "5.48",
-          "5.67",
-          "6.8"
-        ],
-        "일": [
-          "11"
-        ]
-      },
-      "quantity_rules": 3,
-      "manifest_fingerprint": "c2ac4a32a0ca032a63d62365aeed6727992070334f335a1578448baa085cc29e"
-    },
-    "verified_source_components": {
-      "article_hash": "85cb3538c0740c91",
-      "title": "5914d070f4c5b8ed79803975091a8a46aa2ce7b90fa6da3afbafd1f32086c0a2",
-      "source_excerpt": "4b2545d54ed2a0f974e690eb95bbaef4668dfabfe3f55fee4f95bf4e03356a16",
-      "published_at": "5adc9eced9b44dcc8deeccdf0d9c14220192a7c11f56323497dfe458903f4479"
-    },
-    "hash": "85cb3538c0740c91",
-    "published_at": "2026-12-12T15:16:00+00:00"
-  },
   "283d19283704b526": {
     "features": {
       "event_type": "other",
@@ -589903,5 +588491,1302 @@
     },
     "hash": "18174111e84f8310",
     "published_at": "2026-12-26T12:34:00+00:00"
+  },
+  "43bed0289b4877b7": {
+    "features": {
+      "event_type": "other",
+      "korea_relevance": 0,
+      "market_materiality": 0,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "international",
+    "scope": "overseas",
+    "category": "시장",
+    "topics": [],
+    "countries": [],
+    "article_type": "news",
+    "title_kr": "Blue Sky Uranium Corp 주가 및 최신 뉴스",
+    "summary": "캐나다 우라늄 탐사 기업인 Blue Sky Uranium Corp의 주가 정보 및 관련 뉴스를 제공하는 페이지이다.",
+    "detail": "",
+    "implication": "",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-26T15:39:08.102682+00:00",
+    "title": "Blue Sky Uranium Corp (BSK.V) | Stock Price & Latest News",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ubHp1TWVJSHFBNTBaVmlsNzZpV0gwdHhMLVBJN2JvQ2JXeFFjcHVpczFwTnpCQ3kwdXZyWloyd05Cd2d5R1VoNTJYbUV0Z3hqbWFXWXhDamJzV1Y2ZkRiQnR4c2F1TXZKb1E?oc=5",
+    "feed": "정책",
+    "domain": "reuters.com",
+    "matched": "Reuters 원자력",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "43bed0289b4877b7",
+      "source_components": {
+        "article_hash": "43bed0289b4877b7",
+        "title": "d6a78627fd5d9c3ef95d6ed5f858f5e8d5b08e813d085bdc42795e8d0000f31d",
+        "source_excerpt": "c93a5d7636bfe3cd782fd82b22824325c75662d82ff6ad895a3d111f1759f9a7",
+        "published_at": "8c5237b4903e497bc02e4fa7cb29954e09ada4094f436ef655aa22e7a8df62ca"
+      },
+      "source_fingerprint": "d054e86f838f010264bff8e4e739dee5e207350827560d48d4c41d619ead30a0",
+      "entities": [],
+      "countries": [],
+      "topics": [
+        "fuel_supply"
+      ],
+      "stages": [],
+      "claims": [],
+      "quantities": {},
+      "quantity_rules": 3,
+      "manifest_fingerprint": "7156fd544c472738357fa9f34ac1517480fade7dd5a596fdefd3cb194bfcaf29"
+    },
+    "verified_source_components": {
+      "article_hash": "43bed0289b4877b7",
+      "title": "d6a78627fd5d9c3ef95d6ed5f858f5e8d5b08e813d085bdc42795e8d0000f31d",
+      "source_excerpt": "c93a5d7636bfe3cd782fd82b22824325c75662d82ff6ad895a3d111f1759f9a7",
+      "published_at": "8c5237b4903e497bc02e4fa7cb29954e09ada4094f436ef655aa22e7a8df62ca"
+    },
+    "hash": "43bed0289b4877b7",
+    "published_at": "2026-12-26T08:53:01+00:00"
+  },
+  "6c64e03d6f66e5ab": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 2,
+      "market_materiality": 1,
+      "policy_materiality": 2,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "nice_to_know",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [
+      "datacenter_ai"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "policy",
+    "title_kr": "제주자치도, 재생에너지 기반 40MW급 AI 데이터센터 조성 추진",
+    "summary": "제주도가 재생에너지 기반 40MW급 그린 AI 데이터센터 조성을 추진하며, 내년 국비 33억 원을 투입해 사전 실증 및 입지정보 DB 구축에 나선다.",
+    "detail": "제주자치도는 공공 부문에서 재생에너지를 활용한 40메가와트급 그린 AI 데이터센터를 조성하고 민간 투자 유치를 병행한다. 투자 상담부터 인허가까지 일괄 지원하는 전담 창구와 통합행정지원단을 운영할 예정이다. 내년에는 국비 33억 원을 투입해 데이터센터 사전 실증 사업을 진행하고, 권역별 전력·용수 공급량을 분석한 입지정보 데이터베이스를 구축할 계획이다.",
+    "implication": "재생에너지 공급 여력이 있는 지역을 중심으로 데이터센터 유치 경쟁이 본격화되고 있으며, 지자체의 인허가 원스톱 지원 체계가 핵심 경쟁 요소로 부상함.",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#데이터센터",
+      "#재생에너지"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-26T15:39:08.102682+00:00",
+    "title": "재생에너지 기반 AI 데이터센터 조성.유치 추진",
+    "link": "https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026122620252913259?feed=na",
+    "feed": "정책",
+    "domain": "jibs.co.kr",
+    "matched": "데이터센터 전력",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "6c64e03d6f66e5ab",
+      "source_components": {
+        "article_hash": "6c64e03d6f66e5ab",
+        "title": "351083ed7b721ed18d7c6d4974784f742739faed9a7483d5cf47b7dcb779d668",
+        "source_excerpt": "214564dc6dfde39449a8615eb05c2cdedee3dc0feaa7588232c7b82804b45f93",
+        "published_at": "e599256eb8f1d74432571288fd0d1573987fe702643e8b642000f9a6e8b8c9d9"
+      },
+      "source_fingerprint": "fcf975bfb92b90aceb8690a3a9249b4412e382523eeaeb856a45f6acca7c5c49",
+      "entities": [],
+      "countries": [],
+      "topics": [
+        "reactor_operation",
+        "reactor_project"
+      ],
+      "stages": [
+        "approval",
+        "shutdown"
+      ],
+      "claims": [
+        "33억원"
+      ],
+      "quantities": {
+        "mw": [
+          "40"
+        ],
+        "억원": [
+          "33"
+        ]
+      },
+      "quantity_rules": 3,
+      "manifest_fingerprint": "827a3e01e8e2712722b0215638018a83a0f426ff048fbd9321d44f79b7c0fbc4"
+    },
+    "verified_source_components": {
+      "article_hash": "6c64e03d6f66e5ab",
+      "title": "351083ed7b721ed18d7c6d4974784f742739faed9a7483d5cf47b7dcb779d668",
+      "source_excerpt": "214564dc6dfde39449a8615eb05c2cdedee3dc0feaa7588232c7b82804b45f93",
+      "published_at": "e599256eb8f1d74432571288fd0d1573987fe702643e8b642000f9a6e8b8c9d9"
+    },
+    "hash": "6c64e03d6f66e5ab",
+    "published_at": "2026-12-26T11:59:00+00:00"
+  },
+  "397a815cbe60552d": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 3,
+      "market_materiality": 1,
+      "policy_materiality": 3,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 1
+    },
+    "importance": "nice_to_know",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [
+      "security_trade"
+    ],
+    "countries": [
+      "KR",
+      "US"
+    ],
+    "article_type": "news",
+    "title_kr": "한미 안보협의 재개 합의에도 핵잠·원자력 협력 이견 노출",
+    "summary": "한미가 안보협의 재개에 합의했으나, 외교장관 통화 발표에서 핵잠수함 및 원자력 협력 언급 여부가 엇갈리며 후속 협상 진전에 불확실성이 제기된다.",
+    "detail": "임웅순 외교부 장관과 마코 루비오 미 국무장관은 지난 24일 통화에서 한미동맹 공약을 재확인했다. 외교부는 정상회담 공동설명자료(JFS) 이행을 위한 협력을 강조했으나, 미 국무부 발표에는 핵잠수함 및 원자력 협력 언급이 제외되었다. 양국은 무역 문제와 안보협의를 분리 대응할 방침이나, 과거 대미 투자 연계로 인한 협상 지연 사례와 미국의 무역적자 문제 제기 등이 변수로 남아 있다.",
+    "implication": "내년 1월 임 장관의 방미를 계기로 핵잠수함 및 원자력 협력 등 안보 현안의 실질적 진전 여부가 한미 원자력 협력 정책의 향방을 결정할 것임.",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#한미협력",
+      "#원자력정책"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-26T15:39:08.102682+00:00",
+    "title": "한미 안보협의 재개 합의에도 온도차… 후속 협상 속도낼까",
+    "link": "https://www.newscj.com/news/articleView.html?idxno=3460837",
+    "feed": "정책",
+    "domain": "newscj.com",
+    "matched": "사용후핵연료",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "397a815cbe60552d",
+      "source_components": {
+        "article_hash": "397a815cbe60552d",
+        "title": "a0a03ac76c3e535d246e504df07bace4fb3181bb4d14f0aee557909058dca896",
+        "source_excerpt": "3329c25ff880402817a781189a588d91c81f71d98c44b3235101dd23e9646882",
+        "published_at": "316c3deec0e4b694b55e788d3e72a8da8ade946e05ff0e94f4312cef86a2fd55"
+      },
+      "source_fingerprint": "06d724a5d7de39f42ca0053cbe46f7c3146c850198810a8be2c16f8396351983",
+      "entities": [],
+      "countries": [
+        "KR",
+        "US"
+      ],
+      "topics": [
+        "fuel_supply",
+        "waste"
+      ],
+      "stages": [
+        "approval",
+        "restart",
+        "review"
+      ],
+      "claims": [
+        "6월",
+        "26일",
+        "24일",
+        "1월",
+        "900억달러"
+      ],
+      "quantities": {
+        "년": [
+          "1"
+        ],
+        "달러": [
+          "90000000000"
+        ],
+        "월": [
+          "1",
+          "6"
+        ],
+        "일": [
+          "24",
+          "26"
+        ]
+      },
+      "quantity_rules": 3,
+      "manifest_fingerprint": "bd922c4dcd23c052647d1c833b40736498dee20bc817093c71be3272c5d4bbb1"
+    },
+    "verified_source_components": {
+      "article_hash": "397a815cbe60552d",
+      "title": "a0a03ac76c3e535d246e504df07bace4fb3181bb4d14f0aee557909058dca896",
+      "source_excerpt": "3329c25ff880402817a781189a588d91c81f71d98c44b3235101dd23e9646882",
+      "published_at": "316c3deec0e4b694b55e788d3e72a8da8ade946e05ff0e94f4312cef86a2fd55"
+    },
+    "hash": "397a815cbe60552d",
+    "published_at": "2026-12-26T12:26:00+00:00"
+  },
+  "c78865a72fdee9c3": {
+    "features": {
+      "event_type": "regulatory_action",
+      "korea_relevance": 0,
+      "market_materiality": 1,
+      "policy_materiality": 2,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "nice_to_know",
+    "section": "international",
+    "scope": "overseas",
+    "category": "규제",
+    "topics": [
+      "datacenter_ai",
+      "regulation"
+    ],
+    "countries": [
+      "US"
+    ],
+    "article_type": "news",
+    "title_kr": "미 애리조나 스페이스X 데이터센터 승인에 항소 4건 제기",
+    "summary": "미국 애리조나주 스페이스X 데이터센터의 특별용도 허가 승인에 대해 반대 측이 4건의 항소를 제기하며 개발협약의 실효성 논란이 지속되고 있다.",
+    "detail": "애리조나주 카운티 감독위원회는 스페이스X '콜로서스 3' 데이터센터 승인 이후 개발협약 작성을 지원할 외부 법률 자문을 채용하기로 했다. 항소 측은 계약 형태인 개발협약만으로는 사업 관리가 어렵고 규제 집행이 제한적이라고 주장한다. 카운티 측은 토지 이용 결정과 전력 조달 등은 별개의 절차임을 강조하며, 향후 협약 작성 과정에서 세부 규칙이 논의될 것이라고 밝혔다.",
+    "implication": "대규모 데이터센터 건설 시 전력 공급 및 부지 인허가와 관련한 지역사회 수용성 확보가 사업 추진의 핵심 리스크로 작용하고 있음.",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#데이터센터",
+      "#인허가"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-26T15:39:08.102682+00:00",
+    "title": "스페이스X 500억 달러 애리조나 데이터센터, 승인에 항소 4건…“협약 강...",
+    "link": "https://www.wikitree.co.kr/articles/1186604",
+    "feed": "정책",
+    "domain": "wikitree.co.kr",
+    "matched": "데이터센터 전력",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "c78865a72fdee9c3",
+      "source_components": {
+        "article_hash": "c78865a72fdee9c3",
+        "title": "ef9a16e4b7233ed348d6f38683e63e176ba3d8ec5807b3b86c3206b476c2bd8e",
+        "source_excerpt": "b919da80e1926f1818de8d3aa9b7d8cc252ba4d3a8299bb47f5bf2041912486c",
+        "published_at": "7184769d20a619b72bc8a43948c1a85f368da8b0ee15991377e1eec197d08cfe"
+      },
+      "source_fingerprint": "5980c05f5be897458eb67f8b246b4b5d659aa5efa0da6914d8c120ef492a5170",
+      "entities": [],
+      "countries": [
+        "US"
+      ],
+      "topics": [],
+      "stages": [
+        "approval",
+        "cancellation",
+        "contract"
+      ],
+      "claims": [
+        "500억달러",
+        "4건",
+        "7500억원",
+        "1달러"
+      ],
+      "quantities": {
+        "건": [
+          "4"
+        ],
+        "달러": [
+          "1",
+          "50000000000"
+        ],
+        "억원": [
+          "7500"
+        ]
+      },
+      "quantity_rules": 3,
+      "manifest_fingerprint": "16b9a4d5ae3f8299a927c066c20e9b216bf0c07dc3557d822835a00322b7a255"
+    },
+    "verified_source_components": {
+      "article_hash": "c78865a72fdee9c3",
+      "title": "ef9a16e4b7233ed348d6f38683e63e176ba3d8ec5807b3b86c3206b476c2bd8e",
+      "source_excerpt": "b919da80e1926f1818de8d3aa9b7d8cc252ba4d3a8299bb47f5bf2041912486c",
+      "published_at": "7184769d20a619b72bc8a43948c1a85f368da8b0ee15991377e1eec197d08cfe"
+    },
+    "hash": "c78865a72fdee9c3",
+    "published_at": "2026-12-26T13:12:00+00:00"
+  },
+  "7dbadfb46399535d": {
+    "features": {
+      "event_type": "other",
+      "korea_relevance": 1,
+      "market_materiality": 0,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "news",
+    "title_kr": "서울과기대, 유승훈·김상묵 교수 특훈교수 선정",
+    "summary": "서울과학기술대학교가 유승훈 교수와 김상묵 교수를 대학 최초 특훈교수로 선정했다.",
+    "detail": "",
+    "implication": "",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "off_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-26T15:39:08.102682+00:00",
+    "title": "서울과기대, 첫 특훈교수에 유승훈·김상묵",
+    "link": "https://www.naeil.com/news/read/613691",
+    "feed": "정책",
+    "domain": "naeil.com",
+    "matched": "전력수급기본계획",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "7dbadfb46399535d",
+      "source_components": {
+        "article_hash": "7dbadfb46399535d",
+        "title": "c01b68b086a875d64db92d65f66e4a693da5a3a6a30a76bfd2177ba00fea1ca8",
+        "source_excerpt": "c8dad1ccfada91cc252d460efca69dbd6af3bba46aa860b12e4817fe3532aad6",
+        "published_at": "a7f905b5adce2f1bb4268da896148c8a2566fda12cdadc6e13e8d2bcb9ac4e62"
+      },
+      "source_fingerprint": "70dfeee1073f4a8cca67e0e8a77e1b45b82e0f7a8106645aa68c22e1d1d1f305",
+      "entities": [
+        "basic-plan",
+        "kepco"
+      ],
+      "countries": [
+        "KR",
+        "US"
+      ],
+      "topics": [],
+      "stages": [
+        "review"
+      ],
+      "claims": [
+        "3억원",
+        "23일",
+        "5명",
+        "2%",
+        "4년",
+        "5년",
+        "2024년",
+        "4112명",
+        "0.79%",
+        "2005년",
+        "2013년"
+      ],
+      "quantities": {
+        "%": [
+          "0.79",
+          "2"
+        ],
+        "년": [
+          "2005",
+          "2013",
+          "2024",
+          "4",
+          "5"
+        ],
+        "명": [
+          "4112",
+          "5"
+        ],
+        "억원": [
+          "3"
+        ],
+        "일": [
+          "23"
+        ]
+      },
+      "quantity_rules": 3,
+      "manifest_fingerprint": "67f5136dc6edf834b4e5c38015e5ff742e954863540bace4567fcbccadaf84fa"
+    },
+    "verified_source_components": {
+      "article_hash": "7dbadfb46399535d",
+      "title": "c01b68b086a875d64db92d65f66e4a693da5a3a6a30a76bfd2177ba00fea1ca8",
+      "source_excerpt": "c8dad1ccfada91cc252d460efca69dbd6af3bba46aa860b12e4817fe3532aad6",
+      "published_at": "a7f905b5adce2f1bb4268da896148c8a2566fda12cdadc6e13e8d2bcb9ac4e62"
+    },
+    "hash": "7dbadfb46399535d",
+    "published_at": "2026-12-26T13:42:00+00:00"
+  },
+  "ecd97191442d8f1c": {
+    "features": {
+      "event_type": "policy_decision",
+      "korea_relevance": 2,
+      "market_materiality": 1,
+      "policy_materiality": 2,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "nice_to_know",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [
+      "power_market"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "policy",
+    "title_kr": "전남광주, 도심 3곳 분산에너지 특화지역 지정",
+    "summary": "전남광주통합특별시가 남구·서구·북구 등 도심 3곳을 분산에너지 특화지역으로 지정받아 생활권 내 직접 전력 공급 체계를 구축한다.",
+    "detail": "기후에너지환경부는 지난 22일 전남광주 도심 3곳을 '커뮤니티 마이크로그리드형 분산에너지 특화지역'으로 지정했다. 이는 기존 전남 전역 특화지역 지정에 이은 후속 조치로, 분산에너지사업자가 기존 전력시장을 거치지 않고 주민과 기업에 전기를 직접 공급할 수 있게 된다.",
+    "implication": "분산에너지 활성화 특별법에 따른 특화지역 지정이 도심형 마이크로그리드로 확대됨에 따라, 지역 단위 전력 자립 모델의 실증 사례가 늘어날 전망임.",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#분산에너지",
+      "#마이크로그리드"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-26T15:39:08.102682+00:00",
+    "title": "전남광주시, 옛 광주 도심 3곳 분산에너지 특화지역 지정",
+    "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=521868",
+    "feed": "정책",
+    "domain": "newsworker.co.kr",
+    "matched": "데이터센터 전력",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "ecd97191442d8f1c",
+      "source_components": {
+        "article_hash": "ecd97191442d8f1c",
+        "title": "5d023da9c76074399bb28ace3320e61a62cac0c784aa8167f6454a60a5431312",
+        "source_excerpt": "108553ada2171ae8b763b15ac68fb091d5d1ff0dc16f65d332d87b87f2e249bc",
+        "published_at": "2edf28c6228d558e410489509eb2f765e932e3ba6959a332ef9f7178b22e34c3"
+      },
+      "source_fingerprint": "56e43312c8b9830511ab709ea0cc438cbb4c3bf6efd4e31ede9a9a058200d9e5",
+      "entities": [],
+      "countries": [],
+      "topics": [
+        "grid"
+      ],
+      "stages": [
+        "approval"
+      ],
+      "claims": [
+        "26일",
+        "22일",
+        "11월"
+      ],
+      "quantities": {
+        "월": [
+          "11"
+        ],
+        "일": [
+          "22",
+          "26"
+        ]
+      },
+      "quantity_rules": 3,
+      "manifest_fingerprint": "181b7f745d25f09712fda808dad81d5f974a53cf812a6c1630493ecbe911f0cc"
+    },
+    "verified_source_components": {
+      "article_hash": "ecd97191442d8f1c",
+      "title": "5d023da9c76074399bb28ace3320e61a62cac0c784aa8167f6454a60a5431312",
+      "source_excerpt": "108553ada2171ae8b763b15ac68fb091d5d1ff0dc16f65d332d87b87f2e249bc",
+      "published_at": "2edf28c6228d558e410489509eb2f765e932e3ba6959a332ef9f7178b22e34c3"
+    },
+    "hash": "ecd97191442d8f1c",
+    "published_at": "2026-12-26T13:58:00+00:00"
+  },
+  "7a81a6f578eed942": {
+    "features": {
+      "event_type": "corporate_move",
+      "korea_relevance": 3,
+      "market_materiality": 0,
+      "policy_materiality": 1,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "nice_to_know",
+    "section": "khnp",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [
+      "regulation"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "corporate",
+    "title_kr": "한수원, 2026년 국가핵심기반 재난관리평가 대통령 표창 수상",
+    "summary": "한국수력원자력이 행정안전부 주관 '2026년 국가핵심기반 재난관리평가'에서 최우수 기관으로 선정되어 대통령 표창을 수상했다.",
+    "detail": "한수원은 AI 기반 재난관리통합플랫폼 구축 및 재난 대응 체계 연계 등에서 높은 평가를 받아 148개 관리기관 중 최우수 기관으로 선정되었다. 2010년 제도 도입 이후 한수원의 첫 대통령 표창 수상이다. 한수원은 앞서 재난대응 안전한국훈련 평가 등에서도 우수기관으로 선정된 바 있다.",
+    "implication": "한수원의 재난관리 역량이 정부 평가를 통해 대외적으로 입증됨에 따라, 향후 원전 안전 운영에 대한 국민 신뢰도 제고 및 재난 대응 정책 추진의 동력을 확보함.",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#한수원",
+      "#재난관리"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-26T15:39:08.102682+00:00",
+    "title": "한수원, 국가핵심기반 재난관리평가 '대통령 표창' 수상",
+    "link": "https://www.cstimes.com/news/articleView.html?idxno=733386",
+    "feed": "정책",
+    "domain": "cstimes.com",
+    "matched": "원자력 정책",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "7a81a6f578eed942",
+      "source_components": {
+        "article_hash": "7a81a6f578eed942",
+        "title": "1742416c716a5e72d74f7a2a8c5750b296b8233d5d856d99a12189f4e646d7f3",
+        "source_excerpt": "46e9a1dcf84580c8c7703600907d50b57d110a014e7d11ec4e0d2b6a623d1a2f",
+        "published_at": "b9f657b29f736125edeeb1fcc49ab24fba160ad8975589f91ff8da1b4c6c3272"
+      },
+      "source_fingerprint": "e77bee968dbdb0da482b01d3f9b192515000f3c14cc70d56889fc35a5292d8d6",
+      "entities": [
+        "khnp"
+      ],
+      "countries": [
+        "KR"
+      ],
+      "topics": [],
+      "stages": [
+        "cancellation",
+        "review"
+      ],
+      "claims": [
+        "2026년",
+        "2010년",
+        "148개"
+      ],
+      "quantities": {
+        "개": [
+          "148"
+        ],
+        "년": [
+          "2010",
+          "2026"
+        ]
+      },
+      "quantity_rules": 3,
+      "manifest_fingerprint": "b6aab56cc4dee84ddb87ac296873de9891d569212abf4f37018ce07f584654dd"
+    },
+    "verified_source_components": {
+      "article_hash": "7a81a6f578eed942",
+      "title": "1742416c716a5e72d74f7a2a8c5750b296b8233d5d856d99a12189f4e646d7f3",
+      "source_excerpt": "46e9a1dcf84580c8c7703600907d50b57d110a014e7d11ec4e0d2b6a623d1a2f",
+      "published_at": "b9f657b29f736125edeeb1fcc49ab24fba160ad8975589f91ff8da1b4c6c3272"
+    },
+    "hash": "7a81a6f578eed942",
+    "published_at": "2026-12-26T14:02:00+00:00"
+  },
+  "7634bc4407916a87": {
+    "features": {
+      "event_type": "market_signal",
+      "korea_relevance": 2,
+      "market_materiality": 2,
+      "policy_materiality": 2,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [
+      "power_market"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "news",
+    "title_kr": "가정용 전기요금 인상 검토… 에너지 정책 논란 재점화",
+    "summary": "정부가 한국전력공사의 재무구조 개선을 위해 2027년 상반기 가정용 전기요금 인상을 검토 중이다.",
+    "detail": "",
+    "implication": "",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#전기요금"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-26T15:39:08.102682+00:00",
+    "title": "4년 만의 가정용 전기요금 인상 검토… 탈원전·LNG 의존·재생에너지 확대의 청구서는 결국 국민 몫인가",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3RHJSSWVwYzZRVXVCN0ZMRWNEWHllaU56bWhCbDczNEdyMDJLRnFfbk5KNWNCM3lpT0xKVWtXLUVxamxjMWlxcWoxMVZKVGdaYVhmUy1hTkxncWFJQVhCdEoyMHVRQTRSTjJr?oc=5",
+    "feed": "정책",
+    "domain": "ainews1.co.kr",
+    "matched": "국내 원자력 보도",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "7634bc4407916a87",
+      "source_components": {
+        "article_hash": "7634bc4407916a87",
+        "title": "f38465fda69d27b9516237982793d2c76b659611a12c7eb7ade5029318cdae31",
+        "source_excerpt": "053b7a16db3a56fa5604475cbee853d9860d970e63634dd78167090fc790fa95",
+        "published_at": "79993520029e5828add8685c861e3cce0d5a5d58fdbd548734302776cfd5008a"
+      },
+      "source_fingerprint": "36e88878399b3a321321007775aa5e880ac74ece7f3adcc3aec01e5f34b2cecc",
+      "entities": [
+        "kepco"
+      ],
+      "countries": [
+        "KR"
+      ],
+      "topics": [
+        "reactor_project"
+      ],
+      "stages": [
+        "approval"
+      ],
+      "claims": [
+        "4년",
+        "2027년",
+        "25일"
+      ],
+      "quantities": {
+        "년": [
+          "2027",
+          "4"
+        ],
+        "일": [
+          "25"
+        ]
+      },
+      "quantity_rules": 3,
+      "manifest_fingerprint": "a48984154c65ebafd38a19393fd89f83f8c941e8012bc2127a2ccfbe86f903a8"
+    },
+    "verified_source_components": {
+      "article_hash": "7634bc4407916a87",
+      "title": "f38465fda69d27b9516237982793d2c76b659611a12c7eb7ade5029318cdae31",
+      "source_excerpt": "053b7a16db3a56fa5604475cbee853d9860d970e63634dd78167090fc790fa95",
+      "published_at": "79993520029e5828add8685c861e3cce0d5a5d58fdbd548734302776cfd5008a"
+    },
+    "hash": "7634bc4407916a87",
+    "published_at": "2026-12-26T14:07:46+00:00"
+  },
+  "754a4d4594007a1b": {
+    "features": {
+      "event_type": "other",
+      "korea_relevance": 1,
+      "market_materiality": 0,
+      "policy_materiality": 0,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 0
+    },
+    "importance": "noise",
+    "section": "domestic",
+    "scope": "kr",
+    "category": "정책",
+    "topics": [],
+    "countries": [
+      "KR"
+    ],
+    "article_type": "news",
+    "title_kr": "종로구청, 광화문 환경단체 농성 천막 철거 계고장 발부",
+    "summary": "종로구청이 광화문 서십자각터에서 농성 중인 전국환경비상시국회의에 28일 오전 9시까지 천막을 자진 철거하라는 계고장을 발부했다.",
+    "detail": "종로구청은 26일 오전 10시경 광화문 농성장에 천막 철거 계고장을 부착했다. 시국회의 측은 혹한기 방한 장치임을 강조하며 철거 방침 철회와 안전 대책 협의를 요구하고 있다. 농성장은 지난 14일부터 운영 중이며, 시국회의는 집회의 자유를 근거로 행정대집행 요건 미비를 주장하며 강경 대응을 예고했다.",
+    "implication": "",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "off_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-26T15:39:08.102682+00:00",
+    "title": "영하 11도 광화문 농성장에 천막 철거 계고장",
+    "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088545",
+    "feed": "정책",
+    "domain": "newsclaim.co.kr",
+    "matched": "원전 공론화",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "754a4d4594007a1b",
+      "source_components": {
+        "article_hash": "754a4d4594007a1b",
+        "title": "f40378bc6148a27e9b32f7f324a8f43b912e0a554f5e200c775c3f6e80201d28",
+        "source_excerpt": "47fcabc4782925de023a73fd50792d7b4792759efebacda0ed1d839a9902bd76",
+        "published_at": "e3f68b43ba630454e0821c48fe1c06fe5f6b30da0eb9a472c9c6692ffeb42401"
+      },
+      "source_fingerprint": "ec346fc352427437e032872e58a2424e9302f43a59af854c4b3c59f6c7758b17",
+      "entities": [],
+      "countries": [],
+      "topics": [
+        "reactor_project",
+        "safety"
+      ],
+      "stages": [
+        "approval",
+        "cancellation",
+        "incident"
+      ],
+      "claims": [
+        "15일",
+        "26일",
+        "28일",
+        "14일",
+        "27일"
+      ],
+      "quantities": {
+        "일": [
+          "14",
+          "15",
+          "26",
+          "27",
+          "28"
+        ]
+      },
+      "quantity_rules": 3,
+      "manifest_fingerprint": "faa0ef9c6c1866a1b90a9d0df54dd8746958c14e83a3ba9e358aaf4485fa7d31"
+    },
+    "verified_source_components": {
+      "article_hash": "754a4d4594007a1b",
+      "title": "f40378bc6148a27e9b32f7f324a8f43b912e0a554f5e200c775c3f6e80201d28",
+      "source_excerpt": "47fcabc4782925de023a73fd50792d7b4792759efebacda0ed1d839a9902bd76",
+      "published_at": "e3f68b43ba630454e0821c48fe1c06fe5f6b30da0eb9a472c9c6692ffeb42401"
+    },
+    "hash": "754a4d4594007a1b",
+    "published_at": "2026-12-26T14:48:00+00:00"
+  },
+  "2bcb2d86d710a199": {
+    "features": {
+      "event_type": "market_signal",
+      "korea_relevance": 1,
+      "market_materiality": 2,
+      "policy_materiality": 1,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 1
+    },
+    "importance": "nice_to_know",
+    "section": "international",
+    "scope": "overseas",
+    "category": "시장",
+    "topics": [
+      "datacenter_ai",
+      "power_market"
+    ],
+    "countries": [
+      "US"
+    ],
+    "article_type": "analysis",
+    "title_kr": "2027년 데이터센터 시장, 전력망 확충 및 수익성 검증 국면 진입",
+    "summary": "골드만삭스는 데이터센터 신규 공급이 2026년 18GW에서 2027년 28GW로 확대될 것으로 전망했으나, 전력망 연결 지연과 자금 조달 부담이 변수로 작용할 예정이다.",
+    "detail": "김열매 더큐리어스 대표는 2027년 AI 산업의 핵심 변수로 앤트로픽의 성장과 데이터센터 투자 여건을 꼽았다. 데이터센터 개발 계획 물량은 300GW를 상회하나 실제 착공은 전력망 확충 속도에 좌우될 전망이다. 고금리 기조와 AI 서비스 수익성 검증이 맞물리며 투자 사이클의 옥석 가리기가 본격화될 것으로 보인다.",
+    "implication": "데이터센터 인프라 수요는 지속되겠으나, 전력망 연결 지연으로 인해 실제 가동 시점과 투자 회수 기간의 불확실성이 커지고 있다.",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#데이터센터",
+      "#전력망",
+      "#AI인프라"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-26T15:39:08.102682+00:00",
+    "title": "AI 호황 2027년에도 이어질까…데이터센터 투자는 수익성 검증대",
+    "link": "https://www.newsis.com/view/NISX20261224_0003923027",
+    "feed": "정책",
+    "domain": "newsis.com",
+    "matched": "데이터센터 전력",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "2bcb2d86d710a199",
+      "source_components": {
+        "article_hash": "2bcb2d86d710a199",
+        "title": "7073afba83930b5b2bf0446c807fa0360174f694a10eee1fb4067a12c9805977",
+        "source_excerpt": "45a5256bbb2cccd41a94fdfd9a706cd42ddd53815f82c45e762c1da82c25aa9b",
+        "published_at": "fbf2a0dfdf8f5e33d9954414df964f025a309049c7368919fb167608104c9ab0"
+      },
+      "source_fingerprint": "4dd3d092f58c39eccb16690f9129838e0919e53f7e49f45e0efd3ce42af96403",
+      "entities": [],
+      "countries": [
+        "US"
+      ],
+      "topics": [
+        "grid",
+        "reactor_operation",
+        "reactor_project"
+      ],
+      "stages": [
+        "approval",
+        "cancellation",
+        "completion",
+        "construction",
+        "review"
+      ],
+      "claims": [
+        "2027년",
+        "24일",
+        "2026년",
+        "18gw",
+        "28gw",
+        "300gw"
+      ],
+      "quantities": {
+        "mw": [
+          "18000",
+          "28000",
+          "300000"
+        ],
+        "년": [
+          "2026",
+          "2027"
+        ],
+        "일": [
+          "24"
+        ]
+      },
+      "quantity_rules": 3,
+      "manifest_fingerprint": "1cd2547a6797efabb64d1396841dd63b0aacbbe01821ee045352600d8424b70d"
+    },
+    "verified_source_components": {
+      "article_hash": "2bcb2d86d710a199",
+      "title": "7073afba83930b5b2bf0446c807fa0360174f694a10eee1fb4067a12c9805977",
+      "source_excerpt": "45a5256bbb2cccd41a94fdfd9a706cd42ddd53815f82c45e762c1da82c25aa9b",
+      "published_at": "fbf2a0dfdf8f5e33d9954414df964f025a309049c7368919fb167608104c9ab0"
+    },
+    "hash": "2bcb2d86d710a199",
+    "published_at": "2026-12-26T15:00:00+00:00"
+  },
+  "5faa2f2b324dee99": {
+    "features": {
+      "event_type": "regulatory_action",
+      "korea_relevance": 2,
+      "market_materiality": 1,
+      "policy_materiality": 2,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 1
+    },
+    "importance": "nice_to_know",
+    "section": "international",
+    "scope": "overseas",
+    "category": "규제",
+    "topics": [
+      "newbuild",
+      "security_trade"
+    ],
+    "countries": [
+      "KZ"
+    ],
+    "article_type": "news",
+    "title_kr": "카자흐스탄, 원전 기자재 공급업체 등록제 도입",
+    "summary": "카자흐스탄 원자력에너지청이 원전 사업 공급업체 등록제를 도입함에 따라, 국내 기업의 현지 시장 진출을 위한 사전 자격 확보가 필수 요건으로 부상했다.",
+    "detail": "카자흐스탄 정부는 원전 건설 사업 본격화에 맞춰 공급업체 등록부 구성 및 자격 검증 절차를 강화했다. 현지화 정책 또한 주요 변수로, 현재 20~22% 수준의 현지화 요건이 향후 국내 기업의 수주 전략에 직접적인 영향을 미칠 것으로 관측된다.",
+    "implication": "",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#카자흐스탄",
+      "#원전수출",
+      "#공급망"
+    ],
+    "related_reports": [],
+    "event_date": null,
+    "event_date_type": "unknown",
+    "event_date_precision": "unknown",
+    "event_date_source": "unknown",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-26T15:39:08.102682+00:00",
+    "title": "카자흐스탄, 원전 기자재 공급업체 등록제 도입…韓 기업 진출 '첫 관문...",
+    "link": "https://www.theguru.co.kr/news/article.html?no=111519",
+    "feed": "정책",
+    "domain": "theguru.co.kr",
+    "matched": "원자력 정책",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "5faa2f2b324dee99",
+      "source_components": {
+        "article_hash": "5faa2f2b324dee99",
+        "title": "afc40c56e469128a35fb9ef37fd77cd2a41ed775bd1ed050f97289379024ab76",
+        "source_excerpt": "9c1f7db37fe7214a40166fe5621d425a974f00c9b6b88f957fef0fa01d840ccf",
+        "published_at": "6f51a1f237f82235547ce21482ad1fb815eba54bef375c2787ce6ec08cf18cf4"
+      },
+      "source_fingerprint": "ca14eaca616b8a63b3ae7b4da6b12eb233e1e2bd23da71ffc7b88a59e826a35b",
+      "entities": [],
+      "countries": [
+        "KZ"
+      ],
+      "topics": [
+        "reactor_project"
+      ],
+      "stages": [],
+      "claims": [
+        "11일",
+        "22%",
+        "27일"
+      ],
+      "quantities": {
+        "%": [
+          "22"
+        ],
+        "일": [
+          "11",
+          "27"
+        ]
+      },
+      "quantity_rules": 3,
+      "manifest_fingerprint": "accf6e09771c3bddc49f4adbc9a06e5c36d638da502bb78a554fe1c975b7427c"
+    },
+    "verified_source_components": {
+      "article_hash": "5faa2f2b324dee99",
+      "title": "afc40c56e469128a35fb9ef37fd77cd2a41ed775bd1ed050f97289379024ab76",
+      "source_excerpt": "9c1f7db37fe7214a40166fe5621d425a974f00c9b6b88f957fef0fa01d840ccf",
+      "published_at": "6f51a1f237f82235547ce21482ad1fb815eba54bef375c2787ce6ec08cf18cf4"
+    },
+    "hash": "5faa2f2b324dee99",
+    "published_at": "2026-12-26T15:02:00+00:00"
+  },
+  "adfa76625fc088ad": {
+    "features": {
+      "event_type": "market_signal",
+      "korea_relevance": 2,
+      "market_materiality": 2,
+      "policy_materiality": 1,
+      "novelty": 0,
+      "evidence_strength": 0,
+      "report_worthiness": 1
+    },
+    "importance": "nice_to_know",
+    "section": "international",
+    "scope": "overseas",
+    "category": "시장",
+    "topics": [
+      "newbuild",
+      "power_market"
+    ],
+    "countries": [
+      "CZ"
+    ],
+    "article_type": "news",
+    "title_kr": "체코, 지역난방 현대화에 12조원 투입…국내 기자재 기업 기회 확대",
+    "summary": "체코가 2030년까지 지역난방 현대화에 11조 7천억 원 이상을 투입함에 따라, 국내 기자재 기업의 유럽 시장 진출 기회가 확대될 전망이다.",
+    "detail": "체코는 EU 현대화기금을 활용해 노후 석탄 설비를 교체하고 열원 다변화를 추진 중이다. 브르노시와 체즈는 두코바니 원전 열에너지를 활용한 1조 2천억 원 규모의 열수송망 사업을 내년 착공할 예정이다. 코트라는 산업용 보일러, 히트펌프, 열교환기 분야 국내 기업의 현지 EPC 협력을 통한 진출을 권고했다.",
+    "implication": "체코의 탈석탄 정책과 원전 연계 열공급 사업은 국내 기자재 기업에 유럽 시장 공급망 진입의 교두보가 될 수 있다.",
+    "why_important": "",
+    "why_short": "",
+    "open_question": "",
+    "open_question_source": "unknown",
+    "open_question_reject": "",
+    "watch_next": "",
+    "tags": [
+      "#체코",
+      "#지역난방",
+      "#기자재수출"
+    ],
+    "related_reports": [],
+    "event_date": "2027-01-01",
+    "event_date_type": "scheduled",
+    "event_date_precision": "year",
+    "event_date_source": "article_text",
+    "topic_verdict": "on_topic",
+    "curation_status": "reviewed",
+    "curation_source": "gemini",
+    "cached_at": "2026-12-26T15:39:08.102682+00:00",
+    "title": "체코, 탈석탄 속도 '지역난방 현대화'에 12조원 투입...韓기업에 기회",
+    "link": "https://www.theguru.co.kr/news/article.html?no=111399",
+    "feed": "정책",
+    "domain": "theguru.co.kr",
+    "matched": "두코바니 원전",
+    "verified_evidence": {
+      "version": 2,
+      "article_hash": "adfa76625fc088ad",
+      "source_components": {
+        "article_hash": "adfa76625fc088ad",
+        "title": "a35f0d4f687c2bfc5fdb66c2e430658988788e9d6f37f07eb264770429cab97d",
+        "source_excerpt": "547e7a0d33efc105242a86c0e540daf6e4325cea4fc42f51c480aa62130d9701",
+        "published_at": "6f51a1f237f82235547ce21482ad1fb815eba54bef375c2787ce6ec08cf18cf4"
+      },
+      "source_fingerprint": "253285b7da2178156f9fa855d0f23d88c93be8cc8cdf2defa13ab191525740ea",
+      "entities": [
+        "doe",
+        "doosan",
+        "dukovany",
+        "khnp",
+        "westinghouse"
+      ],
+      "countries": [
+        "CZ",
+        "KR",
+        "US"
+      ],
+      "topics": [
+        "fuel_supply",
+        "reactor_operation",
+        "reactor_project",
+        "safety"
+      ],
+      "stages": [
+        "cancellation",
+        "construction",
+        "contract",
+        "incident"
+      ],
+      "claims": [
+        "12조원",
+        "2200억원",
+        "2032년",
+        "27일",
+        "38%",
+        "13%",
+        "3.4%",
+        "5.6%",
+        "66%",
+        "47.5%",
+        "2017년",
+        "59.4%",
+        "6.4%",
+        "13.9%",
+        "56%",
+        "2030년",
+        "7000억원",
+        "35개",
+        "13개",
+        "18개",
+        "6800억원",
+        "1170억원",
+        "7022억원",
+        "9300억원",
+        "5501억원",
+        "2029년",
+        "2040년",
+        "3조원",
+        "60%",
+        "7월",
+        "50개",
+        "3300억원",
+        "18일",
+        "24일",
+        "50억달러",
+        "75%",
+        "25%",
+        "12년",
+        "32년",
+        "5월",
+        "22일",
+        "5.8%",
+        "7200만달러",
+        "1000억원",
+        "29%",
+        "2달러",
+        "23일",
+        "1.47달러",
+        "36%",
+        "20년",
+        "10일"
+      ],
+      "quantities": {
+        "%": [
+          "13",
+          "13.9",
+          "2.75",
+          "25",
+          "29",
+          "3.4",
+          "36",
+          "38",
+          "47.5",
+          "5.6",
+          "5.8",
+          "56",
+          "59.4",
+          "6.4",
+          "60",
+          "66",
+          "75"
+        ],
+        "개": [
+          "13",
+          "18",
+          "35",
+          "50"
+        ],
+        "년": [
+          "12",
+          "20",
+          "2017",
+          "2029",
+          "2030",
+          "2032",
+          "2040",
+          "32"
+        ],
+        "달러": [
+          "1.47",
+          "2",
+          "5000000000",
+          "72000000"
+        ],
+        "억원": [
+          "1000",
+          "1170",
+          "2200",
+          "3300",
+          "5501",
+          "6800",
+          "7000",
+          "7022",
+          "9300"
+        ],
+        "월": [
+          "5",
+          "7"
+        ],
+        "일": [
+          "10",
+          "18",
+          "22",
+          "23",
+          "24",
+          "27"
+        ],
+        "조원": [
+          "12",
+          "3"
+        ]
+      },
+      "quantity_rules": 3,
+      "verified_event_date": {
+        "value": "2027-01-01",
+        "type": "scheduled",
+        "precision": "year",
+        "source": "article_text"
+      },
+      "manifest_fingerprint": "ab24bf71a96a1e66b542ead5ee32f9551e765e309763cb6cb32b7ca41eb87c80"
+    },
+    "verified_source_components": {
+      "article_hash": "adfa76625fc088ad",
+      "title": "a35f0d4f687c2bfc5fdb66c2e430658988788e9d6f37f07eb264770429cab97d",
+      "source_excerpt": "547e7a0d33efc105242a86c0e540daf6e4325cea4fc42f51c480aa62130d9701",
+      "published_at": "6f51a1f237f82235547ce21482ad1fb815eba54bef375c2787ce6ec08cf18cf4"
+    },
+    "hash": "adfa76625fc088ad",
+    "published_at": "2026-12-26T15:02:00+00:00"
   }
 }
