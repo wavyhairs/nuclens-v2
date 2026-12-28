@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T07:23:52+09:00",
+ "generated_at": "2026-12-29T07:50:53+09:00",
  "issues": {
   "issue-01083ffbfa10992b": {
    "article_count": 1,
@@ -3404,7 +3404,7 @@
    "issue_id": "issue-148e5eeace655917",
    "last_seen": "2026-10-30",
    "last_written": "2026-11-13",
-   "moved_to": "story-4d181084fd09b33f",
+   "moved_to": "story-274511da46688793",
    "plants": [
     "hanbit",
     "kori"
@@ -7075,7 +7075,7 @@
    "issue_id": "issue-33b53bc5a243a876",
    "last_seen": "2026-12-03",
    "last_written": "2026-12-05",
-   "moved_to": "story-139400d3cfa3db9f",
+   "moved_to": "story-54926bf5f41a0ad5",
    "plants": [],
    "region": "국내",
    "revisions": [
@@ -21471,7 +21471,7 @@
    "issue_id": "issue-9a5b1e174d0f721a",
    "last_seen": "2026-12-08",
    "last_written": "2026-12-29",
-   "moved_to": "",
+   "moved_to": "story-012dd6118008d06b",
    "plants": [],
    "region": "국내",
    "revisions": [
@@ -23689,8 +23689,8 @@
    "identity_status": "ok",
    "issue_id": "issue-addf1e2ee5f478b9",
    "last_seen": "2026-11-05",
-   "last_written": "2026-12-28",
-   "moved_to": "story-addf1e2ee5f478b9",
+   "last_written": "2026-12-29",
+   "moved_to": "",
    "plants": [],
    "region": "해외",
    "revisions": [
@@ -32521,8 +32521,8 @@
    "units": []
   },
   "issue-e4ba7bb1d7fe7fde": {
-   "article_count": 108,
-   "briefing_count": 9,
+   "article_count": 99,
+   "briefing_count": 10,
    "countries": [
     "KR",
     "PE"
@@ -32537,9 +32537,9 @@
    ],
    "facts": {
     "action": "",
-    "actors": "원전 공론화위원회",
+    "actors": "Government",
     "assets": "Nuclear power plants",
-    "event_family": "policy_recommendation"
+    "event_family": "policy_decision"
    },
    "first_seen": "2026-11-02",
    "hashes": [
@@ -32626,10 +32626,12 @@
    ],
    "identity_status": "ok",
    "issue_id": "issue-e4ba7bb1d7fe7fde",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-29",
    "last_written": "2026-12-29",
    "moved_to": "",
-   "plants": [],
+   "plants": [
+    "kori"
+   ],
    "region": "국내",
    "revisions": [
     {
@@ -32646,17 +32648,26 @@
      "date": "2026-12-26",
      "summary": "원전 공론화위원회가 2040년 원전 발전 비중을 30~50%로 유지·확대할 것을 정부에 권고했다.",
      "title": "원전 공론화위, 2040년 원전 비중 30~50% 권고"
+    },
+    {
+     "date": "2026-12-29",
+     "summary": "2026년 정부는 신규원전 후보지로 영덕과 기장을 선정하고 고리 2·3·4호기 계속운전을 허가하는 등 원전 정책을 본궤도에 올렸다.",
+     "title": "2026년 전력산업 결산…신규원전 후보지 선정 및 고리 2·3·4호기 계속운전 허가"
     }
    ],
    "split_from": "issue-9a5b1e174d0f721a",
-   "summary": "원전 공론화위원회가 2040년 원전 발전 비중을 30~50%로 유지·확대할 것을 정부에 권고했다.",
-   "title": "원전 공론화위, 2040년 원전 비중 30~50% 권고",
+   "summary": "2026년 정부는 신규원전 후보지로 영덕과 기장을 선정하고 고리 2·3·4호기 계속운전을 허가하는 등 원전 정책을 본궤도에 올렸다.",
+   "title": "2026년 전력산업 결산…신규원전 후보지 선정 및 고리 2·3·4호기 계속운전 허가",
    "topics": [
     "newbuild",
     "power_market",
     "regulation"
    ],
-   "units": []
+   "units": [
+    "kori-2",
+    "kori-3",
+    "kori-4"
+   ]
   },
   "issue-e53a1ba2dfe73d05": {
    "article_count": 1,
@@ -33167,7 +33178,7 @@
    "issue_id": "issue-eab1acc56964ea11",
    "last_seen": "2026-11-16",
    "last_written": "2026-12-23",
-   "moved_to": "story-0a9a31b8d6d153f7",
+   "moved_to": "story-addf1e2ee5f478b9",
    "plants": [],
    "region": "국내",
    "revisions": [
@@ -36401,8 +36412,8 @@
    "units": []
   },
   "story-012dd6118008d06b": {
-   "article_count": 82,
-   "briefing_count": 3,
+   "article_count": 61,
+   "briefing_count": 1,
    "countries": [
     "KR"
    ],
@@ -36412,15 +36423,15 @@
    "evidence_day_count": 29,
    "evidence_days": [
     "2026-09-22",
-    "2026-12-12"
+    "2026-12-21"
    ],
    "facts": {
     "action": "",
-    "actors": "공론화위원회 전문가",
-    "assets": "제12차 전기본",
+    "actors": "Public Deliberation Committee",
+    "assets": "Nuclear power mix",
     "event_family": "policy_decision"
    },
-   "first_seen": "2026-11-17",
+   "first_seen": "2026-12-08",
    "hashes": [
     "c135d5e561238817",
     "fb355491065a71f7",
@@ -36505,9 +36516,9 @@
    ],
    "identity_status": "ok",
    "issue_id": "story-012dd6118008d06b",
-   "last_seen": "2026-12-03",
-   "last_written": "2026-12-16",
-   "moved_to": "issue-9a5b1e174d0f721a",
+   "last_seen": "2026-12-08",
+   "last_written": "2026-12-29",
+   "moved_to": "",
    "plants": [],
    "region": "국내",
    "revisions": [
@@ -36535,14 +36546,18 @@
      "date": "2026-12-04",
      "summary": "제12차 전력수급기본계획 수립을 위한 원전 비중 공론화 과정에서 전문가와 시민 참여 방식에 대한 논란이 지속되고 있다.",
      "title": "제12차 전기본 원전 비중 공론화 과정의 갈등과 과제"
+    },
+    {
+     "date": "2026-12-29",
+     "summary": "원전 공론화위원회가 확대 측 전문가 3명의 불참 속에 시민참여단 300명을 대상으로 숙의토론에 돌입했다.",
+     "title": "기후에너지환경부 원전 공론화, 확대측 전문가 불참 속 시민 숙의 착수"
     }
    ],
    "split_from": "issue-5acc5e77897a84d4",
-   "summary": "제12차 전력수급기본계획 수립을 위한 원전 비중 공론화 과정에서 전문가와 시민 참여 방식에 대한 논란이 지속되고 있다.",
-   "title": "제12차 전기본 원전 비중 공론화 과정의 갈등과 과제",
+   "summary": "원전 공론화위원회가 확대 측 전문가 3명의 불참 속에 시민참여단 300명을 대상으로 숙의토론에 돌입했다.",
+   "title": "기후에너지환경부 원전 공론화, 확대측 전문가 불참 속 시민 숙의 착수",
    "topics": [
     "newbuild",
-    "power_market",
     "regulation"
    ],
    "units": []
@@ -39424,7 +39439,7 @@
    "issue_id": "story-0a9a31b8d6d153f7",
    "last_seen": "2026-11-16",
    "last_written": "2026-12-29",
-   "moved_to": "",
+   "moved_to": "story-addf1e2ee5f478b9",
    "plants": [],
    "region": "국내",
    "revisions": [
@@ -42494,7 +42509,7 @@
    "issue_id": "story-139400d3cfa3db9f",
    "last_seen": "2026-11-26",
    "last_written": "2026-12-29",
-   "moved_to": "",
+   "moved_to": "story-54926bf5f41a0ad5",
    "plants": [],
    "region": "국내",
    "revisions": [
@@ -45632,7 +45647,7 @@
    "issue_id": "story-1d74182367b0750c",
    "last_seen": "2026-11-07",
    "last_written": "2026-11-28",
-   "moved_to": "story-4d181084fd09b33f",
+   "moved_to": "story-274511da46688793",
    "plants": [
     "kori"
    ],
@@ -48924,7 +48939,7 @@
    "units": []
   },
   "story-250b943a68093853": {
-   "article_count": 9,
+   "article_count": 10,
    "briefing_count": 1,
    "countries": [
     "US",
@@ -48933,10 +48948,10 @@
    "entity_ids": [
     "doosan"
    ],
-   "evidence_day_count": 6,
+   "evidence_day_count": 7,
    "evidence_days": [
     "2026-12-08",
-    "2026-12-28"
+    "2026-12-29"
    ],
    "facts": {
     "action": "",
@@ -48954,7 +48969,8 @@
     "fdbe7f2a03d378e7",
     "12c703509c83d19d",
     "34e9ad8adc46832b",
-    "95ae7a2facb7c22d"
+    "95ae7a2facb7c22d",
+    "a0cd738915db450c"
    ],
    "identity_status": "ok",
    "issue_id": "story-250b943a68093853",
@@ -49245,7 +49261,7 @@
    "units": []
   },
   "story-274511da46688793": {
-   "article_count": 21,
+   "article_count": 12,
    "briefing_count": 2,
    "countries": [
     "KR"
@@ -49351,8 +49367,8 @@
    "identity_status": "ok",
    "issue_id": "story-274511da46688793",
    "last_seen": "2026-11-07",
-   "last_written": "2026-12-28",
-   "moved_to": "story-4d181084fd09b33f",
+   "last_written": "2026-12-29",
+   "moved_to": "",
    "plants": [
     "hanbit",
     "kori"
@@ -58774,7 +58790,7 @@
    "units": []
   },
   "story-42fc4d7d0fbead0b": {
-   "article_count": 11,
+   "article_count": 12,
    "briefing_count": 1,
    "countries": [
     "KR"
@@ -58805,7 +58821,8 @@
     "541e02fafe550a27",
     "de7e813709a36b2d",
     "a3466905f5d7cd02",
-    "a22ac1c40532b395"
+    "a22ac1c40532b395",
+    "7ef2431a0c457499"
    ],
    "identity_status": "ok",
    "issue_id": "story-42fc4d7d0fbead0b",
@@ -62693,7 +62710,7 @@
    "issue_id": "story-4d181084fd09b33f",
    "last_seen": "2026-11-07",
    "last_written": "2026-12-29",
-   "moved_to": "",
+   "moved_to": "story-ca6e1b2ee581d590",
    "plants": [
     "hanbit",
     "kori",
@@ -66376,7 +66393,7 @@
    "issue_id": "story-546ff1104f5728a1",
    "last_seen": "2026-11-16",
    "last_written": "2026-12-27",
-   "moved_to": "story-0a9a31b8d6d153f7",
+   "moved_to": "story-addf1e2ee5f478b9",
    "plants": [],
    "region": "국내",
    "revisions": [
@@ -66416,8 +66433,8 @@
    "units": []
   },
   "story-54926bf5f41a0ad5": {
-   "article_count": 82,
-   "briefing_count": 3,
+   "article_count": 35,
+   "briefing_count": 1,
    "countries": [
     "KR",
     "PE"
@@ -66428,15 +66445,15 @@
    "evidence_day_count": 44,
    "evidence_days": [
     "2026-10-03",
-    "2026-12-15"
+    "2026-12-16"
    ],
    "facts": {
     "action": "",
-    "actors": "공론화위원회 전문가",
-    "assets": "제12차 전기본",
-    "event_family": "policy_decision"
+    "actors": "Ministry of Climate, Energy and Environment Public deliberation committee",
+    "assets": "12th Basic Plan for Electricity Supply and Demand",
+    "event_family": "public_consultation"
    },
-   "first_seen": "2026-11-17",
+   "first_seen": "2026-11-26",
    "hashes": [
     "54926bf5f41a0ad5",
     "fa47bccd9d09faef",
@@ -66521,9 +66538,9 @@
    ],
    "identity_status": "ok",
    "issue_id": "story-54926bf5f41a0ad5",
-   "last_seen": "2026-12-03",
-   "last_written": "2026-12-16",
-   "moved_to": "story-139400d3cfa3db9f",
+   "last_seen": "2026-11-26",
+   "last_written": "2026-12-29",
+   "moved_to": "",
    "plants": [],
    "region": "국내",
    "revisions": [
@@ -66561,15 +66578,19 @@
      "date": "2026-12-16",
      "summary": "제12차 전력수급기본계획 수립을 위한 원전 비중 공론화 과정에서 전문가와 시민 참여 방식에 대한 논란이 지속되고 있다.",
      "title": "제12차 전기본 원전 비중 공론화 과정의 갈등과 과제"
+    },
+    {
+     "date": "2026-12-29",
+     "summary": "기후에너지환경부가 제12차 전력수급기본계획 수립을 앞두고 원전 역할에 대한 시민 의견 수렴을 위한 공론화 설명회를 개최했다.",
+     "title": "제12차 전기본 수립 위한 원전 공론화 설명회 개최"
     }
    ],
    "split_from": "",
-   "summary": "제12차 전력수급기본계획 수립을 위한 원전 비중 공론화 과정에서 전문가와 시민 참여 방식에 대한 논란이 지속되고 있다.",
-   "title": "제12차 전기본 원전 비중 공론화 과정의 갈등과 과제",
+   "summary": "기후에너지환경부가 제12차 전력수급기본계획 수립을 앞두고 원전 역할에 대한 시민 의견 수렴을 위한 공론화 설명회를 개최했다.",
+   "title": "제12차 전기본 수립 위한 원전 공론화 설명회 개최",
    "topics": [
     "newbuild",
-    "power_market",
-    "regulation"
+    "power_market"
    ],
    "units": []
   },
@@ -70829,7 +70850,7 @@
    "issue_id": "story-606737f89c49edaa",
    "last_seen": "2026-12-08",
    "last_written": "2026-12-15",
-   "moved_to": "issue-9a5b1e174d0f721a",
+   "moved_to": "story-012dd6118008d06b",
    "plants": [],
    "region": "국내",
    "revisions": [
@@ -77640,7 +77661,7 @@
    "issue_id": "story-722ebbf9d8676b8c",
    "last_seen": "2026-12-03",
    "last_written": "2026-12-20",
-   "moved_to": "story-139400d3cfa3db9f",
+   "moved_to": "story-54926bf5f41a0ad5",
    "plants": [],
    "region": "국내",
    "revisions": [
@@ -86502,15 +86523,15 @@
    "units": []
   },
   "story-8845da0c40c441d4": {
-   "article_count": 1,
+   "article_count": 15,
    "briefing_count": 1,
    "countries": [
     "KR"
    ],
    "entity_ids": [],
-   "evidence_day_count": 1,
+   "evidence_day_count": 7,
    "evidence_days": [
-    "2026-12-28",
+    "2026-12-14",
     "2026-12-28"
    ],
    "facts": {
@@ -86521,7 +86542,21 @@
    },
    "first_seen": "2026-12-29",
    "hashes": [
-    "8845da0c40c441d4"
+    "8845da0c40c441d4",
+    "eb1c41fe9ade6cfb",
+    "bd9fa422063e39f0",
+    "1b9716cbccf711ea",
+    "fcfb5d0168730cec",
+    "f353dcd77bed24a2",
+    "bb1ac4ff76183fa0",
+    "5b596b9459a2e224",
+    "39ab5bb6bf54bc21",
+    "3545c5314d631368",
+    "00cf2448e8e0454a",
+    "feee3c5c04bf8286",
+    "60ddb16ed308e8df",
+    "e32e4ab9d261afd9",
+    "cc2dffd1ea6b8168"
    ],
    "identity_status": "ok",
    "issue_id": "story-8845da0c40c441d4",
@@ -86542,6 +86577,7 @@
    "title": "산업부, 5극3특 성장엔진 육성 및 지역 투자 지원 본격화",
    "topics": [
     "newbuild",
+    "smr",
     "datacenter_ai"
    ],
    "units": []
@@ -93402,7 +93438,7 @@
    "issue_id": "story-9a5b1e174d0f721a",
    "last_seen": "2026-11-17",
    "last_written": "2026-11-28",
-   "moved_to": "issue-9a5b1e174d0f721a",
+   "moved_to": "story-012dd6118008d06b",
    "plants": [],
    "region": "국내",
    "revisions": [
@@ -100998,8 +101034,8 @@
    "units": []
   },
   "story-addf1e2ee5f478b9": {
-   "article_count": 2,
-   "briefing_count": 1,
+   "article_count": 103,
+   "briefing_count": 2,
    "countries": [
     "KR",
     "US",
@@ -101021,7 +101057,7 @@
     "assets": "Data centers",
     "event_family": "corporate_move"
    },
-   "first_seen": "2026-11-05",
+   "first_seen": "2026-11-07",
    "hashes": [
     "addf1e2ee5f478b9",
     "df5d0a9c47926cbc",
@@ -101106,11 +101142,11 @@
    ],
    "identity_status": "ok",
    "issue_id": "story-addf1e2ee5f478b9",
-   "last_seen": "2026-11-05",
+   "last_seen": "2026-11-16",
    "last_written": "2026-12-29",
    "moved_to": "",
    "plants": [],
-   "region": "해외",
+   "region": "국내",
    "revisions": [
     {
      "date": "2026-11-05",
@@ -101126,13 +101162,19 @@
      "date": "2026-12-29",
      "summary": "네이버클라우드가 데이터센터 전력 효율 및 공간 최적화를 위해 AMD 에픽 CPU 도입을 확대하며 올해 하반기 144코어 제품을 추가 도입한다.",
      "title": "네이버클라우드, AMD 에픽 CPU 도입 확대…데이터센터 전력 효율 개선"
+    },
+    {
+     "date": "2026-12-29",
+     "summary": "데이터센터 전력망 비용 배분과 환경 정보 공개가 글로벌 의제로 부상한 가운데, 한국의 대응 전략 마련이 요구된다.",
+     "title": "AI 데이터센터 전력망 비용 부담 및 환경 정보 공개 논의 확산"
     }
    ],
    "split_from": "story-addf1e2ee5f478b9",
-   "summary": "네이버클라우드가 데이터센터 전력 효율 및 공간 최적화를 위해 AMD 에픽 CPU 도입을 확대하며 올해 하반기 144코어 제품을 추가 도입한다.",
-   "title": "네이버클라우드, AMD 에픽 CPU 도입 확대…데이터센터 전력 효율 개선",
+   "summary": "데이터센터 전력망 비용 배분과 환경 정보 공개가 글로벌 의제로 부상한 가운데, 한국의 대응 전략 마련이 요구된다.",
+   "title": "AI 데이터센터 전력망 비용 부담 및 환경 정보 공개 논의 확산",
    "topics": [
-    "datacenter_ai"
+    "datacenter_ai",
+    "power_market"
    ],
    "units": []
   },
@@ -105118,7 +105160,7 @@
    "issue_id": "story-b97c22bb9cfd168d",
    "last_seen": "2026-10-20",
    "last_written": "2026-11-29",
-   "moved_to": "story-4d181084fd09b33f",
+   "moved_to": "story-274511da46688793",
    "plants": [
     "kori",
     "wolsong"
@@ -106137,7 +106179,7 @@
    "issue_id": "story-bbbc9be4705fff01",
    "last_seen": "2026-11-16",
    "last_written": "2026-12-26",
-   "moved_to": "story-0a9a31b8d6d153f7",
+   "moved_to": "story-addf1e2ee5f478b9",
    "plants": [],
    "region": "국내",
    "revisions": [
@@ -108559,7 +108601,7 @@
    "units": []
   },
   "story-c269d09e417ea7a3": {
-   "article_count": 22,
+   "article_count": 24,
    "briefing_count": 1,
    "countries": [
     "KR",
@@ -108568,7 +108610,7 @@
    "entity_ids": [
     "basic-plan"
    ],
-   "evidence_day_count": 13,
+   "evidence_day_count": 15,
    "evidence_days": [
     "2026-12-10",
     "2026-12-28"
@@ -108603,7 +108645,8 @@
     "9e3804aaaf670eb7",
     "5aa44055d5fbd9b4",
     "0e5766da4846d985",
-    "d633095582731941"
+    "d633095582731941",
+    "3ddead341c1d8f96"
    ],
    "identity_status": "ok",
    "issue_id": "story-c269d09e417ea7a3",
@@ -111881,7 +111924,7 @@
    "issue_id": "story-caef49e6fcaeb916",
    "last_seen": "2026-11-07",
    "last_written": "2026-12-24",
-   "moved_to": "story-4d181084fd09b33f",
+   "moved_to": "story-274511da46688793",
    "plants": [
     "kori",
     "hanbit"
@@ -116079,7 +116122,7 @@
    "issue_id": "story-d84f28b26d8b4761",
    "last_seen": "2026-12-29",
    "last_written": "2026-12-29",
-   "moved_to": "",
+   "moved_to": "issue-e4ba7bb1d7fe7fde",
    "plants": [
     "kori"
    ],
@@ -121183,7 +121226,7 @@
    "issue_id": "story-e6f44558c2bf149b",
    "last_seen": "2026-12-03",
    "last_written": "2026-12-06",
-   "moved_to": "story-139400d3cfa3db9f",
+   "moved_to": "story-012dd6118008d06b",
    "plants": [],
    "region": "국내",
    "revisions": [
@@ -122998,7 +123041,7 @@
    "issue_id": "story-eb1c41fe9ade6cfb",
    "last_seen": "2026-12-29",
    "last_written": "2026-12-29",
-   "moved_to": "",
+   "moved_to": "story-8845da0c40c441d4",
    "plants": [],
    "region": "국내",
    "revisions": [
@@ -123144,7 +123187,7 @@
    "issue_id": "story-ebb0ac6f0e821152",
    "last_seen": "2026-11-07",
    "last_written": "2026-11-08",
-   "moved_to": "story-4d181084fd09b33f",
+   "moved_to": "story-274511da46688793",
    "plants": [
     "kori",
     "wolsong"
@@ -123378,7 +123421,7 @@
    "units": []
   },
   "story-ec496df673c156e2": {
-   "article_count": 7,
+   "article_count": 8,
    "briefing_count": 1,
    "countries": [
     "KR"
@@ -123386,10 +123429,10 @@
    "entity_ids": [
     "khnp"
    ],
-   "evidence_day_count": 1,
+   "evidence_day_count": 2,
    "evidence_days": [
     "2026-12-28",
-    "2026-12-28"
+    "2026-12-29"
    ],
    "facts": {
     "action": "",
@@ -123405,7 +123448,8 @@
     "528ebfc0d05334ff",
     "441210ad031c7107",
     "3f08724d2ac83866",
-    "1fdf248b5fbec4de"
+    "1fdf248b5fbec4de",
+    "0da521a04f6eefbf"
    ],
    "identity_status": "ok",
    "issue_id": "story-ec496df673c156e2",
@@ -126190,7 +126234,7 @@
    "units": []
   },
   "story-f35fc9a0f838dbce": {
-   "article_count": 29,
+   "article_count": 30,
    "briefing_count": 4,
    "countries": [
     "US",
@@ -126203,7 +126247,7 @@
    "evidence_day_count": 14,
    "evidence_days": [
     "2026-11-11",
-    "2026-12-10"
+    "2026-12-29"
    ],
    "facts": {
     "action": "",
@@ -126248,7 +126292,8 @@
     "f27cf85a22e5d107",
     "aa51eb94855fc7b3",
     "3367788e666234c6",
-    "afe8a0b230293aa4"
+    "afe8a0b230293aa4",
+    "67d6fc0a71c68566"
    ],
    "identity_status": "ok",
    "issue_id": "story-f35fc9a0f838dbce",
