@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 0,
+    "count": 1,
     "date": "2026-12-29"
   },
   "retired": {
@@ -908,14 +908,6 @@
       "type": "plant",
       "until": "2026-12-19T18:41:23.276293+00:00"
     },
-    "에너지의8개": {
-      "new_articles": 0,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-29T18:29:33.388188+00:00",
-      "term": "에너지의 8개",
-      "type": "plant",
-      "until": "2026-11-12T18:29:33.388188+00:00"
-    },
     "열고영덕": {
       "new_articles": 0,
       "reason": "성과 없음",
@@ -1292,14 +1284,6 @@
       "type": "plant",
       "until": "2026-12-16T00:41:40.434860+00:00"
     },
-    "콘스텔레이션에너지": {
-      "new_articles": 0,
-      "reason": "성과 없음",
-      "retired_at": "2026-10-29T18:29:36.715023+00:00",
-      "term": "콘스텔레이션 에너지",
-      "type": "plant",
-      "until": "2026-11-12T18:29:36.715023+00:00"
-    },
     "콘스텔레이션의8개": {
       "new_articles": 0,
       "reason": "기간 만료",
@@ -1566,7 +1550,7 @@
     }
   },
   "spent": {
-    "count": 1,
+    "count": 2,
     "date": "2026-12-29"
   },
   "terms": {
@@ -1601,6 +1585,38 @@
       "yield_days": [],
       "yields": 0,
       "zero_streak": 2
+    },
+    "시행되": {
+      "articles": 1,
+      "created_at": "2026-12-28T18:41:03.841953+00:00",
+      "domains": [
+        "energy-news.co.kr"
+      ],
+      "evidence": [
+        {
+          "domain": "energy-news.co.kr",
+          "hash": "ec496df673c156e2",
+          "importance": "must_read",
+          "title": "한수원, 원전 차액계약(VC) 도입 효과로 독자신용등급 8년 만에 'BBB' 상향"
+        }
+      ],
+      "expires_at": "2026-12-29T18:41:03.841953+00:00",
+      "importance": "must_read",
+      "last_result_count": 0,
+      "last_run": "2026-12-28T18:41:04.901088+00:00",
+      "new_articles": 0,
+      "origin": "auto",
+      "planned_at": "2026-12-28T18:41:03.841953+00:00",
+      "queries_run": 1,
+      "query": "시행되 원전",
+      "score": 3.6,
+      "status": "tracking",
+      "term": "시행되",
+      "ttl_hours": 24,
+      "type": "plant",
+      "yield_days": [],
+      "yields": 0,
+      "zero_streak": 1
     }
   },
   "version": 1
