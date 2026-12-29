@@ -118439,6 +118439,12 @@
       "verdict": "same_thread"
     },
     "issue-d3dcff702056e5c1--story-9cc65c348ec8cbcc": {
+      "gate": {
+        "at": "2026-12-29T22:18:37+00:00",
+        "basis": "ledger_link",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "미국, 한국의 핵추진잠수함 관련 IAEA 안전조치 협의 환영",
       "model": "gemini-3.5-flash-lite",
@@ -151855,6 +151861,17 @@
       "right_title": "도쿄전력, AI 데이터센터 유치 위해 2035년까지 10조 2천억 엔 투자",
       "verdict": "different_thread"
     },
+    "story-0ce69d1c9473b7ed--story-7d360fd95b740442": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "일본, 가시와자키-가리와 원전 6호기 재가동 등 원전 복원 가속화",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "개별 원전 재가동과 국가 수출전략은 별개",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-29T22:18:30.933271+00:00",
+      "right_title": "일본, 에너지 안보 강화 및 원전 수출 전략 본격화",
+      "verdict": "different_thread"
+    },
     "story-0ce69d1c9473b7ed--story-e518decc9ecc9e6a": {
       "gate": {
         "at": "2026-12-25T22:27:38+00:00",
@@ -179681,6 +179698,17 @@
       "right_title": "한수원, 체코 원전 시공사 교체 착수…공사비 갈등 심화",
       "verdict": "different_thread"
     },
+    "story-250b943a68093853--story-53bce9fe9fcb6487": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "HD현대일렉트릭·두산에너빌리티, 미국 텍사스 엔시날 발전소 사업 참여",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "미국 발전소와 폴란드 원전은 다른 프로젝트",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-29T22:18:30.933271+00:00",
+      "right_title": "폴란드, 내년 초 웨스팅하우스와 제1원전 EPC 본계약 체결",
+      "verdict": "different_thread"
+    },
     "story-250b943a68093853--story-58121d1a594f7de8": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "HD현대일렉트릭·두산에너빌리티, 미국 텍사스 엔시날 발전소 사업 참여",
@@ -179690,6 +179718,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-12-27T20:16:58.963981+00:00",
       "right_title": "두산에너빌리티, 인도네시아 국가에너지위원회와 원전 협력 논의",
+      "verdict": "different_thread"
+    },
+    "story-250b943a68093853--story-6cb7fa154c8c53f7": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "HD현대일렉트릭·두산에너빌리티, 미국 텍사스 엔시날 발전소 사업 참여",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "미국 발전소 참여와 체코 원전 사업은 별개",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-29T22:18:30.933271+00:00",
+      "right_title": "한수원, 체코 원전 시공사 교체 착수…공사비 갈등 심화",
       "verdict": "different_thread"
     },
     "story-250b943a68093853--story-743ea92d59b8e9fe": {
@@ -179767,6 +179806,17 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-12-27T20:16:58.963981+00:00",
       "right_title": "두산에너빌리티, 3분기 영업익 2612억원…테라파워 SMR 기자재 제작 등 수주 성과",
+      "verdict": "different_thread"
+    },
+    "story-250b943a68093853--story-d793c1b7b8c06295": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "HD현대일렉트릭·두산에너빌리티, 미국 텍사스 엔시날 발전소 사업 참여",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "미국 발전소와 폴란드 원전은 다른 프로젝트",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-29T22:18:30.933271+00:00",
+      "right_title": "폴란드, 내년 초 웨스팅하우스와 제1원전 EPC 본계약 체결",
       "verdict": "different_thread"
     },
     "story-250b943a68093853--story-ffa826a32bd44773": {
@@ -255192,6 +255242,17 @@
       "right_title": "독일, 송전망 건설 갈등 해결 위해 지중화 및 주민 참여 제도 개선",
       "verdict": "different_thread"
     },
+    "story-7905c50593e60064--story-7d360fd95b740442": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "일본, 베트남과 SMR 기술 협력 및 인력 양성 추진",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "특정국 협력과 포괄적 수출전략은 다른 사안",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-29T22:18:30.933271+00:00",
+      "right_title": "일본, 에너지 안보 강화 및 원전 수출 전략 본격화",
+      "verdict": "different_thread"
+    },
     "story-7905c50593e60064--story-83fd6f2c31241aa7": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "일본, 베트남과 SMR 기술 협력 및 인력 양성 추진",
@@ -257760,6 +257821,23 @@
       "right_title": "정부, 2030년 재생에너지 100GW 달성 위한 범정부 TF 운영",
       "verdict": "different_thread"
     },
+    "story-7cc335e1d323e24c--story-a72135a6a5be6dd5": {
+      "gate": {
+        "at": "2026-12-29T22:18:37+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "제12차 전기본 원전 비중 공론화 과정의 갈등과 과제",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "제12차 전기본 수립 과정의 연관 사안",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-29T22:18:30.933271+00:00",
+      "right_title": "제12차 전기본, 석탄발전 27기 LNG 전환 방안 제시",
+      "verdict": "same_thread"
+    },
     "story-7cc335e1d323e24c--story-b5d06ef84d955370": {
       "generation_policy_fingerprint": "4a45c8c6c00470cc",
       "left_title": "12차 전기본, 2040년 최대전력 20.8GW 감축 목표 제시",
@@ -258065,6 +258143,34 @@
       "relationship": "same_matter",
       "reviewed_at": "2026-09-13T02:57:19.147638+00:00",
       "right_title": "한-미, 대미 에너지 투자 협상 막판 조율",
+      "verdict": "same_thread"
+    },
+    "story-7d360fd95b740442--story-c93ef9103571bac4": {
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "일본, 에너지 안보 강화 및 원전 수출 전략 본격화",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "일본과 한국의 개별 해외 협력 정책",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-29T22:18:30.933271+00:00",
+      "right_title": "한국, 중앙아시아 5개국과 원전 및 에너지 협력 기반 강화",
+      "verdict": "different_thread"
+    },
+    "story-7d360fd95b740442--story-f964c228abdd7c36": {
+      "gate": {
+        "at": "2026-12-29T22:18:37+00:00",
+        "basis": "",
+        "passed": true,
+        "policy": "cb13100a6deb"
+      },
+      "generation_policy_fingerprint": "4a45c8c6c00470cc",
+      "left_title": "일본, 에너지 안보 강화 및 원전 수출 전략 본격화",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 1,
+      "reason": "동일 안건의 단순 중복 보도",
+      "relationship": "same_matter",
+      "reviewed_at": "2026-12-29T22:18:30.933271+00:00",
+      "right_title": "일본, 에너지 안보 강화 및 원전 수출 전략 본격화",
       "verdict": "same_thread"
     },
     "story-7d38399da40c2738--story-817e78759f6c2a84": {
