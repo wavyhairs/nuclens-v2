@@ -1,6 +1,6 @@
 {
   "minted": {
-    "count": 1,
+    "count": 2,
     "date": "2026-12-30"
   },
   "retired": {
@@ -11,14 +11,6 @@
       "term": "ACRS",
       "type": "company",
       "until": "2026-12-01T21:41:13.349719+00:00"
-    },
-    "antaresnuclear": {
-      "new_articles": 0,
-      "reason": "기간 만료",
-      "retired_at": "2026-10-30T18:40:19.963991+00:00",
-      "term": "Antares Nuclear",
-      "type": "company",
-      "until": "2026-11-13T18:40:19.963991+00:00"
     },
     "apr1000": {
       "new_articles": 0,
@@ -1542,7 +1534,7 @@
     }
   },
   "spent": {
-    "count": 1,
+    "count": 2,
     "date": "2026-12-30"
   },
   "terms": {
@@ -1609,6 +1601,54 @@
       "yield_days": [],
       "yields": 0,
       "zero_streak": 2
+    },
+    "원전소통위원회": {
+      "articles": 3,
+      "created_at": "2026-12-29T18:41:41.090461+00:00",
+      "domains": [
+        "kmib.co.kr",
+        "asiae.co.kr",
+        "e-platform.net"
+      ],
+      "evidence": [
+        {
+          "domain": "kmib.co.kr",
+          "hash": "2c573f00c9ddc2ab",
+          "importance": "nice_to_know",
+          "title": "새울원자력본부, 2026년 제4차 원전소통위원회 개최"
+        },
+        {
+          "domain": "asiae.co.kr",
+          "hash": "62cdb389054230f6",
+          "importance": "nice_to_know",
+          "title": "새울원자력본부, 2026년 마지막 원전소통위원회 개최"
+        },
+        {
+          "domain": "e-platform.net",
+          "hash": "b3c90eecce542f63",
+          "importance": "nice_to_know",
+          "title": "새울원자력본부, 제4차 원전소통위원회 개최…운영 현황 공유"
+        }
+      ],
+      "expires_at": "2026-12-30T18:41:42.524234+00:00",
+      "importance": "nice_to_know",
+      "last_result_count": 1,
+      "last_run": "2026-12-29T18:41:42.524234+00:00",
+      "new_articles": 1,
+      "origin": "auto",
+      "planned_at": "2026-12-29T18:41:41.090461+00:00",
+      "queries_run": 1,
+      "query": "원전소통위원회",
+      "score": 3.7,
+      "status": "extended",
+      "term": "원전소통위원회",
+      "ttl_hours": 24,
+      "type": "org",
+      "yield_days": [
+        "2026-12-30"
+      ],
+      "yields": 1,
+      "zero_streak": 0
     },
     "창원시정연구원": {
       "articles": 3,
