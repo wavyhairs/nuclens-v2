@@ -1,27 +1,6 @@
 {
- "generated_at": "2026-12-31T00:50:31+09:00",
+ "generated_at": "2027-01-01T00:49:48+09:00",
  "events": [
-  {
-   "id": "of-8e6822b30950",
-   "date": "2026-12-17",
-   "end_date": "2026-12-17",
-   "kind": "point",
-   "time": "10:00",
-   "label": "3대 메가 AI 데이터센터 경제적 효과와 균형성장 앵커 전략 토론회",
-   "host": "황정아·이광재·송기헌·장철민·김태년·소병훈·김원이·김의겸·박균택·허성무 의원실",
-   "organizer": "황정아·이광재·송기헌·장철민·김태년·소병훈·김원이·김의겸·박균택·허성무 의원실",
-   "place": "의원회관 제10간담회의실(217호)",
-   "url": "https://ampos.nanet.go.kr:7443/seminarList.do",
-   "source_id": "assembly_events",
-   "publisher": "국회",
-   "notice_title": "3대 메가 AI 데이터센터 경제적 효과와 균형성장 앵커 전략 토론회",
-   "first_seen": "2026-12-16",
-   "topics": [
-    "datacenter_ai"
-   ],
-   "relevance": "데이터센터",
-   "significance": "토론회"
-  },
   {
    "id": "of-51888e3bcdea",
    "date": "2026-12-21",
@@ -85,7 +64,7 @@
  ],
  "last_checked": {
   "kns_notice": {
-   "at": "2026-12-31T00:50:31+09:00",
+   "at": "2027-01-01T00:49:48+09:00",
    "ok": true,
    "parsed": 1,
    "kept": 1,
@@ -93,7 +72,7 @@
    "dropped": {}
   },
   "kaif_notice": {
-   "at": "2026-12-31T00:50:31+09:00",
+   "at": "2027-01-01T00:49:48+09:00",
    "ok": true,
    "parsed": 6,
    "kept": 1,
@@ -104,7 +83,7 @@
    }
   },
   "kaif_calendar": {
-   "at": "2026-12-31T00:50:31+09:00",
+   "at": "2027-01-01T00:49:48+09:00",
    "ok": true,
    "parsed": 60,
    "kept": 36,
@@ -117,7 +96,7 @@
    }
   },
   "niftep_notice": {
-   "at": "2026-12-31T00:50:31+09:00",
+   "at": "2027-01-01T00:49:48+09:00",
    "ok": true,
    "parsed": 0,
    "kept": 0,
@@ -125,29 +104,20 @@
    "dropped": {}
   },
   "assembly_events": {
-   "at": "2026-12-31T00:50:31+09:00",
+   "at": "2027-01-01T00:49:48+09:00",
    "ok": true,
-   "parsed": 6,
+   "parsed": 8,
    "kept": 0,
    "new": 0,
    "dropped": {
-    "no_interest_match": 5,
+    "no_interest_match": 7,
     "not_an_event": 1
    }
   },
   "kpx_notice": {
-   "at": "2026-12-31T00:50:31+09:00",
-   "ok": true,
-   "parsed": 20,
-   "kept": 2,
-   "new": 2,
-   "dropped": {
-    "not_an_event": 6,
-    "no_interest_match": 7,
-    "no_event_date": 3,
-    "unreadable_event_date": 1,
-    "low_significance": 1
-   }
+   "at": "2027-01-01T00:49:48+09:00",
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='new.kpx.or.kr', port=443): Read timed out. (read timeout=25)"
   }
  }
 }
