@@ -156,6 +156,14 @@
       "type": "company",
       "until": "2026-11-17T03:40:55.072559+00:00"
     },
+    "hpr1000": {
+      "new_articles": 0,
+      "reason": "성과 없음",
+      "retired_at": "2026-12-31T09:41:05.800875+00:00",
+      "term": "HPR1000",
+      "type": "tech",
+      "until": "2027-01-14T09:41:05.800875+00:00"
+    },
     "itar": {
       "new_articles": 2,
       "reason": "기간 만료",
@@ -1092,6 +1100,14 @@
       "type": "plant",
       "until": "2026-12-10T16:54:11.390739+00:00"
     },
+    "장쑤성쉬웨": {
+      "new_articles": 0,
+      "reason": "성과 없음",
+      "retired_at": "2026-12-31T09:41:05.800875+00:00",
+      "term": "장쑤성 쉬웨",
+      "type": "plant",
+      "until": "2027-01-14T09:41:05.800875+00:00"
+    },
     "저장성산아오": {
       "new_articles": 0,
       "reason": "기간 만료",
@@ -1510,42 +1526,10 @@
     }
   },
   "spent": {
-    "count": 9,
+    "count": 11,
     "date": "2026-12-31"
   },
   "terms": {
-    "hpr1000": {
-      "articles": 1,
-      "created_at": "2026-12-30T15:41:10.824042+00:00",
-      "domains": [
-        "nucnet.org"
-      ],
-      "evidence": [
-        {
-          "domain": "nucnet.org",
-          "hash": "d7d3be06ad37340e",
-          "importance": "must_read",
-          "title": "중국, 세계 최초 하이브리드 원전 '쉬웨이' 2호기 콘크리트 타설"
-        }
-      ],
-      "expires_at": "2026-12-31T15:41:10.824042+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-31T00:41:20.031713+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-31T00:41:17.540415+00:00",
-      "queries_run": 2,
-      "query": "HPR1000 원자력",
-      "score": 3.0,
-      "status": "tracking",
-      "term": "HPR1000",
-      "ttl_hours": 24,
-      "type": "tech",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
-    },
     "신축공사": {
       "articles": 5,
       "created_at": "2026-12-31T06:12:28.593742+00:00",
@@ -1644,45 +1628,6 @@
       ],
       "yields": 5,
       "zero_streak": 0
-    },
-    "장쑤성쉬웨": {
-      "articles": 2,
-      "created_at": "2026-12-30T15:41:10.824042+00:00",
-      "domains": [
-        "world-nuclear-news.org",
-        "nucnet.org"
-      ],
-      "evidence": [
-        {
-          "domain": "world-nuclear-news.org",
-          "hash": "fefc09f09d644a55",
-          "importance": "nice_to_know",
-          "title": "중국, 장쑤성 쉬웨이 원전 1단계 3개 호기 동시 건설 본격화"
-        },
-        {
-          "domain": "nucnet.org",
-          "hash": "d7d3be06ad37340e",
-          "importance": "must_read",
-          "title": "중국, 세계 최초 하이브리드 원전 '쉬웨이' 2호기 콘크리트 타설"
-        }
-      ],
-      "expires_at": "2027-01-01T15:41:10.824042+00:00",
-      "importance": "must_read",
-      "last_result_count": 0,
-      "last_run": "2026-12-31T00:41:20.031713+00:00",
-      "new_articles": 0,
-      "origin": "auto",
-      "planned_at": "2026-12-31T00:41:17.540415+00:00",
-      "queries_run": 2,
-      "query": "장쑤성 쉬웨 원전",
-      "score": 5.3,
-      "status": "tracking",
-      "term": "장쑤성 쉬웨",
-      "ttl_hours": 48,
-      "type": "plant",
-      "yield_days": [],
-      "yields": 0,
-      "zero_streak": 2
     },
     "창원시정연구원": {
       "articles": 3,
