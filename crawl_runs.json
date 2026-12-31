@@ -2294,12 +2294,13 @@
       "attempt_id": "52913478720",
       "attempts": 1,
       "claimed_at": "2026-12-31T06:09:04.884464Z",
-      "finished_at": null,
+      "finished_at": "2026-12-31T06:21:37.658408Z",
       "event_name": "schedule",
       "trigger_source": "schedule",
       "trigger_state": "schedule_trigger_created",
-      "status": "running",
-      "new_article_count": null
+      "status": "success_with_articles",
+      "new_article_count": 50,
+      "collect_outcome": "success"
     }
   }
 }
