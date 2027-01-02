@@ -868,6 +868,14 @@
       "type": "plant",
       "until": "2026-12-03T21:41:49.913864+00:00"
     },
+    "신축공사": {
+      "new_articles": 14,
+      "reason": "성과 없음",
+      "retired_at": "2027-01-02T06:41:51.266972+00:00",
+      "term": "신축공사",
+      "type": "org",
+      "until": "2027-01-16T06:41:51.266972+00:00"
+    },
     "실시된탈": {
       "new_articles": 0,
       "reason": "성과 없음",
@@ -1486,61 +1494,9 @@
     }
   },
   "spent": {
-    "count": 2,
+    "count": 3,
     "date": "2027-01-02"
   },
-  "terms": {
-    "신축공사": {
-      "articles": 5,
-      "created_at": "2026-12-31T06:12:28.593742+00:00",
-      "domains": [
-        "segyebiz.com",
-        "newstnt.com",
-        "apnews.kr",
-        "handmk.com",
-        "dailypop.kr"
-      ],
-      "evidence": [
-        {
-          "domain": "segyebiz.com",
-          "hash": "1e13bc242070415b",
-          "importance": "nice_to_know",
-          "title": "대우건설, 북천안 AI 데이터센터 신축공사 계약 체결"
-        },
-        {
-          "domain": "newstnt.com",
-          "hash": "c8617d51cc9e1e07",
-          "importance": "nice_to_know",
-          "title": "대우건설, 6,500억 규모 북천안 AI 데이터센터 수주…2028년 준공"
-        },
-        {
-          "domain": "apnews.kr",
-          "hash": "a643c1beec46d671",
-          "importance": "nice_to_know",
-          "title": "대우건설, 6500억 규모 북천안 AI 데이터센터 신축공사 수주"
-        }
-      ],
-      "expires_at": "2027-01-02T06:42:38.073217+00:00",
-      "importance": "nice_to_know",
-      "last_result_count": 0,
-      "last_run": "2027-01-02T00:41:48.287890+00:00",
-      "new_articles": 14,
-      "origin": "auto",
-      "planned_at": "2027-01-02T00:41:47.087595+00:00",
-      "queries_run": 6,
-      "query": "신축공사 원자력",
-      "score": 3.58,
-      "status": "promote_candidate",
-      "term": "신축공사",
-      "ttl_hours": 24,
-      "type": "org",
-      "yield_days": [
-        "2026-12-31",
-        "2027-01-01"
-      ],
-      "yields": 3,
-      "zero_streak": 2
-    }
-  },
+  "terms": {},
   "version": 1
 }
